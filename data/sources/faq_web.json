@@ -1,0 +1,494 @@
+[
+  {
+    "question": "Was sind ECTS?",
+    "answer": "Jedes Modul hat eine bestimmte Anzahl von Leistungspunkten, auch ECTS-Punkten genannt . Ein ECTS ist eine Abkürzung für European Credit Transfer and Accumulation System – ein europaweites Instrument für mehr Transparenz im Studium sowie ein Standard für die Messung des durchschnittlichen, für den Studienerfolg erforderlichen Workload (bzw. des Arbeitsaufwandes, bestehend aus Vor- und Nachbereitung von Veranstaltungen, Selbststudium und Prüfungsvorbereitung). Ein ECTS-Punkt steht für einen Arbeitsaufwand von ca. 30 Stunden im Semester. Hat ein Modul 10 ECTS-Punkte, sollte man mit 300 Stunden im Semester rechnen. Bei einer Konzentration auf die Bearbeitungszeit und einer Vorbereitungszeit für die Abschlussleistung kann der Arbeitsaufwand pro Woche um etwa 13 Stunden betragen, grob gerechnet und individuell unterschiedlich. Berechnungsbeispiel : Ein Semester inkl. Prüfungszeitraum besteht aus 23 Wochen. Für die Berechnung wöchentlichen Arbeitsaufwandes für die vorgenommene Belegung wird nachfolgende Formel verwendet: (Anzahl ECTS x 30 Stunden): 23 Wochen. Beispiel für die Berechnung einer Studienbelastung bei einer Belegung im Umfang von 15 ECTS: (15 ECTS x 30 Std.) : 23 Wochen = Studienbelastung von ca. 20 Stunden pro Woche Hinweis: Bitte beachten Sie, dass dies nur ein Richtwert und kein abschließender Maßstab für die tatsächlich aufzuwendende Bearbeitungszeit ist.",
+    "topic": "Grundlegendes zum Studium",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/studium.shtml"
+  },
+  {
+    "question": "Was ist ein Modul? Was ist eine Lehrveranstaltung?",
+    "answer": "Module sind in sich abgeschlossene Bausteine eines Studiengangs, über jedes Modul wird eine Abschlussleistung erbracht. Ein Modul erstreckt sich entweder über ein oder über zwei Semester. Module bestehen aus einer Lehrveranstaltung oder aus zwei Lehrveranstaltungen, einem Seminar, einem Praktikum oder der Abschlussarbeit. Lehrveranstaltungen sind schriftliche oder elektronische Studienmaterialien, die Studieninhalte vermitteln. Lehrveranstaltungen sind in Lektionen unterteilt, die in der Regel in 14-tägigem Rhythmus bearbeitet werden. Den Lehrtext bekommen Sie bei den meisten Modulen in Form von Studienbriefen vorab zugeschickt, entweder als Gesamtpaket zu Semesterbeginn oder zu jeder Lektion im Laufe des Semesters. Alle Module werden ihren Belegerinnen und Belegern darüber hinaus im virtuellen Studienplatz (LVU) oder in der Moodle-Lernumgebung online zur Verfügung gestellt. Zusätzlich bekommen Sie zu jeder Lektion Einsendeaufgaben, die Sie zu vorgegebenen Terminen einsenden können, Ihre Lösungsvorschläge werden dann in Hagen korrigiert.",
+    "topic": "Grundlegendes zum Studium",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/studium.shtml"
+  },
+  {
+    "question": "Was sind Einsende- und Übungsaufgaben?",
+    "answer": "Einsendeaufgaben dienen dem Ziel, Ihren Lernprozess und -fortschritt zu kontrollieren. Im Gegensatz zu den Übungsaufgaben , die zu Übungszwecken und Veranschaulichung des Stoffes in die Studienbriefe eingearbeitet sind, erhalten Sie die Einsendeaufgaben separat. Die Rücksendetermine für die Einsendeaufgaben sowie ob sie z. B. für die Klausurzulassung relevant sind, werden Ihnen im Begleitschreiben zu Beginn des jeweiligen Moduls mitgeteilt. Meistens haben Sie einen 14-tägigen Bearbeitungs- und Einsenderhythmus für die Einsendeaufgaben. Die Einsendeaufgaben erhalten Sie ausschließlich in digitaler Form. Über den Übungsbetrieb (die Einsendung der Lösungen, die Rücksendung der korrigierten Aufgaben und die Musterlösungen) informieren Sie sich bitte im Begleitschreiben.",
+    "topic": "Grundlegendes zum Studium",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/studium.shtml"
+  },
+  {
+    "question": "Gibt es Online-Vorlesungen?",
+    "answer": "Nein, es gibt i.d.R. keine Online-Vorlesungen. An der FernUniversität liegt der Schwerpunkt im selbständigen (orts- und zeit-unabhängigen) Erarbeiten des Studienmaterials (Studienbriefe). Zu Übungszwecken und um ein Feedback von den Lehrenden zum Erlernten zu erhalten, machen Sie Einsendeaufgaben.",
+    "topic": "Grundlegendes zum Studium",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/studium.shtml"
+  },
+  {
+    "question": "Welche Präsenzpflicht gibt es im Studium?",
+    "answer": "Klausuren werden i.d.R. in Präsenz geschrieben. Wir bieten verschieden Klausurorte in Deutschland, Österreich, Schweiz und Ungarn an. Häusliche Klausuren sind ggf. möglich. Mündliche Prüfungen finden i.d.R. in Hagen statt. Wenn der Prüfende einverstanden ist, kann auch eine Videoprüfung durchgeführt werden. Videoprüfungen@home sind ggf. möglich. Grundpraktikum Programmierung/Mathematisches Praktikum: Die Ergebnisse werden an ein bis zwei Tagen in Hagen (oder virtuell) präsentiert. Fachpraktikum/Projektpaktikum: Je nach Wahl können bis zu elf Präsenztage anstehen. Es gibt auch eine Auswahl an virtuellen Angeboten. Seminar: Die Ergebnisse werden i.d.R. an ein bis zwei Tagen in Hagen präsentiert. Es werden auch Seminare angeboten, die virtuell stattfinden. Abschlusskolloquium: Dies wird i.d.R. in Hagen durchgeführt.",
+    "topic": "Grundlegendes zum Studium",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/studium.shtml"
+  },
+  {
+    "question": "Was ist ein Fachpraktikum/Projektpraktikum?",
+    "answer": "Ein Fachpraktikum bzw. ein Projektpraktikum (im Masterstudiengang Data Science) ist kein Praktikum in einem Betrieb zum Erlernen von betrieblichen Aufgaben. Bei einem Fachpraktikum bzw. einem Projektpraktikum (beides teilnahmebeschränkt) geht es darum, dass Sie Methoden, Techniken sowie theoretisches Wissen praktisch anwenden. Sie erhalten dazu eine größere Problemstellung, die Sie im Team bearbeiten müssen und in Präsenz vorstellen.",
+    "topic": "Grundlegendes zum Studium",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/studium.shtml"
+  },
+  {
+    "question": "Wie und wann belege ich meine Module?",
+    "answer": "Vor jedem Semester belegen Sie die Module. Die Fristen für die Belegung liegen wie folgt: 01.12. - 31.01. für das Sommersemester 01.06. - 31.07. für das Wintersemester Für das Studienmaterial werden Modulgebühren erhoben. Diese Gebühren richten sich nach den angegebenen ECTS-Punkten der belegten Module. Details finden Sie unter Kosten des Fernstudiums . In der Modulzusammenstellung des Studiengangs- und Modulangebots finden Sie die Gebühren für die Module eines Semesters.",
+    "topic": "Lehrveranstaltungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/lehre.shtml"
+  },
+  {
+    "question": "Muss ich Fristen für die Änderung oder Nachbelegung von Modulen einhalten?",
+    "answer": "Eine Belegung und/oder Stornierung von Modulen ist innerhalb der Einschreibe-/Rückmeldefrist möglich. Danach ist eine Stornierung von Modulen noch bis spätestens 28.02. für das Sommersemester und bis spätestens 31.08. für das Wintersemester gebührenpflichtig möglich. Eine Nachbelegung von Modulen kann für das Sommersemester noch bis zum 15.05. und für das Wintersemester noch bis zum 15.11. gebührenpflichtig vorgenommen werden.",
+    "topic": "Lehrveranstaltungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/lehre.shtml"
+  },
+  {
+    "question": "Muss ich die Module aktuell belegt haben, um an der Modulabschlussprüfung teilnehmen zu dürfen?",
+    "answer": "Sie müssen das Modul im aktuellen oder in einem vorherigen Semester belegt haben, um an der Modulabschlussprüfung teilnehmen zu dürfen.",
+    "topic": "Lehrveranstaltungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/lehre.shtml"
+  },
+  {
+    "question": "Wie wiederhole ich Module?",
+    "answer": "Module der Fakultät ohne Teilnahmebeschränkung können mehrmals ohne Nachteile wiederholt werden. Im Rahmen der Modulwiederholung ist eine aktive Bearbeitung des Moduls innerhalb von vier Semestern nach einer gebührenrelevanten Belegung möglich. Dabei wird das Studienmaterial nicht erneut als Printversion, sondern ausschließlich als elektronische Version zur Verfügung gestellt. Bei inhaltlichen Änderungen des Studienmaterials erhalten Sie - im Rahmen der Wiederholungsfristen - die aktuellste Modulversion in elektronischer Form.",
+    "topic": "Lehrveranstaltungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/lehre.shtml"
+  },
+  {
+    "question": "Wie melde ich mich zu (Pro-)Seminaren und Praktika an?",
+    "answer": "Für (Pro-)Seminare und Praktika ist ein gesondertes Anmeldeverfahren per WebRegIS im Vorsemester erforderlich. Die Fristen für die Anmeldung liegen wie folgt: im Wintersemester im Zeitraum vom 01.12. - 15.01. im Sommersemester im Zeitraum vom 01.06. - 15.07. Sie können bei der Anmeldung zu (Pro-)Seminaren und Praktika maximal drei Präferenzen pro Veranstaltung angeben, bei denen Sie die Voraussetzungen erfüllen. Weitere Informationen zu den (Pro-)Seminaren und Praktika mit Hinweisen zur Anmeldung finden Sie in der Moodle-Umgebung Studium an der Fakultät für Mathematik und Informatik .",
+    "topic": "Lehrveranstaltungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/lehre.shtml"
+  },
+  {
+    "question": "Wer wählt die (Pro-)Seminar- bzw. Praktikumsteilnehmenden aus?",
+    "answer": "Die Auswahl erfolgt durch das Prüfungsamt. Um Ihre Teilnahmechancen zu erhöhen, sollten Sie Ihre relevanten Vorkenntnisse bei der Anmeldung über WebRegIS unter Bemerkungen angeben.",
+    "topic": "Lehrveranstaltungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/lehre.shtml"
+  },
+  {
+    "question": "Kann ich eine Präsenzveranstaltung besuchen, obwohl ich nicht angemeldet bin?",
+    "answer": "Ohne eine Anmeldung ist die Teilnahme an einer Präsenzveranstaltung nicht möglich.",
+    "topic": "Lehrveranstaltungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/lehre.shtml"
+  },
+  {
+    "question": "Wie erfahre ich, ob ich einen (Pro-)Seminar- bzw. Praktikumsplatz erhalten habe?",
+    "answer": "Nach Abschluss der Platzvergabe werden Sie vom Prüfungsamt schriftlich benachrichtigt.",
+    "topic": "Lehrveranstaltungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/lehre.shtml"
+  },
+  {
+    "question": "Wann kann ich mich zur Klausur anmelden?",
+    "answer": "Die Anmeldung zu den Prüfungsklausuren (Präsenz und Online) erfolgt im Wintersemester vom 1. Dezember bis zum 15. Januar und im Sommersemester vom 01. Juni bis zum 15. Juli.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wie melde ich mich für eine Klausur an?",
+    "answer": "Die Anmeldung zu den Prüfungsklausuren (Präsenz und Online) erfolgt ausschließlich online über das Prüfungsportal der Fernuniversität . Folgen Sie dann nach dem Login dem ersten Menüpunkt „Anmeldung / Abmeldung zu den Fachprüfungen“.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wie erfahre ich, ob zur Klausurzulassung verpflichtende Einsendeaufgaben bestanden sein müssen?",
+    "answer": "Entsprechende Hinweise finden Sie in den Prüfungsinformationen Nr. 1 und der jeweiligen Modulbeschreibung.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Das Ergebnis meiner Einsendearbeiten liegt noch nicht vor. Bis wann muss ich mich zur Klausur anmelden bzw. gibt es eine Fristverlängerung für die Klausuranmeldung?",
+    "answer": "Nein, auch wenn noch Korrekturen von Einsendearbeiten ausstehen, die für eine Klausurzulassung zu bestehen sind, ist eine fristgerechte Klausuranmeldung vorzunehmen. Eine Fristverlängerung wird nicht gewährt. Sollten Sie wider Erwarten die Einsendearbeiten nicht bestehen und keine Klausurzulassung erreichen, werden Sie von der Modulbetreuung informiert und durch das Prüfungsamt von der Klausur abgemeldet.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Kann ich mich nach Ablauf der Anmeldefrist noch nachträglich anmelden?",
+    "answer": "Nein, eine verspätete Anmeldung ist - unabhängig von den Gründen der Fristversäumnis - aus Gleichbehandlungsgründen nicht möglich.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wo können Klausuren abgelegt werden?",
+    "answer": "Prüfungsklausuren finden am Ende des Semesters, im Wintersemester im Februar/März und im Sommersemester im August/September als Präsenz- sowie Online-Klausuren an bis zu 12 Klausurtagen montags bis samstags in der Zeit zwischen 10:00 Uhr und 15:00 Uhr statt. Die Präsenzklausuren finden in der Regel an den Campusstandorten der FernUniversität in Hagen in Deutschland, Österreich, der Schweiz und Ungarn statt. Online-Klausuren legen Sie am Wohnort ab. Informationen zu Prüfungsorten und Prüfungsterminen des aktuellen Semesters finden Sie unter Modulabschlussprüfungen sowie in der Moodle-Umgebung Studium an der Fakultät für Mathematik und Informatik .",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Kann ich den Klausurort nach der Anmeldung noch ändern?",
+    "answer": "Bis zur Schließung des Anmeldefensters (15.01. bzw. 15.07.) ist für Präsenz-Klausuren ein Wechsel des angegebenen Klausurorts über das Prüfungsportal jederzeit möglich (Abmelden und erneutes Anmelden mit geändertem Klausurort). Danach ist ein Wechsel des Klausurorts noch bis zwei Wochen vor dem jeweiligen Klausurtermin und ausschließlich über das Prüfungsamt möglich. Schreiben Sie dazu bitte eine E-Mail an das Prüfungsamt Mathematik und Informatik .",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wo finde ich die Adresse des Klausurortes?",
+    "answer": "Die Klausurortadressen/Klausurräume der Fakultät für Mathematik und Informatik finden Sie unter Modulabschlussprüfungen sowie in der Moodle-Umgebung Studium an der Fakultät für Mathematik und Informatik",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Was muss ich der Klausuraufsicht während der Klausur vorlegen bzw. wie weise ich mich aus?",
+    "answer": "Für die Identitätskontrolle bringen Sie zu jeder Klausur Ihren Personalausweis (ersatzweise Reisepass oder Führerschein) im Original, Ihren Studienausweis und Ihre Anmeldebestätigung mit. Studierende ohne gültigen amtlichen Lichtbildausweis werden von einer Klausurteilnahme ausgeschlossen.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wie erfahre ich, welche Hilfsmittel für die Klausur zugelassen sind?",
+    "answer": "Informationen zu den zugelassenen Hilfsmitteln sind den Prüfungsinformationen Nr. 2 zu entnehmen. Es dürfen nur die angekündigten zugelassenen Hilfsmittel mitgeführt und verwendet werden. Die Verwendung anderer als in diesem Heft genannter Hilfsmittel wird als Täuschungsversuch gewertet. Die Klausur gilt in diesen Fällen als mit „nicht ausreichend“ (5,0) bewertet.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Können Klausuren grundsätzlich auch im Ausland ablegt werden?",
+    "answer": "Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland können schriftliche Modulabschlussprüfungen am Wohnort zwingend zeitgleich wie in Deutschland unter Aufsicht ablegen. Die Bereitstellung der Klausurunterlagen erfolgt online über Moodle-Prüfungen. Die Klausurunterlagen müssen ausgedruckt werden und sind dann handschriftlich auf dem ausgedruckten Klausurpapier zu bearbeiten. Anschließend sind die Klausurunterlagen zu scannen und in Moodle-Prüfungen für die Abgabe hochzuladen. Weitere Informationen finden Sie in der Moodle-Umgebung Studium an der Fakultät für Mathematik und Informatik und in den Prüfungsinformationen Nr. 2 .",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Ich möchte eine Sonderfallregelung in Anspruch nehmen. Kann ich mich einfach anmelden?",
+    "answer": "Sonderfallregelungen können von den folgenden Studierendengruppen bei Vorlage entsprechender Nachweise beantragt und nach Genehmigung in Anspruch genommen werden: Studierende mit Behinderung oder chronischer Erkrankung, Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland, Studierende, die in Justizvollzugsanstalten inhaftiert sind, schwangere Studierende und Studierende mit Kind unter einem Jahr. Frist für die Antragstellung ist grundsätzlich drei Monate vor dem Prüfungstermin. Die Antragstellung sollte so früh wie möglich erfolgen, da die Bearbeitung eines Antrags auf Gewährung eines Nachteilsausgleichs bis zu 8 Wochen dauern kann. Bei einer späteren Antragstellung ist bei einem gewährten Nachteilsausgleich eine Prüfungsteilnahme unter Sonderfallbedingungen ggf. erst im folgenden Semester möglich . Weitere Informationen finden Sie in der Moodle-Umgebung Studium an der Fakultät für Mathematik und Informatik und in den Prüfungsinformationen Nr. 2 .",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wie erfahre ich das Klausurergebnis?",
+    "answer": "Sobald die Korrektur Ihrer Klausur abgeschlossen ist und die Ergebnisse im Prüfungsportal der FernUniversität in Hagen veröffentlicht sind, erhalten Sie eine Benachrichtigung des Prüfungsamts per E-Mail. Sie erhalten außerdem einen Notenbescheid sowie eine Teilnahmebescheinigung per Post.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Kann ich in meine Klausur Einsicht nehmen?",
+    "answer": "Bei Präsenz- sowie Online-Klausuren erhalten Sie automatisch Einsicht in Ihr korrigiertes Klausurexemplar. Der Benachrichtigungs-E-Mail des Prüfungsamts über die Veröffentlichung der Klausurergebnisse können Sie weitere Informationen entnehmen, wie Sie Einsicht in Ihr korrigiertes Klausurexemplar nehmen können.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Ich habe die Antragsfrist zur Einsichtnahme in die Klausur verpasst. Was kann ich tun, um doch noch Einsicht nehmen zu können?",
+    "answer": "In diesem Fall können Sie innerhalb eines Monats nach Bekanntgabe des Prüfungsergebnisses einen schriftlichen Antrag auf Einsicht in die Prüfungsakte beim zuständigen Prüfungsausschuss stellen. Die Einsichtnahme erfolgt nach Terminabsprache mit dem Prüfungsamt in Hagen.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wann muss ich mich zu einer mündlichen Prüfung anmelden?",
+    "answer": "Die Anmeldung zu mündlichen Prüfungen kann das ganze Jahr über erfolgen, sobald die Teilnahmevoraussetzungen für die jeweilige Prüfung erfüllt sind.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Muss ich für die Teilnahme an einer mündlichen Prüfung nach Hagen kommen?",
+    "answer": "Mündliche Prüfungen finden in Präsenz in Hagen, als Videoprüfung@home oder als Videokonferenzprüfungen an einem der Campusstandorte statt.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wie melde ich mich zu einer mündlichen Prüfung an?",
+    "answer": "Für eine Terminvereinbarung setzten Sie sich telefonisch oder per E-Mail mit der gewünschten Prüferin/dem gewünschten Prüfer in Verbindung. Bei der Terminvereinbarung klären Sie außerdem ab, ob Ihre Prüfung in Präsenz, als Videoprüfung@home oder als Videokonferenzprüfung an einem der Campusstandorte durchgeführt wird, und tragen die abgestimmten Prüfungsformalitäten in das Anmeldeformular MP ein. Das vollständig ausgefüllte Anmeldeformular senden Sie dann direkt an die jeweilige Prüferin/den jeweiligen Prüfer. Die Kontaktdaten der Prüferinnen und Prüfer können Sie dem Abschnitt „Prüferinnen und Prüfer“ den Prüfungsinformationen Nr. 1 entnehmen. Weitere Informationen finden Sie in der Moodle-Umgebung Studium an der Fakultät für Mathematik und Informatik und in den Prüfungsinformationen Nr. 1 .",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Ich möchte eine Sonderfallregelung in Anspruch nehmen. Kann ich mich einfach anmelden?",
+    "answer": "Sonderfallregelungen können von den folgenden Studierendengruppen bei Vorlage entsprechender Nachweise beantragt und in Anspruch genommen werden: Studierende mit Behinderung oder chronischer Erkrankung, Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland, Studierende, die in Justizvollzugsanstalten inhaftiert sind, schwangere Studierende und Studierende mit Kind unter einem Jahr. Studierende, die unter eine der oben genannten Gruppen fallen, können mündliche Prüfungen unter genehmigten Sonderfallbedingungen abgelegen. Beachten Sie bitte, dass zur Sonderfallregelung im Vorfeld begründende Unterlagen (entsprechende Nachweise, Schwerbehindertenausweis, ärztliche Bescheinigung (Attest), Geburtsurkunde, Visum, etc.) im Prüfungsamt im Original oder beglaubigter Kopie vorliegen und vom zuständigen Prüfungsausschuss genehmigt worden sein müssen. Sprechen Sie die Prüfungsmodalitäten direkt mit der jeweiligen Prüferin/dem jeweiligen Prüfer bei der Terminvereinbarung ab. Die Rückseite des jeweiligen Anmeldeformulars ist von den jeweiligen Ansprech- und/oder Aufsichtspersonen auszufüllen; es sind Telefon-, Faxnummer und E-Mail-Adressen mitzuteilen sowie die Beaufsichtigung über die gesamte Prüfungsdauer zu versichern. Frist für die Antragstellung ist grundsätzlich drei Monate vor dem Prüfungstermin. Die Antragstellung sollte so früh wie möglich erfolgen, da die Bearbeitung eines Antrags auf Gewährung eines Nachteilsausgleichs bis zu 8 Wochen dauern kann. Bei einer späteren Antragstellung ist bei einem gewährten Nachteilsausgleich eine Prüfungsteilnahme unter Sonderfallbedingungen ggf. erst im folgenden Semester möglich . Weitere Informationen finden Sie in der Moodle-Umgebung Studium an der Fakultät für Mathematik und Informatik und in den Prüfungsinformationen Nr. 1 .",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Bis wann kann ich mich wieder abmelden?",
+    "answer": "Von einer angemeldeten Klausur oder von einer Portfolioprüfung können Sie sich bis einen Tag vor dem Prüfungstermin ohne Angabe von Gründen abmelden. Von einem angemeldeten Moodle-Quiz können Sie sich bis einen Tag vor der Freischaltung des Moodle-Quiz ohne Angabe von Gründen abmelden. Bei einer mündlichen Prüfung ist eine Prüfungsabmeldung spätestens am vierten Tag vor dem Prüfungstermin ohne Angabe von Gründen möglich. Weitere Informationen finden Sie in der Moodle-Umgebung Studium an der Fakultät für Mathematik und Informatik und in den Prüfungsinformationen Nr. 1 .",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Was ist, wenn ich am Prüfungstag erkrankt oder verhindert bin?",
+    "answer": "Bei einem Rücktritt am Tag der Prüfung oder einem Versäumnis der Prüfung, sind dem Prüfungsamt triftige Gründe unverzüglich, jedoch spätestens drei Werktage (es gilt der Poststempel) nach dem jeweiligen Prüfungstermin, schriftlich anzuzeigen und glaubhaft zu machen. Verspätet eingereichte, zu einem späteren Termin oder rückwirkend ausgestellte Bescheinigungen werden nicht akzeptiert. Bei krankheitsbedingter Prüfungsunfähigkeit ist die durch den Haus- bzw. Facharzt ausgefüllte Bescheinigung über die Prüfungsunfähigkeit ( BPU ) vorzulegen. Andere Atteste oder Arbeitsunfähigkeitsbescheinigungen werden nicht akzeptiert. Die Bescheinigung ist fristgerecht per Post im Original vorzulegen (es gilt der Poststempel). Eine E-Mail mit der Ankündigung, dass die Bescheinigung mit der Post folgt, erwirkt keine Fristverlängerung. Weitere Informationen finden Sie in der Moodle-Umgebung Studium an der Fakultät für Mathematik und Informatik .",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Reicht eine Arbeitsunfähigkeitsbescheinigung (AU) oder ein Attest für einen begründeten Rücktritt aus?",
+    "answer": "Nein. Es wird ausschließlich die von der Fakultät bereitgestellte und von der Haus- bzw. Fachärztin/ dem Haus- bzw. Facharzt ausgefüllte Bescheinigung über die Prüfungsunfähigkeit ( BPU ) akzeptiert.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Was kann ich tun, wenn ich mit dem Ergebnis einer Prüfungsleistung nicht einverstanden bin?",
+    "answer": "In jedem Fall sollte zunächst ein Gespräch zur Klärung mit der verantwortlichen Prüferin/dem verantwortlichen Prüfer geführt werden. Lassen Sie zur Klärung des Sachverhalts der verantwortlichen Prüferin/dem verantwortlichen Prüfer Ihre Anfrage sowie Ihre Klausurbearbeitung per E-Mail zukommen. Ihre Anfrage zur Korrektur sollte in jedem Fall substantiiert begründet sein, z.B. „meine Antwort in Aufgabe X wurde mit Y Punkten bewertet, jedoch habe ich in meinem Lösungsweg aufgezeigt, dass […]“.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wie lege ich einen formalen Widerspruch gegen einen Notenbescheid ein?",
+    "answer": "Ein Widerspruch kann innerhalb der gesetzlichen Frist (siehe Rechtsbehelfsbelehrung auf dem Notenbescheid) schriftlich per Post oder als Anhang per E-Mail im Prüfungsamt eingereicht werden. Im Schreiben müssen Name, Matrikelnummer und die Modulnummer angeführt werden. Des Weiteren ist der Widerspruch punktuell und substantiiert zu begründen. In jedem Fall ist das Widerspruchschreiben mit Unterschrift einzureichen. Der Prüfungsausschuss befasst sich dann mit dem Widerspruch. Nach Abschluss des Verfahrens erhalten Sie einen schriftlichen Widerspruchsbescheid.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Ich kann meinen Widerspruch noch nicht begründen, aber die Widerspruchsfrist läuft bald ab. Was kann ich tun?",
+    "answer": "In diesem Fall können Sie den Widerspruch zur Fristwahrung zunächst ohne Begründung einlegen. Sie erhalten dann eine Eingangsbestätigung mit Fristsetzung (in der Regel 14 Tage) zur Nachreichung der Begründung.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Was mache ich, wenn mein Anliegen nach Einleitung des Widerspruchsverfahrens geklärt werden konnte?",
+    "answer": "In diesem Fall müssen Sie Ihren Widerspruch schriftlich zurückziehen.",
+    "topic": "Prüfungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/pruefungen.shtml"
+  },
+  {
+    "question": "Wie finde ich ein Thema und eine Prüferin bzw. einen Prüfer für meine Abschlussarbeit?",
+    "answer": "Es ist sinnvoll, bereits ihr Seminar und/oder Praktikum an dem Lehrgebiet zu absolvieren, an dem Sie Ihre Abschlussarbeit schreiben möchten. So haben Sie die Möglichkeit, bereits in das Thema einzusteigen und Ihre Prüferin bzw. Ihren Prüfer kennenzulernen. Die Abschlussarbeit kann von jeder Prüferin bzw. jedem Prüfer gemäß § 7 Absatz 1 der Prüfungsordnung ausgegeben werden.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Wann melde ich mich zu einer Abschlussarbeit an?",
+    "answer": "Die Kontaktaufnahme mit den Prüfenden kann jederzeit im Semester erfolgen. Auf den Lehrgebietsseiten der Fakultät finden Sie Themen für mögliche Abschlussarbeiten.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Wie melde ich mich zu einer Abschlussarbeit an?",
+    "answer": "Die Anmeldung der Abschlussarbeit erfolgt mit dem Formular AA über die von Ihnen gewählte Prüferin bzw. den von Ihnen gewählten Prüfer. Mit der Anmeldung der Abschlussarbeit wird auch der Bearbeitungsbeginn festgelegt, den Termin stimmen Sie mit Ihrer Prüferin bzw. Ihrem Prüfer ab. Nach der Anmeldung der Abschlussarbeit wird Ihnen der Ausgabebescheid Ihres Abschlussarbeitsthemas mit Fristangabe für die Abgabe der Abschlussarbeit per E-Mail vom Prüfungsamt zugestellt. Er enthält den Link zu einer Moodle-Umgebung, in der Sie weitere Informationen zur Abschlussarbeit finden.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Ist es möglich, die Abschlussarbeit in Kooperation mit einem Unternehmen anzufertigen?",
+    "answer": "Es ist möglich, dass eine Abschlussarbeit extern betreut wird. Die Abschlussarbeit ist von einer prüfungsberechtigten Person der Fakultät für Mathematik und Informatik auszugeben und zu begutachten. Die zweite Person im Prüfungsverfahren kann eine entsprechend qualifizierte externe Person sein. Sie sollten in Lehrgebieten um Betreuung nachfragen, deren Ausrichtung thematisch zu Ihren Themenvorstellungen passt. Eine externe Betreuung bedarf der Zustimmung des Vorsitzenden des Prüfungsausschusses.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Was bedeutet „Abgabetermin“?",
+    "answer": "Abgabetermin bedeutet, dass Sie die Abschlussarbeit am letzten Tag Ihres Bearbeitungszeitraums bis 23:59 Uhr hochladen können.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Wo gebe ich meine Abschlussarbeit ab?",
+    "answer": "Die Abschlussarbeit ist fristgemäß in digitaler Form im Online-Prüfungssystem der FernUniversität in Hagen einzureichen. Nähere Informationen zu den Abgabemodalitäten der Abschlussarbeit werden in der von der Erstprüferin/dem Erstprüfer festgelegten Moodle-Umgebung veröffentlicht. Den Link zur jeweiligen Moodle-Umgebung erhalten Sie in Ihrem Ausgabebescheid zur Abschlussarbeit. Der Ausgabebescheid wird Ihnen per E-Mail vom Prüfungsamt zugestellt.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Wie reiche ich die Anhänge meiner Abschlussarbeit ein?",
+    "answer": "Anlagen bis 20 MB können Sie zusammen mit Ihrer Abschlussarbeit im Online-Prüfungssystem hochladen. Sollten Sie Dateien mit einer Größe von >20 MB vorliegen haben, senden Sie diese bitte auf drei Datenträgern an das Prüfungsamt MI. Senden Sie in diesem Fall bitte neben Ihren Anlagen auch Ihre Abschlussarbeit auf diesen Datenträgern ein (zusätzlich zur digitalen Abgabe).",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Wie gebe ich meine",
+    "answer": "Bei der Abgabe der Abschlussarbeit haben Sie durch die entsprechende Bestätigung im Online-Prüfungssystem der FernUniversität in Hagen zu versichern, dass Sie die Abschlussarbeit selbstständig verfasst und keine andern als die angegebenen Quellen und Hilfsmittel benutzt sowie Zitate kenntlich gemacht haben.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Was passiert, wenn ich vergessen habe, den Button „Bachelor-/Masterarbeit final abgeben“ zu drücken und der Abgabetermin verstrichen ist?",
+    "answer": "Sofern Sie Ihre Abschlussarbeit hochgeladen haben, wird diese zum Abgabetermin automatisch final eingereicht.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Wie und wann erfahre ich das Ergebnis meiner Abschlussarbeit?",
+    "answer": "Gemäß Prüfungsordnung soll die Note der Abschlussarbeit der/dem Studierenden spätestens acht Wochen nach der Abgabe mitgeteilt werden. Eine Eingabe der Note im Prüfungsportal erfolgt, sobald dem Prüfungsamt die Gutachten übermittelt werden. Den Notenbescheid erhalten Sie dann auf dem Postweg. Im Online-Prüfungssystem können Sie Einsicht in die Gutachten der Prüferinnen/Prüfer nehmen. Nähere Informationen dazu finden Sie in der von der Erstprüferin/dem Erstprüfer festgelegten Moodle-Umgebung.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Was kann ich tun, wenn ich mit dem Ergebnis meiner Abschlussarbeit nicht einverstanden bin?",
+    "answer": "In jedem Fall sollte zunächst ein Gespräch zur Klärung mit der verantwortlichen Prüferin bzw. dem verantwortlichen Prüfer geführt werden. Sollten dennoch Unstimmigkeiten verbleiben, besteht die Möglichkeit, formal Widerspruch einzulegen.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Wie lege ich einen formalen Widerspruch ein?",
+    "answer": "Ein Widerspruch kann innerhalb der gesetzlichen Fristen (siehe Rechtsbehelfsbelehrung auf dem Notenbescheid) schriftlich per Post oder als Anhang per E-Mail im Prüfungsamt eingereicht werden. Im Schreiben müssen Name, Matrikelnummer und der Titel der Abschlussarbeit angeführt werden. Des Weiteren sollte der Widerspruch punktuell und substantiiert begründet werden. In jedem Fall ist das Widerspruchschreiben mit Unterschrift einzureichen. Nach Ablauf des Verfahrens erhalten Sie einen schriftlichen Widerspruchsbescheid.",
+    "topic": "Abschlussarbeit",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/abschlussarbeit.shtml"
+  },
+  {
+    "question": "Wo kann ich ausführliche Informationen zur Anerkennung erhalten?",
+    "answer": "Sie können ausführliche Informationen unter Anerkennungen finden.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Wie kann ich die Anerkennung meiner bisherigen Prüfungsleistungen beantragen?",
+    "answer": "Es sind zwingend die studiengangsspezifischen Anerkennungsformulare zu verwenden. Formlose Anträge können nicht bearbeitet werden. Dem Antrag sind folgende Unterlagen beizufügen, die Sie mit dem Bescheid zurückerhalten: Beglaubigte Kopien der Zeugnisse (Prüfungsbescheinigungen), die die bisher erbrachten Leistungen dokumentieren. Offizielle Unterlagen, aus denen der Umfang der Lehrveranstaltungen (SWS oder Kreditpunkte), der Inhalt der Lehrveranstaltungen und Art und Dauer der Prüfungsleistungen hervorgehen (z.B. Belegbögen, Auszüge aus Modulhandbüchern oder einem kommentierten Vorlesungsverzeichnis des entsprechenden Semesters, offizielle oder selbst erstellte und vom Veranstalter bestätigte Inhaltsangaben zu den Lehrveranstaltungen, Studienordnung, Prüfungsordnung u.ä.m.), damit eine Gleichwertigkeitsprüfung erfolgen kann. Anträge ohne Zuordnung werden nicht geprüft. Ebenso ist bezüglich der o.g. Unterlagen ein Verweis auf www-Adressen anderer Hochschulen nicht ausreichend. Sie sind in einer Bringschuld, die nötigen Unterlagen in Papierform vorzulegen.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Wie lange dauert es, bis ich das Ergebnis meines Anerkennungsverfahrens erfahre?",
+    "answer": "Die Bearbeitungszeit beträgt etwa acht Wochen, da jeder Antrag einer Einzelfallprüfung unterzogen werden muss.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Kann ich berufliche Leistungen für die Anerkennung eines Praktikums verwenden?",
+    "answer": "Ja, es besteht die Möglichkeit der Anerkennung eines Praktikums aufgrund von berufspraktischen Leistungen, sofern diese Leistungen die Kompetenzen eines Praktikums entsprechen und den zeitlichen Umfang des Praktikums abdecken. Informationen zur Antragsstellung finden Sie unter Anerkennungen .",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Das Ergebnis meines Anerkennungsverfahrens wird nicht vor dem Ende der Einschreibefrist vorliegen. Welche Module soll ich belegen?",
+    "answer": "Belegen Sie zunächst solche Module, die für Ihre Anerkennung nicht in Betracht kommen (z. B. weil Sie deren Anerkennung nicht beantragt haben). Sobald der Anerkennungsbescheid vorliegt, können Sie Module stornieren und/oder nachbelegen. Bitte beachten Sie aber, dass auch hierbei Fristen zu beachten sind und ggf. Verwaltungsgebühren entstehen.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Können Sie mir vorab telefonisch oder per E-Mail eine grobe, unverbindliche Einschätzung zu meinem Anerkennungsverfahren geben?",
+    "answer": "Das ist nicht möglich. Erst nach einer Einzelfallprüfung ist eine aussagekräftige Einschätzung möglich, so dass immer erst ein konkretes Anerkennungsverfahren eingeleitet werden muss.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Kann ich vor einer Immatrikulation bereits eine Auskunft über eine Anerkennung einholen?",
+    "answer": "Sie können bereits vor der Immatrikulation eine Auskunft über die Anerkennung einholen. Dazu verwenden Sie die studiengangsspezifischen Anerkennungsformulare und fügen dem Antrag die genannten Unterlagen bei. Bitte beachten Sie, dass in der Zeit der Einschreibung vermehrt Anträge gestellt werden und Ihnen der Bescheid eventuell erst nach dem Ende der Einschreibefrist zugeht. Sie können sich in diesem Fall trotzdem immatrikulieren und zunächst Module belegen, für die Sie keine Anerkennung erwarten. Alternativ können Sie eine nachträgliche Belegung vornehmen.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Kann ich bei einem Wechsel meines Studiengangs an der FernUniversität in Hagen Prüfungsleistungen in dem anderen Studiengang anerkennen lassen?",
+    "answer": "Die Module, die im zukünftigen Studiengang Pflichtmodule sind, werden laut Prüfungsordnung automatisch in diesen Studiengang übernommen. Leider wird dies so nicht im System abgebildet, aber unter \"Alle Leistungen\" können Sie diese Module jederzeit einsehen. Eine Anerkennung ist für solche Module nicht erforderlich. Alle Module, die im zukünftigen Studiengang im Wahlpflichtbereich sind, die Sie aber bereits bestanden haben, gelten nicht automatisch für diesen Studiengang. Hier haben Sie die Wahl, diese Module zu übernehmen oder andere Module aus dem Wahlpflichtbereich zu wählen. Wenn Sie Module übernehmen möchten, können Sie mithilfe einer hochschulinternen Anerkennung nach der Einschreibung in dem Studiengang anerkannt werden. Hierzu ist das studiengangsspezifische Antragsformular auszufüllen und zu unterschreiben und per E-Mail an anerkennung.mi zu schicken. Bereits intern erbrachte Leistungen werden mit Note und Versuch übernommen, sofern es sich um dieselben Module handelt.. Durch einen Studiengangswechsel kann die Anzahl der Wiederholungsmöglichkeiten in einem Modul nicht erhöht werden. Für weitere Fragen zur Anerkennung von intern erbrachten Leistungen wenden Sie sich bitte direkt an das Prüfungsamt.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Werden meine Noten bei einer Anerkennung von Prüfungsleistungen übernommen?",
+    "answer": "Bei intern erbrachten benoteten Prüfungsleistungen werden die Noten übernommen, sofern es sich um dieselben Module handelt. Die Anerkennung von Prüfungsleistungen, die an anderen Hochschulen erbracht worden sind, erfolgt ohne Note. Es wird der Vermerk „bestanden“ aufgenommen. Die Note eines Moduls kann übernommen werden, wenn die Notensysteme vergleichbar sind und Inhalt und Umfang des Moduls übereinstimmen. Die Darlegungs- und Beweislast für die Erfüllung der Voraussetzung obliegt den Antragstellenden.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Kann ich einzelne Teile von Modulen anerkennen lassen?",
+    "answer": "Eine Anerkennung von Prüfungsleistungen ist nur für ganze Module möglich. Die Kompetenzen eines Moduls müssen in Inhalt und Umfang abgedeckt werden, damit dieses Modul anerkannt werden kann. Teilmengen können nicht anerkannt werden.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Kann ich mir Prüfungsleistungen aus einem Bachelorstudiengang für einen Masterstudiengang anerkennen lassen?",
+    "answer": "Prüfungsleistungen aus einem Studiengang, dessen Abschluss Voraussetzung für die Einschreibung in den Masterstudiengang ist, können nicht anerkannt werden.",
+    "topic": "Anerkennungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/anerkennung.shtml"
+  },
+  {
+    "question": "Für wen und ab wann gelten die neuen Prüfungsordnungen?",
+    "answer": "Die neuen Prüfungsordnungen sind zum 01.10.2019 in Kraft getreten und gelten für Einschreibungen und Rückmeldungen ab dem Wintersemester 2019/20.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Behalten die alten Prüfungsordnungen ihre Gültigkeit?",
+    "answer": "Nein, die alten Prüfungsordnungen werden durch die Neufassungen ersetzt.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Warum steht im Prüfungsportal, dass ich weiterhin in der alten Prüfungsordnung eingeschrieben bin, obwohl diese nicht mehr existiert?",
+    "answer": "Dies hat systemtechnische Gründe. Im System wird zwischen der alten Studienstruktur (alte Prüfungsordnung) und der neuen Studienstruktur (neue Prüfungsordnung) unterschieden, um nachhalten zu können, ob Sie berechtigt sind, von den Übergangsbestimmungen gemäß § 24 (Masterstudiengänge) / § 25 (Bachelorstudiengänge) der neuen Prüfungsordnung Gebrauch zu machen.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Kann ich mein Studium nach der alten Prüfungsordnung abschließen?",
+    "answer": "Studierende, die bereits im Sommersemester 2019 durchgängig in den Studiengang eingeschrieben sind, genießen Vertrauensschutz. Die praktische Umsetzung dieses Vertrauensschutzes stellen die in § 24 (Masterstudiengänge) / § 25 (Bachelorstudiengänge) genannten Übergangsbestimmungen dar. Das bedeutet, dass Sie Ihr Studium weitestgehend nach der alten Studienstruktur innerhalb der in § 24 (Masterstudiengänge) / § 25 (Bachelorstudiengänge) der jeweiligen Prüfungsordnung genannten Frist abschließen können.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Was ändert sich für mich bei der Rückmeldung?",
+    "answer": "Sie werden nicht automatisch umgeschrieben, können aber in die neue Studienstruktur wechseln. Ein Wechsel ist über das Studierendensekretariat möglich. Nach einem Wechsel ist die Rückkehr zur alten Studienstruktur nicht mehr möglich.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Was passiert mit meinen bereits erbrachten Leistungen?",
+    "answer": "Erfolgreich absolvierte oder anerkannte Prüfungsleistungen bleiben bestehen und müssen nicht wiederholt werden. Sofern Prüfungsleistungen nur bis zu einer bestimmten Frist in den Studienabschluss eingebracht werden können, finden Sie die entsprechenden Übergangsbestimmungen in § 24 (Masterstudiengänge) / § 25 (Bachelorstudiengänge) der Prüfungsordnung. Erfolgreich absolvierte oder anerkannte Leistungsnachweise können im Rahmen der Übergangsbestimmungen ggf. an die Stelle der jeweiligen Prüfungsleistung treten. Für diese Übernahme von Leistungen gemäß § 24 (Masterstudiengänge) / § 25 (Bachelorstudiengänge) Übergangsbestimmungen können Sie einen formlosen Antrag zusammen mit dem Antrag auf Zeugnisausstellung an das Prüfungsamt stellen. Bitte beachten Sie dabei, dass solche Anträge nur dann bearbeitet werden, wenn sämtliche Leistungen für den Studienabschluss innerhalb der jeweiligen Übergangsfrist erbracht worden sind. Sofern Sie das Studium wider Erwarten nicht bis zum Ablauf der jeweiligen Übergangsfrist abgeschlossen haben, ist ein Studienabschluss mit Inanspruchnahme von Leistungsübernahmen gemäß § 24 (Masterstudiengänge) / § 25 (Bachelorstudiengänge) Übergangsbestimmungen nicht mehr möglich. In einem solchen Fall müssen Sie ggf. Leistungen gemäß dem dann gültigen Curriculum für den Studienabschluss nachholen.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Was versteht man unter Curriculum?",
+    "answer": "Unter Curriculum versteht man die Studienstruktur, nach der Sie Ihr Studium absolvieren. Die Studienstruktur umfasst neben den Lehrveranstaltungen auch die Prüfungen, die Sie für einen erfolgreichen Abschluss Ihres Studiums erbringen müssen. Ihre individuelle Studienstruktur können Sie der Prüfungsordnung sowie den Studienverlaufsplänen Ihres Studiengangs entnehmen, welche Sie im jeweiligen Studiengangsportal finden.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Wie erbringe ich die noch fehlenden Leistungsnachweise?",
+    "answer": "Leistungsnachweise wurden abgeschafft, so dass seit dem Wintersemester 2019/20 nur noch Prüfungsleistungen ablegt werden können. Sie legen auch dann Prüfungsleistungen ab, wenn dies nach der alten Studienstruktur nicht vorgesehen war.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Ich habe in einem Modul, das aus zwei Kursen besteht, bereits einen Kurs mit einem Leistungsnachweis abgeschlossen. Gibt es noch eine Möglichkeit, auch in dem zweiten Kurs einen Leistungsnachweis zu erbringen, um das Modul erfolgreich abzuschließen?",
+    "answer": "Studierende, die bereits seit dem Sommersemester 2019 in den Masterstudiengang Informatik oder den Masterstudiengang Praktische Informatik durchgängig eingeschrieben sind und bis einschließlich Sommersemester 2019 für den jeweiligen Studiengang einen Leistungsnachweis zu einem Kurs eines Wahlpflichtmoduls, das aus zwei Kursen besteht, erfolgreich absolviert haben, nicht aber einen Leistungsnachweis zu dem zweiten, das Wahlpflichtmodul vervollständigenden Kurs erfolgreich absolviert haben, hatten bis einschließlich Sommersemester 2020 die Möglichkeit, bei nachgewiesener Belegung des entsprechenden Kurses den fehlenden Leistungsnachweis in Form eines Klausurersatzgespräches nachzuholen.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Ich habe bereits ein Seminar erfolgreich abgeschlossen, aber noch keinen Leistungsnachweis zum Kurs 01603 Einführung in das wissenschaftliche Arbeiten erbracht. Muss ich nun das komplette Modul Masterseminar und Einführung in das wissenschaftliche Arbeiten absolvieren?",
+    "answer": "Für Studierende, die bereits seit dem Sommersemester 2019 durchgängig eingeschrieben sind und bis einschließlich Sommersemester 2019 für den jeweiligen Masterstudiengang einen Leistungsnachweis zu einem Seminar, nicht aber einen Leistungsnachweis zum Kurs 01603 Einführung in das wissenschaftliche Arbeiten erfolgreich absolviert haben, wird ab dem Wintersemester 2019/20 bei nachgewiesener Belegung des Kurses 01603 Einführung in das wissenschaftliche Arbeiten der erfolgreiche Abschluss des Kurses 01603 Einführung in das wissenschaftliche Arbeiten in der Prüfungsakte verbucht. Die Nachholung eines Masterseminars als Prüfungsleistung kann unternommen werden, ist jedoch für den erfolgreichen Studienabschluss nicht erforderlich. Es wird ausdrücklich empfohlen, insbesondere im Hinblick auf die Abschlussarbeit, den Kurs 01603 Einführung in das wissenschaftliche Arbeiten intensiv zu studieren und die Einsendearbeiten anzufertigen.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Gelten für mich die formalen Zugangsvoraussetzungen gemäß der neuen Prüfungsordnung?",
+    "answer": "Nein, wenn Sie in der alten Studienstruktur verbleiben, gelten für Sie weiterhin die formalen Zugangsvoraussetzungen der alten Studienstruktur.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Was passiert mit den Leistungen im integrierten Nebenfach im Bachelorstudiengang Informatik?",
+    "answer": "Die erbrachten Leistungen im integrierten Nebenfach bleiben bestehen und müssen nicht wiederholt werden. Sofern noch Leistungen des integrierten Nebenfachs ausstehen, können diese Gemäß § 25 (3) weiterhin absolviert werden. Eine erfolgreiche Anerkennung des Nebenfachs bleibt bei einem Verbleib in der alten Studienstruktur bestehen.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Was passiert, wenn ich das Studium innerhalb der Übergangsfristen nicht abschließe?",
+    "answer": "Sofern Sie Ihr Studium nach der alten Studienstruktur nicht innerhalb der Übergangsfrist abschließen, müssen ggf. Leistungen nachgeholt werden.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Wo und wann stelle ich den Antrag?",
+    "answer": "Für die Inanspruchnahme der Übergangsbestimmungen ist kein Antrag zu stellen. Beim Antrag auf Zeugnisausstellung können gemäß § 24 (Masterstudiengänge) / § 25 (Bachelorstudiengänge) der jeweiligen Prüfungsordnung Angaben zur Übernahme von Leistungen auf dem Zeugnis gemacht werden.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Wann ist ein Wechsel in die Prüfungsordnung sinnvoll?",
+    "answer": "Abhängig von den bereits erbrachten Leistungen im Studiengang, sollten Sie abschätzen, ob Sie das Studium innerhalb der Übergangsfrist abschließen können. Falls jedoch bislang keine oder kaum Leistungen erbracht wurden, kann ein Wechsel in die neue Prüfungsordnung vorgenommen werden. Der Wechsel ist über das Studierendensekretariat vorzunehmen.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "An wen kann ich mich bei offenen Fragen wenden?",
+    "answer": "Individuelle Fragen zu Prüfungsangelegenheiten und Anerkennungen beantwortet Ihnen das Prüfungsamt der Fakultät für Mathematik und Informatik.",
+    "topic": "Übergangsbestimmungen",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/uebergangsbestimmungen.shtml"
+  },
+  {
+    "question": "Was sind Studientage?",
+    "answer": "Ergänzend zum Übungsbetrieb finden zu den meisten Modulen Studientage statt. Diese Studientage werden als Präsenzveranstaltungen an ein bis zwei Wochenenden in Hagen oder an anderen Orten in Deutschland von den Modulbetreuenden durchgeführt. Die Termine werden jeweils im vorangehenden Semester (etwa im Mai bzw. im November) unter Aktuelles bekanntgegeben. Die Teilnahme an Studientagen ist freiwillig und dient neben der Vertiefung des Lehrstoffs und der Prüfungsvorbereitung auch einer persönlichen Kontaktaufnahme mit den Lehrenden. Beachten Sie hierzu in jedem Fall die Informationen der Modulbetreuenden zu Beginn und während des Semesters.",
+    "topic": "Zusätzliche Betreuung",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/betreuung.shtml"
+  },
+  {
+    "question": "Was sind Mentoriate?",
+    "answer": "Zu allen Modulen in der Studieneingangsphase der Bachelorstudiengänge und zu einigen Pflichtmodulen außerhalb der Studieneingangsphase wird darüber hinaus eine optionale fachmentorielle Betreuung in den Campusstandorten der FernUniversität angeboten. Die Mentorinnen und Mentoren stehen in engem Kontakt zu den Lehrgebieten. Bei den Mentoriaten haben Sie Gelegenheit, zu den von Ihnen belegten Modulen in Gruppen fachliche Inhalte aufzuarbeiten. Die Mentoriate beinhalten: Klärung von Verständnisschwierigkeiten Vertiefung des erworbenen Wissens durch Austausch und Diskussion in der Gruppe Vorbereitung auf Prüfungen Die Mentoriate werden meistens online angeboten. Manchmal werden sie auch in hybrider Form angeboten. Eine Übersicht über die angebotenen Mentoriate sowie Hinweise zur Anmeldung finden Sie auf den Webseiten der Campusstandorte .",
+    "topic": "Zusätzliche Betreuung",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/betreuung.shtml"
+  },
+  {
+    "question": "Welche weiteren Betreuungsangebote gibt es?",
+    "answer": "Zusätzlich werden zu allen Modulen Internet-Diskussionsgruppen bzw. Newsgroups angeboten, die nicht zum Pflichtbereich gehören. Sie stellen ein weiteres Betreuungsangebot dar, das Sie wahrnehmen können und das gebührenfrei ist. Online-Angebote bieten die Gelegenheit, sich mit anderen Studierenden und Betreuenden über den Lehrtext auszutauschen. Über die Einzelheiten werden Sie nach der Belegung des Moduls durch die Modulbetreuenden zu Semesterbeginn informiert.",
+    "topic": "Zusätzliche Betreuung",
+    "source_url": "https://www.fernuni-hagen.de/mi/studium/faq/betreuung.shtml"
+  }
+]

@@ -1,0 +1,39 @@
+﻿# Sicherheit
+.env
+.env.local
+
+# Python Environment und Cache
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Daten
+# Indizes werden nur lokal gebaut
+data/index/
+*.sqlite3
+*.db
+
+# Experiment-Ergebnisse werden nicht automatisch vhochgeladen.
+#
+# Einzelne gute Läufe manuell hinzufügen:
+#   git add -f evaluation/results/run_TIMESTAMP/
+evaluation/results/
+
+# Auswertungs-Skripte Prototypen
+evaluation/sig_delta_comp.py
+evaluation/sig_compare_runs.py
+evaluation/compare_runs.py
+evaluation/visualize_results.py
+
+# Logs
+*.log
+logs/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+# Python
+__pycache__
+*.pyc
+*.pyo
+.venv
+
+# Sicherheit und Secrets
+.env
+.env.local
+
+# Versionskontrolle und IDE
+.git
+.gitignore
+.vscode
+.idea
+
+# Evaluation wird nicht in den Container gebaut.
+# Docker ist für die Produktiv-App, nicht für Benchmarks.
+evaluation/
+
+# Evaluation-Daten nicht mitgeben
+data/eval/
+
+# Indizes werden im Container oder per Volume bereitgestellt --> Den Produktiv-Index als Docker Volume mounten (docker run -v ${PWD}/data/index:/app/data/index)
+data/index/
+
+# Logs als Volume mounten
+logs/
+
+# Dokumentation nicht benötigt
+README.md
+*.md
+
+# Entwicklungs-Notebooks
+*.ipynb
+.ipynb_checkpoints/
