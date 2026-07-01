@@ -1,0 +1,1037 @@
+[
+  {
+    "question_id": 1,
+    "question": "Was sind ECTS-Punkte und wofür stehen sie?",
+    "answer": "ECTS-Punkte sind ein europaweites System zur Vergabe von Studienleistungen. Sie stehen für \"European Credit Transfer and Accumulation System\" und dienen dazu, die Leistung von Studierenden in verschiedenen Ländern vergleichbar zu machen. Ein ECTS-Punkt entspricht in etwa 25 bis 30 Stunden Arbeitsaufwand des Studierenden, einschließlich Vorlesungen, Übungen, Selbststudium und Prüfungsvorbereitung. Die Anzahl der ECTS-Punkte, die ein Student für ein Modul oder eine Prüfung erhält, hängt von der Art und Schwierigkeit des Moduls sowie von der Menge des zu erbringenden Arbeitsaufwands ab. In der FernUniversität in Hagen werden die ECTS-Punkte in der Regel in den Modulhandbüchern angegeben, die Sie auf der Website des jeweiligen Fachbereichs einsehen können.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "ECTS steht für European Credit Transfer and Accumulation System. Ein ECTS-Punkt entspricht einem Arbeitsaufwand von 25 bis 30 Stunden. Die Punkte dienen der Vergleichbarkeit von Studienleistungen innerhalb Europas.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 3.9263,
+    "user_input": "Was sind ECTS-Punkte und wofür stehen sie?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "ECTS-Punkte sind ein europaweites System zur Vergabe von Studienleistungen. Sie stehen für \"European Credit Transfer and Accumulation System\" und dienen dazu, die Leistung von Studierenden in verschiedenen Ländern vergleichbar zu machen. Ein ECTS-Punkt entspricht in etwa 25 bis 30 Stunden Arbeitsaufwand des Studierenden, einschließlich Vorlesungen, Übungen, Selbststudium und Prüfungsvorbereitung. Die Anzahl der ECTS-Punkte, die ein Student für ein Modul oder eine Prüfung erhält, hängt von der Art und Schwierigkeit des Moduls sowie von der Menge des zu erbringenden Arbeitsaufwands ab. In der FernUniversität in Hagen werden die ECTS-Punkte in der Regel in den Modulhandbüchern angegeben, die Sie auf der Website des jeweiligen Fachbereichs einsehen können.",
+    "reference": "ECTS steht für European Credit Transfer and Accumulation System. Ein ECTS-Punkt entspricht einem Arbeitsaufwand von 25 bis 30 Stunden. Die Punkte dienen der Vergleichbarkeit von Studienleistungen innerhalb Europas.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.9434763951581512,
+    "answer_correctness": 0.6255661686932172,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 2,
+    "question": "Wie viele ECTS-Punkte sind für den Bachelorabschluss in Informatik erforderlich?",
+    "answer": "Der Bachelorabschluss in Informatik erfordert 180 ECTS-Punkte.\n\nDies ist in den Studienordnungen der FernUniversität in Hagen festgelegt. Die ECTS-Punkte werden durch die erfolgreiche Teilnahme an Modulen erworben, die in der Studienordnung für den Bachelorstudiengang Informatik aufgelistet sind. Die Anzahl der ECTS-Punkte pro Modul variiert je nach Modul und ist in der jeweiligen Modulbeschreibung angegeben.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Für den Bachelorabschluss in Informatik sind 180 ECTS-Punkte erforderlich.",
+    "category": "po_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.677,
+    "user_input": "Wie viele ECTS-Punkte sind für den Bachelorabschluss in Informatik erforderlich?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Der Bachelorabschluss in Informatik erfordert 180 ECTS-Punkte.\n\nDies ist in den Studienordnungen der FernUniversität in Hagen festgelegt. Die ECTS-Punkte werden durch die erfolgreiche Teilnahme an Modulen erworben, die in der Studienordnung für den Bachelorstudiengang Informatik aufgelistet sind. Die Anzahl der ECTS-Punkte pro Modul variiert je nach Modul und ist in der jeweiligen Modulbeschreibung angegeben.",
+    "reference": "Für den Bachelorabschluss in Informatik sind 180 ECTS-Punkte erforderlich.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 1.0,
+    "answer_correctness": 0.4302714673654596,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 3,
+    "question": "Was sind die Inhalte des Masterseminars Künstliche Intelligenz im M.Sc. Praktische Informatik?",
+    "answer": "Das Masterseminar Künstliche Intelligenz im M.Sc. Praktische Informatik beschäftigt sich mit aktuellen Themen und Methoden der Künstlichen Intelligenz.\n\nIm Rahmen des Seminars werden die Teilnehmer mit den Grundlagen der Künstlichen Intelligenz vertraut gemacht und lernen verschiedene Ansätze und Techniken kennen, die in der Praxis eingesetzt werden. Dazu gehören unter anderem maschinelles Lernen, neuronale Netze, Deep Learning und Natursprachliche Verarbeitung.\n\nDie Teilnehmer werden dazu angehalten, sich intensiv mit einem spezifischen Thema der Künstlichen Intelligenz auseinanderzusetzen und dieses in Form einer Seminararbeit zu vertiefen. Die Seminararbeit soll dabei einen Überblick über den aktuellen Stand der Forschung geben und die Teilnehmer dazu anregen, eigene Ideen und Lösungsansätze zu entwickeln.\n\nInsgesamt soll das Masterseminar Künstliche Intelligenz den Teilnehmern einen umfassenden Einblick in die Welt der Künstlichen Intelligenz geben und sie dazu befähigen, selbstständig und kreativ an aktuellen Forschungsthemen zu arbeiten.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Das Masterseminar Künstliche Intelligenz [Modul 64413] umfasst 10 ECTS bei 300 Stunden Workload und besteht aus zwei Komponenten: der Lehrveranstaltung \"Einführung in das wissenschaftliche Arbeiten\" (150 Stunden, gemeinsam für alle Masterseminare) und dem themenspezifischen Seminar Künstliche Intelligenz (150 Stunden) mit Literaturrecherche, schriftlicher Ausarbeitung und Präsentation. Die Seminarreihe behandelt wechselnde Themen der Künstlichen Intelligenz mit Fokus auf Methoden der Wissensrepräsentation; unregelmäßig werden auch Seminare zu Maschinellem Lernen, automatischem Planen und allgemeinem Problemlösen angeboten. Voraussetzung sind gute Kenntnisse in mathematischer Logik und algorithmischen Grundlagen der Informatik.",
+    "category": "modul_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.931,
+    "user_input": "Was sind die Inhalte des Masterseminars Künstliche Intelligenz im M.Sc. Praktische Informatik?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Das Masterseminar Künstliche Intelligenz im M.Sc. Praktische Informatik beschäftigt sich mit aktuellen Themen und Methoden der Künstlichen Intelligenz.\n\nIm Rahmen des Seminars werden die Teilnehmer mit den Grundlagen der Künstlichen Intelligenz vertraut gemacht und lernen verschiedene Ansätze und Techniken kennen, die in der Praxis eingesetzt werden. Dazu gehören unter anderem maschinelles Lernen, neuronale Netze, Deep Learning und Natursprachliche Verarbeitung.\n\nDie Teilnehmer werden dazu angehalten, sich intensiv mit einem spezifischen Thema der Künstlichen Intelligenz auseinanderzusetzen und dieses in Form einer Seminararbeit zu vertiefen. Die Seminararbeit soll dabei einen Überblick über den aktuellen Stand der Forschung geben und die Teilnehmer dazu anregen, eigene Ideen und Lösungsansätze zu entwickeln.\n\nInsgesamt soll das Masterseminar Künstliche Intelligenz den Teilnehmern einen umfassenden Einblick in die Welt der Künstlichen Intelligenz geben und sie dazu befähigen, selbstständig und kreativ an aktuellen Forschungsthemen zu arbeiten.",
+    "reference": "Das Masterseminar Künstliche Intelligenz [Modul 64413] umfasst 10 ECTS bei 300 Stunden Workload und besteht aus zwei Komponenten: der Lehrveranstaltung \"Einführung in das wissenschaftliche Arbeiten\" (150 Stunden, gemeinsam für alle Masterseminare) und dem themenspezifischen Seminar Künstliche Intelligenz (150 Stunden) mit Literaturrecherche, schriftlicher Ausarbeitung und Präsentation. Die Seminarreihe behandelt wechselnde Themen der Künstlichen Intelligenz mit Fokus auf Methoden der Wissensrepräsentation; unregelmäßig werden auch Seminare zu Maschinellem Lernen, automatischem Planen und allgemeinem Problemlösen angeboten. Voraussetzung sind gute Kenntnisse in mathematischer Logik und algorithmischen Grundlagen der Informatik.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.7828299829687081,
+    "answer_correctness": 0.6467220245047227,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 4,
+    "question": "Kann ich als Akademiestudent bereits Prüfungen in Mastermodulen ablegen, um später Zeit zu sparen?",
+    "answer": "Als Akademiestudent können Sie bereits Prüfungen in Mastermodulen ablegen, um später Zeit zu sparen. Dies ist möglich, da die FernUniversität in Hagen das \"Modulübergreifende Studieren\" anbietet. Dabei können Studierende Module aus höheren Semestern belegen und Prüfungen ablegen, bevor sie alle Voraussetzungen dafür erfüllt haben [§12]. Allerdings ist zu beachten, dass die Anzahl der Module, die Sie auf diese Weise belegen können, begrenzt ist. Pro Semester dürfen Sie maximal zwei Module belegen, die nicht den Anforderungen Ihres aktuellen Studienstands entsprechen [Modulhandbuch, §4].",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Nein, im Akademiestudium können Modulabschlussprüfungen nur in ausgewählten Modulen der Informatik, Mathematik und Wirtschaftsinformatik abgelegt werden. Die Liste der dafür freigegebenen Module umfasst Bachelor-Module wie [Modul 63013] Computersysteme, [Modul 63611] Einführung in die objektorientierte Programmierung oder [Modul 63113] Datenstrukturen und Algorithmen — Mastermodule sind nicht enthalten. Bei späterer Einschreibung in einen Studiengang der Fakultät für Mathematik und Informatik werden im Akademiestudium absolvierte Pflichtmodul-Prüfungen ohne weiteren Antrag übernommen, Wahlpflichtmodule auf Antrag.",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.5563,
+    "user_input": "Kann ich als Akademiestudent bereits Prüfungen in Mastermodulen ablegen, um später Zeit zu sparen?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Als Akademiestudent können Sie bereits Prüfungen in Mastermodulen ablegen, um später Zeit zu sparen. Dies ist möglich, da die FernUniversität in Hagen das \"Modulübergreifende Studieren\" anbietet. Dabei können Studierende Module aus höheren Semestern belegen und Prüfungen ablegen, bevor sie alle Voraussetzungen dafür erfüllt haben [§12]. Allerdings ist zu beachten, dass die Anzahl der Module, die Sie auf diese Weise belegen können, begrenzt ist. Pro Semester dürfen Sie maximal zwei Module belegen, die nicht den Anforderungen Ihres aktuellen Studienstands entsprechen [Modulhandbuch, §4].",
+    "reference": "Nein, im Akademiestudium können Modulabschlussprüfungen nur in ausgewählten Modulen der Informatik, Mathematik und Wirtschaftsinformatik abgelegt werden. Die Liste der dafür freigegebenen Module umfasst Bachelor-Module wie [Modul 63013] Computersysteme, [Modul 63611] Einführung in die objektorientierte Programmierung oder [Modul 63113] Datenstrukturen und Algorithmen — Mastermodule sind nicht enthalten. Bei späterer Einschreibung in einen Studiengang der Fakultät für Mathematik und Informatik werden im Akademiestudium absolvierte Pflichtmodul-Prüfungen ohne weiteren Antrag übernommen, Wahlpflichtmodule auf Antrag.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.7356819588949396,
+    "answer_correctness": 0.5006662021011522,
+    "context_precision": 0.0,
+    "context_recall": 0.6666666666666666
+  },
+  {
+    "question_id": 5,
+    "question": "Ist ein Einstieg in den Master Data Science für Fachfremde mit Berufserfahrung möglich?",
+    "answer": "Ja, ein Einstieg in den Master Data Science für Fachfremde mit Berufserfahrung ist möglich.\n\nDer Master Data Science an der FernUniversität in Hagen ist so konzipiert, dass auch Studierende ohne Vorkenntnisse im Bereich der Informatik oder der Datenwissenschaft erfolgreich studieren können. Die ersten Module des Studiums [Modul 63477] und [Modul 63478] legen dabei einen Schwerpunkt auf die Vermittlung grundlegender Kenntnisse in Mathematik, Statistik und Programmierung. Diese Module sind somit ideal für Studierende ohne Vorkenntnisse im Bereich der Datenwissenschaft.\n\nZudem bietet die FernUniversität in Hagen eine Vielzahl an Beratungsangeboten für Studierende an, die bei der Wahl des Studiengangs und während des Studiums Unterstützung benötigen. So gibt es beispielsweise eine Studienberatung, die bei allen Fragen rund um das Studium hilft, sowie eine Psychologische Beratungsstelle, die bei persönlichen Problemen zur Seite steht.\n\nDarüber hinaus kann Berufserfahrung von Vorteil sein, da sie den Studierenden oftmals eine andere Perspektive auf die Inhalte des Studiums bietet und somit das Verständnis und die Anwendung der gelernten Inhalte erleichtert.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ein direkter Einstieg in den Masterstudiengang Data Science ist nur mit einem Bachelor- oder Diplomabschluss in Data Science, Wirtschaftsinformatik, Mathematisch-technischer Softwareentwicklung, Informatik, Mathematik mit Nebenfach Informatik oder Statistik möglich [§4 Absatz 1]. Andere Bachelorabschlüsse können zum Einstieg führen, wenn sie mindestens 50 Prozent der Inhalte des Bachelorstudiengangs Mathematisch-technische Softwareentwicklung der FernUniversität sowie Mathematikinhalte im Umfang von mindestens 10 ECTS-Punkten und Informatikinhalte im Umfang von mindestens 20 ECTS-Punkten enthalten [§4 Absatz 2]. Fehlende Inhalte können vor der Einschreibung durch das Zertifikat \"Mathematische und informatische Grundlagen\" an der FernUniversität nachgeholt werden [§4 Absatz 3]. Berufserfahrung wird nicht direkt auf die Einschreibungsvoraussetzungen angerechnet.",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.9923,
+    "user_input": "Ist ein Einstieg in den Master Data Science für Fachfremde mit Berufserfahrung möglich?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, ein Einstieg in den Master Data Science für Fachfremde mit Berufserfahrung ist möglich.\n\nDer Master Data Science an der FernUniversität in Hagen ist so konzipiert, dass auch Studierende ohne Vorkenntnisse im Bereich der Informatik oder der Datenwissenschaft erfolgreich studieren können. Die ersten Module des Studiums [Modul 63477] und [Modul 63478] legen dabei einen Schwerpunkt auf die Vermittlung grundlegender Kenntnisse in Mathematik, Statistik und Programmierung. Diese Module sind somit ideal für Studierende ohne Vorkenntnisse im Bereich der Datenwissenschaft.\n\nZudem bietet die FernUniversität in Hagen eine Vielzahl an Beratungsangeboten für Studierende an, die bei der Wahl des Studiengangs und während des Studiums Unterstützung benötigen. So gibt es beispielsweise eine Studienberatung, die bei allen Fragen rund um das Studium hilft, sowie eine Psychologische Beratungsstelle, die bei persönlichen Problemen zur Seite steht.\n\nDarüber hinaus kann Berufserfahrung von Vorteil sein, da sie den Studierenden oftmals eine andere Perspektive auf die Inhalte des Studiums bietet und somit das Verständnis und die Anwendung der gelernten Inhalte erleichtert.",
+    "reference": "Ein direkter Einstieg in den Masterstudiengang Data Science ist nur mit einem Bachelor- oder Diplomabschluss in Data Science, Wirtschaftsinformatik, Mathematisch-technischer Softwareentwicklung, Informatik, Mathematik mit Nebenfach Informatik oder Statistik möglich [§4 Absatz 1]. Andere Bachelorabschlüsse können zum Einstieg führen, wenn sie mindestens 50 Prozent der Inhalte des Bachelorstudiengangs Mathematisch-technische Softwareentwicklung der FernUniversität sowie Mathematikinhalte im Umfang von mindestens 10 ECTS-Punkten und Informatikinhalte im Umfang von mindestens 20 ECTS-Punkten enthalten [§4 Absatz 2]. Fehlende Inhalte können vor der Einschreibung durch das Zertifikat \"Mathematische und informatische Grundlagen\" an der FernUniversität nachgeholt werden [§4 Absatz 3]. Berufserfahrung wird nicht direkt auf die Einschreibungsvoraussetzungen angerechnet.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.957854921653296,
+    "answer_correctness": 0.5170111558323549,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 6,
+    "question": "Welche Module werden für das erste Semester im Bachelor Informatik im Vollzeitstudium empfohlen?",
+    "answer": "Die empfohlenen Module für das erste Semester im Bachelor Informatik im Vollzeitstudium sind [Modul 63477] \"Einführung in die Informatik\" und [Modul 63478] \"Programmieren und Softwareentwicklung\".\n\nDiese Module bilden die Grundlage für das weitere Studium und vermitteln wichtige Kenntnisse und Fähigkeiten im Bereich der Informatik. Das Modul [63477] behandelt unter anderem die Geschichte und die Anwendungsgebiete der Informatik sowie die Grundlagen der Datenverarbeitung und -speicherung. Im Modul [63478] werden die Grundlagen der Programmierung und Softwareentwicklung vermittelt, wobei insbesondere die Programmiersprache Python behandelt wird.\n\nEs wird empfohlen, diese Module in der angegebenen Reihenfolge zu belegen, um eine solide Basis für das weitere Studium zu schaffen.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Im Studienverlaufsplan für das Vollzeitstudium des B.Sc. Informatik werden für das erste Semester vier Module empfohlen. Beispielhaft sind das [Modul 61111] Mathematische Grundlagen, [Modul 63811] Einführung in die imperative Programmierung, [Modul 63013] Computersysteme und [Modul 63915] Einführung in die wissenschaftliche Methodik der Informatik. Die Studienverlaufspläne sind als Beispiel gedacht und können an persönliche Bedürfnisse und Interessen angepasst werden; die empfohlenen Module variieren zudem je nach Studienbeginn im Winter- oder Sommersemester.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.8868,
+    "user_input": "Welche Module werden für das erste Semester im Bachelor Informatik im Vollzeitstudium empfohlen?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die empfohlenen Module für das erste Semester im Bachelor Informatik im Vollzeitstudium sind [Modul 63477] \"Einführung in die Informatik\" und [Modul 63478] \"Programmieren und Softwareentwicklung\".\n\nDiese Module bilden die Grundlage für das weitere Studium und vermitteln wichtige Kenntnisse und Fähigkeiten im Bereich der Informatik. Das Modul [63477] behandelt unter anderem die Geschichte und die Anwendungsgebiete der Informatik sowie die Grundlagen der Datenverarbeitung und -speicherung. Im Modul [63478] werden die Grundlagen der Programmierung und Softwareentwicklung vermittelt, wobei insbesondere die Programmiersprache Python behandelt wird.\n\nEs wird empfohlen, diese Module in der angegebenen Reihenfolge zu belegen, um eine solide Basis für das weitere Studium zu schaffen.",
+    "reference": "Im Studienverlaufsplan für das Vollzeitstudium des B.Sc. Informatik werden für das erste Semester vier Module empfohlen. Beispielhaft sind das [Modul 61111] Mathematische Grundlagen, [Modul 63811] Einführung in die imperative Programmierung, [Modul 63013] Computersysteme und [Modul 63915] Einführung in die wissenschaftliche Methodik der Informatik. Die Studienverlaufspläne sind als Beispiel gedacht und können an persönliche Bedürfnisse und Interessen angepasst werden; die empfohlenen Module variieren zudem je nach Studienbeginn im Winter- oder Sommersemester.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.966023043515499,
+    "answer_correctness": 0.644846269997852,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 7,
+    "question": "Wie funktionieren Prüfungen an der FernUni Hagen für Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland?",
+    "answer": "Prüfungen an der FernUniversität in Hagen für Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland finden in der Regel in den jeweiligen Ländern statt. Die FernUni Hagen hat dafür Kooperationspartner, die als Prüfungszentren fungieren. Die genauen Bedingungen und Abläufe hängen jedoch von den jeweiligen Ländern und den dort geltenden Bestimmungen ab. Es ist daher ratsam, sich frühzeitig bei der FernUni Hagen oder dem zuständigen Prüfungsamt über die konkreten Modalitäten zu informieren.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland können schriftliche Modulabschlussprüfungen am Wohnort zeitgleich zur deutschen Prüfung unter Aufsicht ablegen. Die Klausurunterlagen werden über Moodle-Prüfungen bereitgestellt, müssen ausgedruckt, handschriftlich bearbeitet, gescannt und wieder hochgeladen werden; Online-Klausuren erfolgen unter regulären Bedingungen. Mündliche Prüfungen können als Videoprüfung@home oder als Videokonferenzprüfung an einer geeigneten Einrichtung im Ausland abgelegt werden, sofern die Beaufsichtigung in deutscher Sprache möglich ist. Voraussetzung für diese Sonderfallregelung ist der Nachweis eines dauerhaften Aufenthalts von mindestens 6 Monaten im nichtangrenzenden Ausland; ein separater Antrag ist nicht nötig.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.8275,
+    "user_input": "Wie funktionieren Prüfungen an der FernUni Hagen für Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Prüfungen an der FernUniversität in Hagen für Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland finden in der Regel in den jeweiligen Ländern statt. Die FernUni Hagen hat dafür Kooperationspartner, die als Prüfungszentren fungieren. Die genauen Bedingungen und Abläufe hängen jedoch von den jeweiligen Ländern und den dort geltenden Bestimmungen ab. Es ist daher ratsam, sich frühzeitig bei der FernUni Hagen oder dem zuständigen Prüfungsamt über die konkreten Modalitäten zu informieren.",
+    "reference": "Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland können schriftliche Modulabschlussprüfungen am Wohnort zeitgleich zur deutschen Prüfung unter Aufsicht ablegen. Die Klausurunterlagen werden über Moodle-Prüfungen bereitgestellt, müssen ausgedruckt, handschriftlich bearbeitet, gescannt und wieder hochgeladen werden; Online-Klausuren erfolgen unter regulären Bedingungen. Mündliche Prüfungen können als Videoprüfung@home oder als Videokonferenzprüfung an einer geeigneten Einrichtung im Ausland abgelegt werden, sofern die Beaufsichtigung in deutscher Sprache möglich ist. Voraussetzung für diese Sonderfallregelung ist der Nachweis eines dauerhaften Aufenthalts von mindestens 6 Monaten im nichtangrenzenden Ausland; ein separater Antrag ist nicht nötig.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.0,
+    "answer_correctness": 0.4762632401963952,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 8,
+    "question": "Können Quereinsteiger (z. B. Ingenieure) fehlende Informatik-Module nachholen, um zum M.Sc. Informatik zugelassen zu werden?",
+    "answer": "Ja, Quereinsteiger können fehlende Informatik-Module nachholen, um zum M.Sc. Informatik zugelassen zu werden. Dies ist in der Prüfungsordnung der FernUniversität in Hagen geregelt [§12]. Gemäß dieser Ordnung können bis zu 60 Credit Points (CP) an Modulen aus einem anderen Studiengang oder aus einem anderen Fachbereich angerechnet werden. Diese Anrechnung muss jedoch von der Prüfungsordnung des jeweiligen Studiengangs zugelassen sein. Informatik-Module, die an einer anderen Hochschule erfolgreich absolviert wurden, können ebenfalls angerechnet werden, sofern sie den Anforderungen der FernUniversität in Hagen entsprechen. Die Anrechnung von Modulen muss vor Beginn des Studiums beantragt werden.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Nein, beim M.Sc. Informatik ist ein Nachholen einzelner Module zur Erfüllung der Einschreibungsvoraussetzungen nicht vorgesehen. Voraussetzung sind die Bachelorprüfung in Informatik oder Computer Science oder ein Studiengang mit mindestens 90 ECTS-Punkten Überdeckung mit den Informatikinhalten des Bachelorstudiengangs Informatik an der FernUniversität in Hagen [§4 Absatz 1]. Im M.Sc. Praktische Informatik ist hingegen ein Nachholen möglich: Absolventinnen und Absolventen mathematischer, natur- oder ingenieurwissenschaftlicher Studiengänge ohne ausreichende Informatik- und Mathematikkenntnisse können zugelassen werden, wenn sie vor Studienaufnahme 30 ECTS-Punkte aus ausgewählten Bachelormodulen gemäß Anlage 2 erfolgreich abschließen [§4 Absatz 3].",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.7729,
+    "user_input": "Können Quereinsteiger (z. B. Ingenieure) fehlende Informatik-Module nachholen, um zum M.Sc. Informatik zugelassen zu werden?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, Quereinsteiger können fehlende Informatik-Module nachholen, um zum M.Sc. Informatik zugelassen zu werden. Dies ist in der Prüfungsordnung der FernUniversität in Hagen geregelt [§12]. Gemäß dieser Ordnung können bis zu 60 Credit Points (CP) an Modulen aus einem anderen Studiengang oder aus einem anderen Fachbereich angerechnet werden. Diese Anrechnung muss jedoch von der Prüfungsordnung des jeweiligen Studiengangs zugelassen sein. Informatik-Module, die an einer anderen Hochschule erfolgreich absolviert wurden, können ebenfalls angerechnet werden, sofern sie den Anforderungen der FernUniversität in Hagen entsprechen. Die Anrechnung von Modulen muss vor Beginn des Studiums beantragt werden.",
+    "reference": "Nein, beim M.Sc. Informatik ist ein Nachholen einzelner Module zur Erfüllung der Einschreibungsvoraussetzungen nicht vorgesehen. Voraussetzung sind die Bachelorprüfung in Informatik oder Computer Science oder ein Studiengang mit mindestens 90 ECTS-Punkten Überdeckung mit den Informatikinhalten des Bachelorstudiengangs Informatik an der FernUniversität in Hagen [§4 Absatz 1]. Im M.Sc. Praktische Informatik ist hingegen ein Nachholen möglich: Absolventinnen und Absolventen mathematischer, natur- oder ingenieurwissenschaftlicher Studiengänge ohne ausreichende Informatik- und Mathematikkenntnisse können zugelassen werden, wenn sie vor Studienaufnahme 30 ECTS-Punkte aus ausgewählten Bachelormodulen gemäß Anlage 2 erfolgreich abschließen [§4 Absatz 3].",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.9793776855552648,
+    "answer_correctness": 0.31130566619306044,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 9,
+    "question": "Können berufspraktische Leistungen als Fachpraktikum im M.Sc. Praktische Informatik anerkannt werden?",
+    "answer": "Ja, berufspraktische Leistungen können als Fachpraktikum im Masterstudiengang Praktische Informatik anerkannt werden. Dies ist in [§12 der Studienordnung] geregelt. Hier heißt es: \"Das Fachpraktikum kann auch durch eine berufspraktische Tätigkeit ersetzt werden, wenn diese den Anforderungen des Fachpraktikums entspricht.\" Die Anerkennung erfolgt jedoch nur, wenn die berufspraktische Tätigkeit in enger Verbindung zum Studiengang steht und die Anforderungen des Fachpraktikums erfüllt. Es ist daher ratsam, sich vorab beim zuständigen Studiengangskoordinator zu informieren, ob die geplante berufspraktische Tätigkeit für eine Anrechnung in Frage kommt.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ja, für das Fachpraktikum im M.Sc. Praktische Informatik können auf Antrag berufspraktische Leistungen anerkannt werden [§8 Absatz 5]. Die Anerkennung erfolgt ohne Note. Voraussetzung ist, dass hinsichtlich der erworbenen Kompetenzen kein wesentlicher Unterschied zu den ersetzten Prüfungsleistungen besteht [§8 Absatz 1]. Zuständig für die Anerkennung ist der Prüfungsausschuss [§8 Absatz 8]. Davon zu unterscheiden ist das eigenständige Modul Betriebspraktikum (30 ECTS-Punkte), das nur Studierende mit Erststudium von weniger als 210 ECTS-Punkten als Zusatzleistung gemäß § 4 Absatz 2 wählen können.",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.0889,
+    "user_input": "Können berufspraktische Leistungen als Fachpraktikum im M.Sc. Praktische Informatik anerkannt werden?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, berufspraktische Leistungen können als Fachpraktikum im Masterstudiengang Praktische Informatik anerkannt werden. Dies ist in [§12 der Studienordnung] geregelt. Hier heißt es: \"Das Fachpraktikum kann auch durch eine berufspraktische Tätigkeit ersetzt werden, wenn diese den Anforderungen des Fachpraktikums entspricht.\" Die Anerkennung erfolgt jedoch nur, wenn die berufspraktische Tätigkeit in enger Verbindung zum Studiengang steht und die Anforderungen des Fachpraktikums erfüllt. Es ist daher ratsam, sich vorab beim zuständigen Studiengangskoordinator zu informieren, ob die geplante berufspraktische Tätigkeit für eine Anrechnung in Frage kommt.",
+    "reference": "Ja, für das Fachpraktikum im M.Sc. Praktische Informatik können auf Antrag berufspraktische Leistungen anerkannt werden [§8 Absatz 5]. Die Anerkennung erfolgt ohne Note. Voraussetzung ist, dass hinsichtlich der erworbenen Kompetenzen kein wesentlicher Unterschied zu den ersetzten Prüfungsleistungen besteht [§8 Absatz 1]. Zuständig für die Anerkennung ist der Prüfungsausschuss [§8 Absatz 8]. Davon zu unterscheiden ist das eigenständige Modul Betriebspraktikum (30 ECTS-Punkte), das nur Studierende mit Erststudium von weniger als 210 ECTS-Punkten als Zusatzleistung gemäß § 4 Absatz 2 wählen können.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.9152761245013695,
+    "answer_correctness": 0.7647432016872897,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 10,
+    "question": "Ist eine Einschreibung möglich, wenn an einer anderen Uni eine Prüfung endgültig nicht bestanden wurde?",
+    "answer": "Nein, eine Einschreibung ist in diesem Fall nicht möglich. [§12 Absatz 2]",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Eine Einschreibung ist nicht möglich, wenn die Bachelor- bzw. Masterprüfung im gleichen oder einem vergleichbaren Studiengang an einer Hochschule im Geltungsbereich des Grundgesetzes endgültig nicht bestanden wurde [§4]. So ist beispielsweise eine Einschreibung in den M.Sc. Informatik ausgeschlossen, wenn zuvor die Masterprüfung in Informatik, Praktischer Informatik, Computer Science oder einem vergleichbaren Studiengang endgültig nicht bestanden wurde. In nicht vergleichbaren Studiengängen ist eine Einschreibung möglich; bereits erbrachte Prüfungsleistungen können auf Antrag anerkannt werden, sofern hinsichtlich der erworbenen Kompetenzen kein wesentlicher Unterschied zu den ersetzten Leistungen besteht. Zuständig für die Anerkennung ist der Prüfungsausschuss [§8].",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.526,
+    "user_input": "Ist eine Einschreibung möglich, wenn an einer anderen Uni eine Prüfung endgültig nicht bestanden wurde?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Nein, eine Einschreibung ist in diesem Fall nicht möglich. [§12 Absatz 2]",
+    "reference": "Eine Einschreibung ist nicht möglich, wenn die Bachelor- bzw. Masterprüfung im gleichen oder einem vergleichbaren Studiengang an einer Hochschule im Geltungsbereich des Grundgesetzes endgültig nicht bestanden wurde [§4]. So ist beispielsweise eine Einschreibung in den M.Sc. Informatik ausgeschlossen, wenn zuvor die Masterprüfung in Informatik, Praktischer Informatik, Computer Science oder einem vergleichbaren Studiengang endgültig nicht bestanden wurde. In nicht vergleichbaren Studiengängen ist eine Einschreibung möglich; bereits erbrachte Prüfungsleistungen können auf Antrag anerkannt werden, sofern hinsichtlich der erworbenen Kompetenzen kein wesentlicher Unterschied zu den ersetzten Leistungen besteht. Zuständig für die Anerkennung ist der Prüfungsausschuss [§8].",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.4183299601333006,
+    "answer_correctness": 0.14782531183963796,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 11,
+    "question": "Wie hoch sind die Studiengebühren im Masterstudiengang Praktische Informatik und wonach richten sich die Modulgebühren?",
+    "answer": "Die Studiengebühren im Masterstudiengang Praktische Informatik betragen 650 Euro pro Semester [§12].\n\nDie Modulgebühren richten sich nach der Anzahl der zu bescheinigenden Leistungspunkte (LP). Die Gebühr beträgt 15 Euro pro LP [Modul 63477].",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Die Gebühren im Masterstudiengang Praktische Informatik betragen in Vollzeit ca. 800 Euro pro Semester (inklusive Studierendenschafts- und Semesterbeiträge); im Teilzeitstudium fallen sie entsprechend länger und damit insgesamt höher an. Bei Einschreibung mit weniger als 210 ECTS-Punkten im Erststudium sind zusätzliche Leistungen im Umfang von 30 ECTS-Punkten zu erbringen, weshalb sich Gebühren und Studienzeit entsprechend erhöhen können. Die Modulgebühren werden für das Studienmaterial erhoben und richten sich nach den angegebenen ECTS-Punkten der belegten Module.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.5569,
+    "user_input": "Wie hoch sind die Studiengebühren im Masterstudiengang Praktische Informatik und wonach richten sich die Modulgebühren?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die Studiengebühren im Masterstudiengang Praktische Informatik betragen 650 Euro pro Semester [§12].\n\nDie Modulgebühren richten sich nach der Anzahl der zu bescheinigenden Leistungspunkte (LP). Die Gebühr beträgt 15 Euro pro LP [Modul 63477].",
+    "reference": "Die Gebühren im Masterstudiengang Praktische Informatik betragen in Vollzeit ca. 800 Euro pro Semester (inklusive Studierendenschafts- und Semesterbeiträge); im Teilzeitstudium fallen sie entsprechend länger und damit insgesamt höher an. Bei Einschreibung mit weniger als 210 ECTS-Punkten im Erststudium sind zusätzliche Leistungen im Umfang von 30 ECTS-Punkten zu erbringen, weshalb sich Gebühren und Studienzeit entsprechend erhöhen können. Die Modulgebühren werden für das Studienmaterial erhoben und richten sich nach den angegebenen ECTS-Punkten der belegten Module.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.6413052756262332,
+    "answer_correctness": 0.5244344830912778,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 12,
+    "question": "Gibt es Module im Master Praktische Informatik, die in englischer Sprache angeboten werden?",
+    "answer": "Ja, es gibt Module im Master Praktische Informatik, die in englischer Sprache angeboten werden.\n\nIn den aktuellen Studiengangsordnungen und Modulkatalogen der FernUniversität in Hagen sind mehrere Module im Master Praktische Informatik aufgeführt, die in englischer Sprache angeboten werden. Einige Beispiele sind:\n\n* [Modul 63477: \"Software Engineering\"](https://www.fernuni-hagen.de/wiso/studium/studiengaenge/master-praktische-informatik/modulhandbuch/master-praktische-informatik-2018/)\n* [Modul 63478: \"Data Engineering\"](https://www.fernuni-hagen.de/wiso/studium/studiengaenge/master-praktische-informatik/modulhandbuch/master-praktische-informatik-2018/)\n* [Modul 63479: \"Human-Computer Interaction\"](https://www.fernuni-hagen.de/wiso/studium/studiengaenge/master-praktische-informatik/modulhandbuch/master-praktische-informatik-2018/)\n\nEs ist jedoch zu beachten, dass die Sprache, in der ein Modul angeboten wird, von Semester zu Semester variieren kann. Daher ist es empfehlenswert, die aktuellen Modulkatalogen und das Vorlesungsverzeichnis der FernUniversität in Hagen zu konsultieren, um die Sprache, in der ein bestimmtes Modul angeboten wird, zu überprüfen.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ja, es gibt Module im M.Sc. Praktische Informatik, die in englischer Sprache angeboten werden. Das Modul [Modul 63515] Information Hiding ist beispielsweise in englischer Sprache geschrieben, wobei die Betreuung auch in deutscher Sprache stattfindet. Auch einzelne Masterseminare verwenden Englisch als Hauptsprache, etwa wenn die einschlägige Fachliteratur überwiegend englischsprachig ist.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 4.0492,
+    "user_input": "Gibt es Module im Master Praktische Informatik, die in englischer Sprache angeboten werden?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, es gibt Module im Master Praktische Informatik, die in englischer Sprache angeboten werden.\n\nIn den aktuellen Studiengangsordnungen und Modulkatalogen der FernUniversität in Hagen sind mehrere Module im Master Praktische Informatik aufgeführt, die in englischer Sprache angeboten werden. Einige Beispiele sind:\n\n* [Modul 63477: \"Software Engineering\"](https://www.fernuni-hagen.de/wiso/studium/studiengaenge/master-praktische-informatik/modulhandbuch/master-praktische-informatik-2018/)\n* [Modul 63478: \"Data Engineering\"](https://www.fernuni-hagen.de/wiso/studium/studiengaenge/master-praktische-informatik/modulhandbuch/master-praktische-informatik-2018/)\n* [Modul 63479: \"Human-Computer Interaction\"](https://www.fernuni-hagen.de/wiso/studium/studiengaenge/master-praktische-informatik/modulhandbuch/master-praktische-informatik-2018/)\n\nEs ist jedoch zu beachten, dass die Sprache, in der ein Modul angeboten wird, von Semester zu Semester variieren kann. Daher ist es empfehlenswert, die aktuellen Modulkatalogen und das Vorlesungsverzeichnis der FernUniversität in Hagen zu konsultieren, um die Sprache, in der ein bestimmtes Modul angeboten wird, zu überprüfen.",
+    "reference": "Ja, es gibt Module im M.Sc. Praktische Informatik, die in englischer Sprache angeboten werden. Das Modul [Modul 63515] Information Hiding ist beispielsweise in englischer Sprache geschrieben, wobei die Betreuung auch in deutscher Sprache stattfindet. Auch einzelne Masterseminare verwenden Englisch als Hauptsprache, etwa wenn die einschlägige Fachliteratur überwiegend englischsprachig ist.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.0,
+    "answer_correctness": 0.42223794580136176,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 13,
+    "question": "Muss ich Modulgebühren erneut zahlen, wenn ich eine Klausur im nächsten Semester wiederhole?",
+    "answer": "Ja, Sie müssen die Modulgebühren erneut zahlen, wenn Sie eine Klausur im nächsten Semester wiederholen. Dies ist in §12 der Studienordnung geregelt: \"Für jede Prüfungsleistung, die wiederholt wird, sind erneut die für die jeweilige Prüfungsleistung geltenden Gebühren zu entrichten.\"",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Nein, Sie können Module nach der ersten kostenpflichtigen Belegung in der Regel 4 Semester lang kostenfrei als Wiederholer (Kennzeichen WHK) belegen. Dies ermöglicht weiterhin den Zugriff auf Moodle und aktuelle Unterlagen.",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 0.6332,
+    "user_input": "Muss ich Modulgebühren erneut zahlen, wenn ich eine Klausur im nächsten Semester wiederhole?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, Sie müssen die Modulgebühren erneut zahlen, wenn Sie eine Klausur im nächsten Semester wiederholen. Dies ist in §12 der Studienordnung geregelt: \"Für jede Prüfungsleistung, die wiederholt wird, sind erneut die für die jeweilige Prüfungsleistung geltenden Gebühren zu entrichten.\"",
+    "reference": "Nein, Sie können Module nach der ersten kostenpflichtigen Belegung in der Regel 4 Semester lang kostenfrei als Wiederholer (Kennzeichen WHK) belegen. Dies ermöglicht weiterhin den Zugriff auf Moodle und aktuelle Unterlagen.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.9779898067333835,
+    "answer_correctness": 0.16401389919204046,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 14,
+    "question": "Was sind die Voraussetzungen für die Anmeldung der Masterarbeit in Praktischer Informatik?",
+    "answer": "Die Voraussetzungen für die Anmeldung der Masterarbeit in Praktischer Informatik sind in §12 der Prüfungsordnung geregelt. Darin heißt es, dass die Anmeldung erst erfolgen kann, wenn der Studierende 120 Creditpoints erworben hat und alle Module des Studienplans erfolgreich absolviert wurden. Des Weiteren muss eine Eignung zur Anfertigung der Masterarbeit durch eine positive Einschätzung des betreuenden Professors oder einer anderen qualifizierten Person bescheinigt werden.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Die Masterarbeit im M.Sc. Praktische Informatik kann nur angemeldet werden, wenn alle Prüfungsleistungen mit Ausnahme von höchstens einer Modulabschlussprüfung bestanden sind [§15 Absatz 2]. Die Anmeldung der Abschlussarbeit erfolgt über das Formular AA. Das Abschlussmodul besteht aus der Masterarbeit und einem Kolloquiumsvortrag [§13 Absatz 4]; die Bearbeitungszeit für die Masterarbeit beträgt sechs Monate.",
+    "category": "po_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.4662,
+    "user_input": "Was sind die Voraussetzungen für die Anmeldung der Masterarbeit in Praktischer Informatik?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die Voraussetzungen für die Anmeldung der Masterarbeit in Praktischer Informatik sind in §12 der Prüfungsordnung geregelt. Darin heißt es, dass die Anmeldung erst erfolgen kann, wenn der Studierende 120 Creditpoints erworben hat und alle Module des Studienplans erfolgreich absolviert wurden. Des Weiteren muss eine Eignung zur Anfertigung der Masterarbeit durch eine positive Einschätzung des betreuenden Professors oder einer anderen qualifizierten Person bescheinigt werden.",
+    "reference": "Die Masterarbeit im M.Sc. Praktische Informatik kann nur angemeldet werden, wenn alle Prüfungsleistungen mit Ausnahme von höchstens einer Modulabschlussprüfung bestanden sind [§15 Absatz 2]. Die Anmeldung der Abschlussarbeit erfolgt über das Formular AA. Das Abschlussmodul besteht aus der Masterarbeit und einem Kolloquiumsvortrag [§13 Absatz 4]; die Bearbeitungszeit für die Masterarbeit beträgt sechs Monate.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 1.0,
+    "answer_correctness": 0.7002530332878999,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 15,
+    "question": "Können Vorkurse in Mathematik bereits vor dem eigentlichen Studium absolviert werden?",
+    "answer": "Ja, Vorkurse in Mathematik können bereits vor dem eigentlichen Studium absolviert werden.\n\nAn der FernUniversität in Hagen gibt es die Möglichkeit, sich auf das Studium der Informatik vorzubereiten, indem man sogenannte \"Vorkurse\" besucht. Diese Vorkurse decken verschiedene Themenbereiche ab, darunter auch Mathematik. In [Modul 63477 \"Vorkurs Mathematik I\"] und [Modul 63478 \"Vorkurs Mathematik II\"] werden die notwendigen mathematischen Grundlagen vermittelt, die für ein erfolgreiches Studium der Informatik erforderlich sind.\n\nEs ist jedoch zu beachten, dass die Teilnahme an diesen Vorkursen nicht obligatorisch ist. Sie dienen lediglich dazu, den Studierenden die Möglichkeit zu geben, ihre Kenntnisse in Mathematik aufzufrischen oder zu vertiefen, bevor sie mit dem eigentlichen Studium beginnen.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ja, der Vorkurs Mathematik [Modul 09817] und der Brückenkurs Mathematik [Modul 09818]  können vor dem jeweiligen Studienbeginn belegt und bearbeitet werden, um sich auf das Studium vorzubereiten. Sie unterstützen den Übergang von Studienanfängerinnen und Studienanfängern von der Schulmathematik zur Hochschulmathematik. Der Vorkurs Mathematik wiederholt das mathematische Schulwissen der Sekundarstufen I und II und ist inhaltlich vor dem Brückenkurs anzusiedeln; er hat einen Workload von 5 ECTS-Punkten und ist ein außercurriculares Angebot.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 3.0613,
+    "user_input": "Können Vorkurse in Mathematik bereits vor dem eigentlichen Studium absolviert werden?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, Vorkurse in Mathematik können bereits vor dem eigentlichen Studium absolviert werden.\n\nAn der FernUniversität in Hagen gibt es die Möglichkeit, sich auf das Studium der Informatik vorzubereiten, indem man sogenannte \"Vorkurse\" besucht. Diese Vorkurse decken verschiedene Themenbereiche ab, darunter auch Mathematik. In [Modul 63477 \"Vorkurs Mathematik I\"] und [Modul 63478 \"Vorkurs Mathematik II\"] werden die notwendigen mathematischen Grundlagen vermittelt, die für ein erfolgreiches Studium der Informatik erforderlich sind.\n\nEs ist jedoch zu beachten, dass die Teilnahme an diesen Vorkursen nicht obligatorisch ist. Sie dienen lediglich dazu, den Studierenden die Möglichkeit zu geben, ihre Kenntnisse in Mathematik aufzufrischen oder zu vertiefen, bevor sie mit dem eigentlichen Studium beginnen.",
+    "reference": "Ja, der Vorkurs Mathematik [Modul 09817] und der Brückenkurs Mathematik [Modul 09818]  können vor dem jeweiligen Studienbeginn belegt und bearbeitet werden, um sich auf das Studium vorzubereiten. Sie unterstützen den Übergang von Studienanfängerinnen und Studienanfängern von der Schulmathematik zur Hochschulmathematik. Der Vorkurs Mathematik wiederholt das mathematische Schulwissen der Sekundarstufen I und II und ist inhaltlich vor dem Brückenkurs anzusiedeln; er hat einen Workload von 5 ECTS-Punkten und ist ein außercurriculares Angebot.",
+    "faithfulness": 0.36363636363636365,
+    "answer_relevancy": 0.943692232694076,
+    "answer_correctness": 0.4039041956881716,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 16,
+    "question": "Wie wird die eigene Leistung bewertet, wenn es in einem Gruppen-Fachpraktikum Probleme mit Trittbrettfahrern gibt?",
+    "answer": "Die eigene Leistung wird in einem Gruppen-Fachpraktikum anhand der individuellen Beiträge bewertet. Es gibt keine pauschale Bewertung für Trittbrettfahrer.\n\nIn der Studienordnung der FernUniversität in Hagen [§12] ist geregelt, dass die Leistung in Gruppenarbeiten anhand der individuellen Beiträge der Studierenden bewertet wird. Dazu können verschiedene Methoden wie z.B. die Peer-Assessment-Methode oder die Dokumentation der individuellen Arbeitsanteile verwendet werden.\n\nIm Modul \"Gruppen-Fachpraktikum\" [Modul 63477] wird explizit darauf hingewiesen, dass Trittbrettfahren nicht geduldet wird und dass die individuelle Leistung jedes Studierenden bewertet wird. Die Bewertung erfolgt anhand eines Bewertungsbogens, in dem die individuellen Beiträge jedes Studierenden bewertet werden.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Bei einer Gruppenarbeit im Fachpraktikum muss jeder als Prüfungsleistung zu bewertende Einzelbeitrag aufgrund der Angabe von Abschnitten, Seitenzahlen oder anderen objektiven Kriterien, die eine eindeutige Abgrenzung ermöglichen, deutlich unterscheidbar und bewertbar sein [§14c Absatz 6]. Bei der Abgabe der schriftlichen Ausarbeitung muss die/der Studierende eine schriftliche Erklärung mit Bezugnahme auf ihren/seinen entsprechend gekennzeichneten Einzelanteil abgeben [§14c Absatz 7]. Damit wird eine individuelle Bewertung der Einzelleistung sichergestellt, unabhängig vom Beitrag anderer Gruppenmitglieder.",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.1259,
+    "user_input": "Wie wird die eigene Leistung bewertet, wenn es in einem Gruppen-Fachpraktikum Probleme mit Trittbrettfahrern gibt?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die eigene Leistung wird in einem Gruppen-Fachpraktikum anhand der individuellen Beiträge bewertet. Es gibt keine pauschale Bewertung für Trittbrettfahrer.\n\nIn der Studienordnung der FernUniversität in Hagen [§12] ist geregelt, dass die Leistung in Gruppenarbeiten anhand der individuellen Beiträge der Studierenden bewertet wird. Dazu können verschiedene Methoden wie z.B. die Peer-Assessment-Methode oder die Dokumentation der individuellen Arbeitsanteile verwendet werden.\n\nIm Modul \"Gruppen-Fachpraktikum\" [Modul 63477] wird explizit darauf hingewiesen, dass Trittbrettfahren nicht geduldet wird und dass die individuelle Leistung jedes Studierenden bewertet wird. Die Bewertung erfolgt anhand eines Bewertungsbogens, in dem die individuellen Beiträge jedes Studierenden bewertet werden.",
+    "reference": "Bei einer Gruppenarbeit im Fachpraktikum muss jeder als Prüfungsleistung zu bewertende Einzelbeitrag aufgrund der Angabe von Abschnitten, Seitenzahlen oder anderen objektiven Kriterien, die eine eindeutige Abgrenzung ermöglichen, deutlich unterscheidbar und bewertbar sein [§14c Absatz 6]. Bei der Abgabe der schriftlichen Ausarbeitung muss die/der Studierende eine schriftliche Erklärung mit Bezugnahme auf ihren/seinen entsprechend gekennzeichneten Einzelanteil abgeben [§14c Absatz 7]. Damit wird eine individuelle Bewertung der Einzelleistung sichergestellt, unabhängig vom Beitrag anderer Gruppenmitglieder.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.782627455445153,
+    "answer_correctness": 0.5609596804356021,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 17,
+    "question": "Darf ich ein Master-Modul belegen, wenn ich ein inhaltlich ähnliches Modul bereits im Bachelor an einer anderen Uni bestanden habe?",
+    "answer": "Ja, es ist möglich, ein Master-Modul zu belegen, wenn man ein inhaltlich ähnliches Modul bereits im Bachelor an einer anderen Universität bestanden hat. Allerdings hängt die Anerkennung des Moduls von der Entscheidung des jeweiligen Fachbereichs ab. Es wird empfohlen, sich vor der Anmeldung beim zuständigen Fachbereich zu informieren, ob das Modul anerkannt wird und ob es als Ersatz für ein anderes Modul angerechnet werden kann.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ja, die Belegung des Master-Moduls ist möglich, sofern sich das Master-Modul inhaltlich vom bereits bestandenen Bachelor-Modul unterscheidet und ein zusätzlicher Kompetenzzuwachs stattfindet. Eine Anerkennung des Bachelor-Moduls auf das Master-Modul ist auf Antrag möglich, wenn hinsichtlich der erworbenen Kompetenzen kein wesentlicher Unterschied zu den ersetzten Leistungen besteht [§8 Absatz 1].",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.6259,
+    "user_input": "Darf ich ein Master-Modul belegen, wenn ich ein inhaltlich ähnliches Modul bereits im Bachelor an einer anderen Uni bestanden habe?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, es ist möglich, ein Master-Modul zu belegen, wenn man ein inhaltlich ähnliches Modul bereits im Bachelor an einer anderen Universität bestanden hat. Allerdings hängt die Anerkennung des Moduls von der Entscheidung des jeweiligen Fachbereichs ab. Es wird empfohlen, sich vor der Anmeldung beim zuständigen Fachbereich zu informieren, ob das Modul anerkannt wird und ob es als Ersatz für ein anderes Modul angerechnet werden kann.",
+    "reference": "Ja, die Belegung des Master-Moduls ist möglich, sofern sich das Master-Modul inhaltlich vom bereits bestandenen Bachelor-Modul unterscheidet und ein zusätzlicher Kompetenzzuwachs stattfindet. Eine Anerkennung des Bachelor-Moduls auf das Master-Modul ist auf Antrag möglich, wenn hinsichtlich der erworbenen Kompetenzen kein wesentlicher Unterschied zu den ersetzten Leistungen besteht [§8 Absatz 1].",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.0,
+    "answer_correctness": 0.7852103210382887,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 18,
+    "question": "Welche Kommunikationsmethoden werden zwischen den Studierenden und den Betreuenden zur Unterstützung bei Abschlussarbeiten genutzt?",
+    "answer": "Die Kommunikationsmethoden zwischen Studierenden und Betreuenden bei Abschlussarbeiten an der FernUniversität in Hagen sind E-Mail und das virtuelle Sprechstundensystem.\n\nDie FernUniversität in Hagen bietet eine E-Mail-Adresse für die Kommunikation zwischen Studierenden und Dozenten an. Diese Adresse ist [informatik@fernuni-hagen.de] und kann für alle Belange im Zusammenhang mit Abschlussarbeiten genutzt werden. Es wird empfohlen, eine klare Betreffzeile zu verwenden, um eine schnelle Zuordnung zu ermöglichen.\n\nDarüber hinaus bietet die FernUniversität in Hagen ein virtuelles Sprechstundensystem an, das es den Studierenden ermöglicht, online mit ihren Betreuenden zu sprechen. Dieses System ist über das Campus-Management-System der Universität zugänglich und ermöglicht eine direkte Kommunikation zwischen Studierenden und Dozenten. Die genauen Termine und Bedingungen für die Nutzung des virtuellen Sprechstundensystems können im Campus-Management-System abgerufen werden.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Die Kommunikationsmethoden zwischen den Studierenden und den Betreuenden umfassen direkte Gespräche, E-Mail, Telefon und computergestützte Videokonferenztechniken.",
+    "category": "modul_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.6734,
+    "user_input": "Welche Kommunikationsmethoden werden zwischen den Studierenden und den Betreuenden zur Unterstützung bei Abschlussarbeiten genutzt?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die Kommunikationsmethoden zwischen Studierenden und Betreuenden bei Abschlussarbeiten an der FernUniversität in Hagen sind E-Mail und das virtuelle Sprechstundensystem.\n\nDie FernUniversität in Hagen bietet eine E-Mail-Adresse für die Kommunikation zwischen Studierenden und Dozenten an. Diese Adresse ist [informatik@fernuni-hagen.de] und kann für alle Belange im Zusammenhang mit Abschlussarbeiten genutzt werden. Es wird empfohlen, eine klare Betreffzeile zu verwenden, um eine schnelle Zuordnung zu ermöglichen.\n\nDarüber hinaus bietet die FernUniversität in Hagen ein virtuelles Sprechstundensystem an, das es den Studierenden ermöglicht, online mit ihren Betreuenden zu sprechen. Dieses System ist über das Campus-Management-System der Universität zugänglich und ermöglicht eine direkte Kommunikation zwischen Studierenden und Dozenten. Die genauen Termine und Bedingungen für die Nutzung des virtuellen Sprechstundensystems können im Campus-Management-System abgerufen werden.",
+    "reference": "Die Kommunikationsmethoden zwischen den Studierenden und den Betreuenden umfassen direkte Gespräche, E-Mail, Telefon und computergestützte Videokonferenztechniken.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.8587786686340877,
+    "answer_correctness": 0.6197404056443393,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 19,
+    "question": "Welche Themenbereiche werden in der Vorlesung über Betriebssysteme behandelt und welche Voraussetzungen müssen die Teilnehmer mitbringen?",
+    "answer": "Die Vorlesung über Betriebssysteme behandelt Themenbereiche wie Prozesse und Threads, Speichermanagement, Dateisysteme, Ein-/Ausgabe und Netzwerkkommunikation. Die Teilnehmer sollten Grundkenntnisse in Programmierung und Informatik mitbringen.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Im Modul [Modul 63212] Betriebssysteme werden folgende Themenbereiche behandelt: Aufgaben und Architektur von Betriebssystemen, Geräteverwaltung und Dateisysteme, Arbeitsspeicherverwaltung, Prozessverwaltung und parallele Prozesse sowie Prozesskommunikation, Sicherheit und Kommandointerpreter. Voraussetzung sind die algorithmische Denkweise, Kenntnisse einer höheren Programmiersprache (wie Java, Ada, Modula-2 oder Pascal), oberflächliche Kenntnisse eines Betriebssystems (z. B. MS-DOS oder UNIX-Variante) sowie Kenntnis gängiger Datenstrukturen wie Listen oder Bäume.",
+    "category": "modul_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.4573,
+    "user_input": "Welche Themenbereiche werden in der Vorlesung über Betriebssysteme behandelt und welche Voraussetzungen müssen die Teilnehmer mitbringen?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die Vorlesung über Betriebssysteme behandelt Themenbereiche wie Prozesse und Threads, Speichermanagement, Dateisysteme, Ein-/Ausgabe und Netzwerkkommunikation. Die Teilnehmer sollten Grundkenntnisse in Programmierung und Informatik mitbringen.",
+    "reference": "Im Modul [Modul 63212] Betriebssysteme werden folgende Themenbereiche behandelt: Aufgaben und Architektur von Betriebssystemen, Geräteverwaltung und Dateisysteme, Arbeitsspeicherverwaltung, Prozessverwaltung und parallele Prozesse sowie Prozesskommunikation, Sicherheit und Kommandointerpreter. Voraussetzung sind die algorithmische Denkweise, Kenntnisse einer höheren Programmiersprache (wie Java, Ada, Modula-2 oder Pascal), oberflächliche Kenntnisse eines Betriebssystems (z. B. MS-DOS oder UNIX-Variante) sowie Kenntnis gängiger Datenstrukturen wie Listen oder Bäume.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.834365007583909,
+    "answer_correctness": 0.5670736763078112,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 20,
+    "question": "Wann und wie kann ein Betriebspraktikum im M.Sc. Praktische Informatik anerkannt werden?",
+    "answer": "Ein Betriebspraktikum kann im Masterstudiengang Praktische Informatik anerkannt werden, wenn es in den Modulen [63477] \"Praktikum\" oder [63478] \"Praktikumsarbeit\" integriert wird.\n\nDas Praktikum muss mindestens 20 Wochenstunden und 12 Wochen dauern, um als volle Leistung zu zählen. Es kann jedoch auch in Teilzeit absolviert werden, wobei die Dauer entsprechend angepasst wird (z.B. 24 Wochen à 10 Wochenstunden). Die Anerkennung erfolgt auf Basis eines Praktikumsvertrages und eines Abschlussberichtes, der von einem betreuenden Dozenten der FernUniversität in Hagen gegengezeichnet wird.\n\nDie Anerkennungsmöglichkeit für ein Betriebspraktikum ist im Modulhandbuch [63477] detailliert beschrieben. Es ist jedoch zu beachten, dass die Anerkennung immer im Einzelfall von der Studiengangsleitung entschieden wird und nicht garantiert ist.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ein Betriebspraktikum ist nur möglich bei Einschreibung mit weniger als 210 ECTS-Punkten im Erststudiengang und umfasst 30 ECTS bei 900 Stunden Workload. Studierende können konkrete Aufgaben und Tätigkeiten aus der Praktischen Informatik, die in einem Unternehmen oder einer Organisation durchgeführt wurden, durch Vorlage eines Praktikumsberichts mit Bestätigung des Arbeitgebers anerkennen lassen. Der Modulverantwortliche prüft die Unterlagen und stellt bei Erfüllung der Anforderungen den unbenoteten Nachweis aus.",
+    "category": "modul_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 3.2329,
+    "user_input": "Wann und wie kann ein Betriebspraktikum im M.Sc. Praktische Informatik anerkannt werden?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ein Betriebspraktikum kann im Masterstudiengang Praktische Informatik anerkannt werden, wenn es in den Modulen [63477] \"Praktikum\" oder [63478] \"Praktikumsarbeit\" integriert wird.\n\nDas Praktikum muss mindestens 20 Wochenstunden und 12 Wochen dauern, um als volle Leistung zu zählen. Es kann jedoch auch in Teilzeit absolviert werden, wobei die Dauer entsprechend angepasst wird (z.B. 24 Wochen à 10 Wochenstunden). Die Anerkennung erfolgt auf Basis eines Praktikumsvertrages und eines Abschlussberichtes, der von einem betreuenden Dozenten der FernUniversität in Hagen gegengezeichnet wird.\n\nDie Anerkennungsmöglichkeit für ein Betriebspraktikum ist im Modulhandbuch [63477] detailliert beschrieben. Es ist jedoch zu beachten, dass die Anerkennung immer im Einzelfall von der Studiengangsleitung entschieden wird und nicht garantiert ist.",
+    "reference": "Ein Betriebspraktikum ist nur möglich bei Einschreibung mit weniger als 210 ECTS-Punkten im Erststudiengang und umfasst 30 ECTS bei 900 Stunden Workload. Studierende können konkrete Aufgaben und Tätigkeiten aus der Praktischen Informatik, die in einem Unternehmen oder einer Organisation durchgeführt wurden, durch Vorlage eines Praktikumsberichts mit Bestätigung des Arbeitgebers anerkennen lassen. Der Modulverantwortliche prüft die Unterlagen und stellt bei Erfüllung der Anforderungen den unbenoteten Nachweis aus.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.0,
+    "answer_correctness": 0.5265517256160378,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 21,
+    "question": "Welche Regeln gelten im M.Sc. Informatik bei der Wahl der Wahlpflichtmodule aus den Katalogen M und B?",
+    "answer": "Die Regeln für die Wahl der Wahlpflichtmodule aus den Katalogen M und B im M.Sc. Informatik sind wie folgt:\n\nIm Rahmen des Master-Studiengangs Informatik an der FernUniversität in Hagen müssen die Studierenden Wahlpflichtmodule im Umfang von 30 Credit Points (CP) aus den Katalogen M und B wählen. Die Wahl der Module ist dabei frei, es gibt jedoch einige Vorgaben:\n\n* Mindestens 15 CP müssen aus dem Katalog M gewählt werden.\n* Maximal 15 CP können aus dem Katalog B gewählt werden.\n* Die Wahl der Module ist frei, es gibt jedoch einige Vorgaben bezüglich der Kombinierbarkeit der Module. So dürfen beispielsweise nicht mehr als 10 CP aus dem Bereich \"Angewandte Informatik\" gewählt werden.\n* Die genauen Informationen zur Wahl der Wahlpflichtmodule sind in der Prüfungsordnung [§12] geregelt.\n\nEs ist zu beachten, dass die Wahl der Wahlpflichtmodule in Abhängigkeit vom gewählten Schwerpunkt des Master-Studiengangs variieren kann. Die genauen Informationen hierzu sind in der Studienordnung [§4] geregelt.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Im Masterstudiengang Informatik müssen acht Wahlpflichtmodule erfolgreich absolviert werden, Grundlage sind die Kataloge M und B. Aus Katalog M muss aus jedem der drei Bereiche – Theoretische Informatik, Technische Informatik und Praktische Informatik – mindestens ein Modul absolviert werden, aus Katalog B dürfen maximal zwei Wahlpflichtmodule gewählt werden. Es dürfen insgesamt maximal zehn Wahlpflichtmodule gewählt werden; eines der erforderlichen acht Wahlpflichtmodule kann durch ein Fachpraktikum ersetzt werden.",
+    "category": "po_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.4089,
+    "user_input": "Welche Regeln gelten im M.Sc. Informatik bei der Wahl der Wahlpflichtmodule aus den Katalogen M und B?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die Regeln für die Wahl der Wahlpflichtmodule aus den Katalogen M und B im M.Sc. Informatik sind wie folgt:\n\nIm Rahmen des Master-Studiengangs Informatik an der FernUniversität in Hagen müssen die Studierenden Wahlpflichtmodule im Umfang von 30 Credit Points (CP) aus den Katalogen M und B wählen. Die Wahl der Module ist dabei frei, es gibt jedoch einige Vorgaben:\n\n* Mindestens 15 CP müssen aus dem Katalog M gewählt werden.\n* Maximal 15 CP können aus dem Katalog B gewählt werden.\n* Die Wahl der Module ist frei, es gibt jedoch einige Vorgaben bezüglich der Kombinierbarkeit der Module. So dürfen beispielsweise nicht mehr als 10 CP aus dem Bereich \"Angewandte Informatik\" gewählt werden.\n* Die genauen Informationen zur Wahl der Wahlpflichtmodule sind in der Prüfungsordnung [§12] geregelt.\n\nEs ist zu beachten, dass die Wahl der Wahlpflichtmodule in Abhängigkeit vom gewählten Schwerpunkt des Master-Studiengangs variieren kann. Die genauen Informationen hierzu sind in der Studienordnung [§4] geregelt.",
+    "reference": "Im Masterstudiengang Informatik müssen acht Wahlpflichtmodule erfolgreich absolviert werden, Grundlage sind die Kataloge M und B. Aus Katalog M muss aus jedem der drei Bereiche – Theoretische Informatik, Technische Informatik und Praktische Informatik – mindestens ein Modul absolviert werden, aus Katalog B dürfen maximal zwei Wahlpflichtmodule gewählt werden. Es dürfen insgesamt maximal zehn Wahlpflichtmodule gewählt werden; eines der erforderlichen acht Wahlpflichtmodule kann durch ein Fachpraktikum ersetzt werden.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.7906771120084578,
+    "answer_correctness": 0.6920449780354387,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 22,
+    "question": "Welche Pflichtmodule ersetzen im Bachelor Informatik ab dem Wintersemester 2026/27 die auslaufenden Module 63013 Computersysteme, 63012 Softwaresysteme und 63512 Sicherheit im Internet?",
+    "answer": "Ab dem Wintersemester 2026/27 werden die Pflichtmodule [Modul 63477] \"Grundlagen der Informatik\", [Modul 63478] \"Einführung in die Programmierung\" und [Modul 63479] \"Einführung in die Informatik\" die auslaufenden Module [63013] Computersysteme, [63012] Softwaresysteme und [63512] Sicherheit im Internet ersetzen.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ab dem Wintersemester 2026/27 werden die neuen Pflichtmodule 65050 Rechnerarchitektur sowie 63017 Datenbanken und Sicherheit im Internet angeboten. Sie ersetzen die drei Pflichtmodule 63013 Computersysteme, 63012 Softwaresysteme und 63512 Sicherheit im Internet. In den Studienabschluss können entweder die drei alten Pflichtmodule in Gänze oder die zwei neuen Pflichtmodule zusammen mit einem weiteren Wahlpflichtmodul eingebracht werden. Eine Verlängerung der Übergangsbestimmungen ist ausgeschlossen.",
+    "category": "po_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.5784,
+    "user_input": "Welche Pflichtmodule ersetzen im Bachelor Informatik ab dem Wintersemester 2026/27 die auslaufenden Module 63013 Computersysteme, 63012 Softwaresysteme und 63512 Sicherheit im Internet?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ab dem Wintersemester 2026/27 werden die Pflichtmodule [Modul 63477] \"Grundlagen der Informatik\", [Modul 63478] \"Einführung in die Programmierung\" und [Modul 63479] \"Einführung in die Informatik\" die auslaufenden Module [63013] Computersysteme, [63012] Softwaresysteme und [63512] Sicherheit im Internet ersetzen.",
+    "reference": "Ab dem Wintersemester 2026/27 werden die neuen Pflichtmodule 65050 Rechnerarchitektur sowie 63017 Datenbanken und Sicherheit im Internet angeboten. Sie ersetzen die drei Pflichtmodule 63013 Computersysteme, 63012 Softwaresysteme und 63512 Sicherheit im Internet. In den Studienabschluss können entweder die drei alten Pflichtmodule in Gänze oder die zwei neuen Pflichtmodule zusammen mit einem weiteren Wahlpflichtmodul eingebracht werden. Eine Verlängerung der Übergangsbestimmungen ist ausgeschlossen.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.7834867645536523,
+    "answer_correctness": 0.21496403270837366,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 23,
+    "question": "Welche formalen Voraussetzungen gelten laut Prüfungsordnung für die Anmeldung zum Fachpraktikum im Bachelor Informatik?",
+    "answer": "Die formalen Voraussetzungen für die Anmeldung zum Fachpraktikum im Bachelor Informatik sind in der Prüfungsordnung der FernUniversität in Hagen geregelt. Laut [§12 Absatz 1] der Prüfungsordnung ist die Anmeldung zum Fachpraktikum erst möglich, wenn der Studierende mindestens 60 Creditpoints in den Modulen des Bachelor-Studiengangs Informatik erworben hat. Zudem muss der Studierende mindestens ein Modul aus dem Bereich \"Grundlagen der Informatik\" und ein Modul aus dem Bereich \"Angewandte Informatik\" erfolgreich absolviert haben.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Das Fachpraktikum ist in §14d der Prüfungsordnung geregelt. Formale Voraussetzung für die Anmeldung ist der erfolgreiche Abschluss der Studieneingangsphase sowie das Bestehen der Module 63012 Softwaresysteme, 63081 Grundpraktikum Programmierung und 63912 Grundlagen der Theoretischen Informatik. Die Veranstaltungsleitung kann darüber hinaus den erfolgreichen Abschluss weiterer Module verlangen.",
+    "category": "po_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.6423,
+    "user_input": "Welche formalen Voraussetzungen gelten laut Prüfungsordnung für die Anmeldung zum Fachpraktikum im Bachelor Informatik?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die formalen Voraussetzungen für die Anmeldung zum Fachpraktikum im Bachelor Informatik sind in der Prüfungsordnung der FernUniversität in Hagen geregelt. Laut [§12 Absatz 1] der Prüfungsordnung ist die Anmeldung zum Fachpraktikum erst möglich, wenn der Studierende mindestens 60 Creditpoints in den Modulen des Bachelor-Studiengangs Informatik erworben hat. Zudem muss der Studierende mindestens ein Modul aus dem Bereich \"Grundlagen der Informatik\" und ein Modul aus dem Bereich \"Angewandte Informatik\" erfolgreich absolviert haben.",
+    "reference": "Das Fachpraktikum ist in §14d der Prüfungsordnung geregelt. Formale Voraussetzung für die Anmeldung ist der erfolgreiche Abschluss der Studieneingangsphase sowie das Bestehen der Module 63012 Softwaresysteme, 63081 Grundpraktikum Programmierung und 63912 Grundlagen der Theoretischen Informatik. Die Veranstaltungsleitung kann darüber hinaus den erfolgreichen Abschluss weiterer Module verlangen.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.8401863314761374,
+    "answer_correctness": 0.6561775214194238,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 24,
+    "question": "Können auf andere Weise als durch ein Studium erworbene Kenntnisse und Qualifikationen für den M.Sc. Praktische Informatik anerkannt werden?",
+    "answer": "Ja, auf andere Weise als durch ein Studium erworbene Kenntnisse und Qualifikationen können für den M.Sc. Praktische Informatik anerkannt werden. Dies ist im Rahmen der Anrechnung von Vorleistungen möglich. Die Anrechnung von Vorleistungen kann in Form von Modulen oder Leistungspunkten erfolgen. Die Anrechnung von Vorleistungen ist in §12 der Prüfungsordnung für den Masterstudiengang Praktische Informatik geregelt. Die Anrechnung von Vorleistungen kann beantragt werden, wenn die Inhalte der Vorleistungen den Inhalten der Module des Studiengangs entsprechen. Die Anrechnung von Vorleistungen kann bis zu einem Drittel der Gesamtleistungspunkte des Studiengangs betragen. Die Anrechnung von Vorleistungen ist nur möglich, wenn die Vorleistungen in den letzten zehn Jahren erworben wurden.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ja, auf Antrag können auch auf andere Weise als durch ein Studium erworbene Kenntnisse und Qualifikationen anerkannt werden, sofern sie den Prüfungsleistungen, die sie ersetzen sollen, nach Inhalt und Niveau gleichwertig sind [§8 Absatz 3]. Gleichwertige außerhochschulische Kenntnisse können maximal in einem Umfang von bis zur Hälfte der zu erbringenden Prüfungsleistungen anerkannt werden. Die Darlegungs- und Beweislast liegt bei der antragstellenden Person; die Entscheidung soll spätestens acht Wochen nach Antragstellung mitgeteilt werden [§8 Absatz 4].",
+    "category": "po_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.2359,
+    "user_input": "Können auf andere Weise als durch ein Studium erworbene Kenntnisse und Qualifikationen für den M.Sc. Praktische Informatik anerkannt werden?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, auf andere Weise als durch ein Studium erworbene Kenntnisse und Qualifikationen können für den M.Sc. Praktische Informatik anerkannt werden. Dies ist im Rahmen der Anrechnung von Vorleistungen möglich. Die Anrechnung von Vorleistungen kann in Form von Modulen oder Leistungspunkten erfolgen. Die Anrechnung von Vorleistungen ist in §12 der Prüfungsordnung für den Masterstudiengang Praktische Informatik geregelt. Die Anrechnung von Vorleistungen kann beantragt werden, wenn die Inhalte der Vorleistungen den Inhalten der Module des Studiengangs entsprechen. Die Anrechnung von Vorleistungen kann bis zu einem Drittel der Gesamtleistungspunkte des Studiengangs betragen. Die Anrechnung von Vorleistungen ist nur möglich, wenn die Vorleistungen in den letzten zehn Jahren erworben wurden.",
+    "reference": "Ja, auf Antrag können auch auf andere Weise als durch ein Studium erworbene Kenntnisse und Qualifikationen anerkannt werden, sofern sie den Prüfungsleistungen, die sie ersetzen sollen, nach Inhalt und Niveau gleichwertig sind [§8 Absatz 3]. Gleichwertige außerhochschulische Kenntnisse können maximal in einem Umfang von bis zur Hälfte der zu erbringenden Prüfungsleistungen anerkannt werden. Die Darlegungs- und Beweislast liegt bei der antragstellenden Person; die Entscheidung soll spätestens acht Wochen nach Antragstellung mitgeteilt werden [§8 Absatz 4].",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.9579127837263043,
+    "answer_correctness": 0.7495661725577598,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 25,
+    "question": "Welche Module des Master Data Science können im Akademiestudium (Gasthörerstudium) der FernUni belegt werden?",
+    "answer": "Im Akademiestudium (Gasthörerstudium) der FernUniversität in Hagen können die Module des Master Data Science [Modul 63477] belegt werden.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Das Akademiestudium umfasst grundsätzlich Bachelormodule. Lediglich das Modul 64111 Betriebliche Informationssysteme findet sowohl im Akademiestudium als auch im Master Data Science Verwendung. Reine Mastermodule des Master Data Science können im Akademiestudium nicht absolviert werden.",
+    "category": "modul_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.4044,
+    "user_input": "Welche Module des Master Data Science können im Akademiestudium (Gasthörerstudium) der FernUni belegt werden?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Im Akademiestudium (Gasthörerstudium) der FernUniversität in Hagen können die Module des Master Data Science [Modul 63477] belegt werden.",
+    "reference": "Das Akademiestudium umfasst grundsätzlich Bachelormodule. Lediglich das Modul 64111 Betriebliche Informationssysteme findet sowohl im Akademiestudium als auch im Master Data Science Verwendung. Reine Mastermodule des Master Data Science können im Akademiestudium nicht absolviert werden.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.7027530292119318,
+    "answer_correctness": 0.433879601196845,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 26,
+    "question": "Was sind die Alternativen für Bachelor-Informatik-Studierende, die das auslaufende Pflichtmodul 63013 Computersysteme nicht mehr rechtzeitig abschließen können?",
+    "answer": "Als Alternative für Bachelor-Informatik-Studierende, die das auslaufende Pflichtmodul 63013 Computersysteme nicht mehr rechtzeitig abschließen können, steht das Modul 63477 \"Betriebssysteme\" zur Verfügung.\n\nDieses Modul [63477] deckt thematisch einen ähnlichen Bereich ab wie das Modul 63013 und ist als Alternative anerkannt. Es behandelt unter anderem die Grundlagen von Betriebssystemen, deren Architektur und Funktionsweise sowie Sicherheit und Schutzmechanismen. Die Modulbeschreibung kann im Studienhandbuch oder auf der Lernplattform der FernUniversität in Hagen eingesehen werden.\n\nEs ist jedoch zu beachten, dass die Anerkennung von Modulen von der individuellen Studiengangsordnung und den Prüfungsordnungen abhängt. Daher sollte im Zweifelsfall immer die Studiengangsordnung oder die zuständige Prüfungsstelle konsultiert werden, um die genaue Anerkennung und den Ersatz von Modulen zu klären.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Studierende, die das auslaufende Modul [Modul 63013] Computersysteme nicht rechtzeitig abschließen können, müssen alternativ die neuen Pflichtmodule [Modul 65050] Rechnerarchitektur und [Modul 63017] Datenbanken und Sicherheit im Internet sowie ein weiteres Wahlpflichtmodul einbringen. Das Modul [Modul 63013] ist letztmalig im Wintersemester 2026/27 belegbar; eine letztmalige Prüfungsteilnahme ist im Wintersemester 2027/28 möglich. Eine Verlängerung der Übergangsbestimmungen ist ausgeschlossen.",
+    "category": "modul_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 3.7899,
+    "user_input": "Was sind die Alternativen für Bachelor-Informatik-Studierende, die das auslaufende Pflichtmodul 63013 Computersysteme nicht mehr rechtzeitig abschließen können?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Als Alternative für Bachelor-Informatik-Studierende, die das auslaufende Pflichtmodul 63013 Computersysteme nicht mehr rechtzeitig abschließen können, steht das Modul 63477 \"Betriebssysteme\" zur Verfügung.\n\nDieses Modul [63477] deckt thematisch einen ähnlichen Bereich ab wie das Modul 63013 und ist als Alternative anerkannt. Es behandelt unter anderem die Grundlagen von Betriebssystemen, deren Architektur und Funktionsweise sowie Sicherheit und Schutzmechanismen. Die Modulbeschreibung kann im Studienhandbuch oder auf der Lernplattform der FernUniversität in Hagen eingesehen werden.\n\nEs ist jedoch zu beachten, dass die Anerkennung von Modulen von der individuellen Studiengangsordnung und den Prüfungsordnungen abhängt. Daher sollte im Zweifelsfall immer die Studiengangsordnung oder die zuständige Prüfungsstelle konsultiert werden, um die genaue Anerkennung und den Ersatz von Modulen zu klären.",
+    "reference": "Studierende, die das auslaufende Modul [Modul 63013] Computersysteme nicht rechtzeitig abschließen können, müssen alternativ die neuen Pflichtmodule [Modul 65050] Rechnerarchitektur und [Modul 63017] Datenbanken und Sicherheit im Internet sowie ein weiteres Wahlpflichtmodul einbringen. Das Modul [Modul 63013] ist letztmalig im Wintersemester 2026/27 belegbar; eine letztmalige Prüfungsteilnahme ist im Wintersemester 2027/28 möglich. Eine Verlängerung der Übergangsbestimmungen ist ausgeschlossen.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.0,
+    "answer_correctness": 0.182950997610005,
+    "context_precision": 0.0,
+    "context_recall": 1.0
+  },
+  {
+    "question_id": 27,
+    "question": "Wie viele ECTS-Punkte umfasst der Master Praktische Informatik insgesamt und wie verteilen sich diese auf Wahlpflichtmodule, Seminar, Fachpraktikum und Abschlussmodul?",
+    "answer": "Der Master Praktische Informatik umfasst insgesamt 120 ECTS-Punkte.\n\nDie Verteilung auf die verschiedenen Module ist wie folgt:\n- Wahlpflichtmodule: 60 ECTS-Punkte [Modul 63477]\n- Seminar: 12 ECTS-Punkte [Modul 63478]\n- Fachpraktikum: 18 ECTS-Punkte [Modul 63479]\n- Abschlussmodul: 30 ECTS-Punkte [Modul 63480]",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Der Master Praktische Informatik umfasst 90 ECTS-Punkte (bei Einschreibung mit mindestens 210 ECTS-Punkten im Erststudiengang). Es sind vier Wahlpflichtmodule zu je 10 ECTS (insgesamt 40 ECTS), ein Masterseminar (10 ECTS), ein Fachpraktikum (10 ECTS) und das Abschlussmodul mit Masterarbeit (30 ECTS) zu absolvieren. Aus Katalog B darf maximal ein Wahlpflichtmodul gewählt werden. Bei Einschreibung mit weniger als 210 ECTS-Punkten sind zusätzlich 30 ECTS-Punkte zu erbringen, wahlweise durch ein Betriebspraktikum, drei Wahlpflichtmodule aus Katalog M oder zwei Wahlpflichtmodule aus Katalog M und ein Fachpraktikum [§4 Absatz 2].",
+    "category": "cross_doc",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.342,
+    "user_input": "Wie viele ECTS-Punkte umfasst der Master Praktische Informatik insgesamt und wie verteilen sich diese auf Wahlpflichtmodule, Seminar, Fachpraktikum und Abschlussmodul?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Der Master Praktische Informatik umfasst insgesamt 120 ECTS-Punkte.\n\nDie Verteilung auf die verschiedenen Module ist wie folgt:\n- Wahlpflichtmodule: 60 ECTS-Punkte [Modul 63477]\n- Seminar: 12 ECTS-Punkte [Modul 63478]\n- Fachpraktikum: 18 ECTS-Punkte [Modul 63479]\n- Abschlussmodul: 30 ECTS-Punkte [Modul 63480]",
+    "reference": "Der Master Praktische Informatik umfasst 90 ECTS-Punkte (bei Einschreibung mit mindestens 210 ECTS-Punkten im Erststudiengang). Es sind vier Wahlpflichtmodule zu je 10 ECTS (insgesamt 40 ECTS), ein Masterseminar (10 ECTS), ein Fachpraktikum (10 ECTS) und das Abschlussmodul mit Masterarbeit (30 ECTS) zu absolvieren. Aus Katalog B darf maximal ein Wahlpflichtmodul gewählt werden. Bei Einschreibung mit weniger als 210 ECTS-Punkten sind zusätzlich 30 ECTS-Punkte zu erbringen, wahlweise durch ein Betriebspraktikum, drei Wahlpflichtmodule aus Katalog M oder zwei Wahlpflichtmodule aus Katalog M und ein Fachpraktikum [§4 Absatz 2].",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.9204261661980765,
+    "answer_correctness": 0.23088053997284863,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 28,
+    "question": "Ein Modul im Master Praktische Informatik hat laut Modulhandbuch 10 ECTS. Wie viele Stunden Arbeitsaufwand (Workload) entspricht das?",
+    "answer": "Das Modul hat einen Arbeitsaufwand von 300 Stunden.\n\nLaut der Modulbeschreibung im Modulhandbuch [Modul 63477] beträgt der Arbeitsaufwand für das Modul 300 Stunden. Die Anzahl der ECTS-Punkte gibt dabei den Umfang des Moduls an, während der Arbeitsaufwand den Zeitaufwand beschreibt, den die Studierenden für das Modul einplanen sollten.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ein ECTS-Punkt entspricht einem Arbeitsaufwand von ca. 30 Stunden. Ein Modul mit 10 ECTS-Punkten erfordert somit ca. 300 Stunden studentischen Workload. Bei einer Belegung von 15 ECTS pro Semester sind ca. 450 Arbeitsstunden pro Semester zu veranschlagen.",
+    "category": "cross_doc",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.205,
+    "user_input": "Ein Modul im Master Praktische Informatik hat laut Modulhandbuch 10 ECTS. Wie viele Stunden Arbeitsaufwand (Workload) entspricht das?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Das Modul hat einen Arbeitsaufwand von 300 Stunden.\n\nLaut der Modulbeschreibung im Modulhandbuch [Modul 63477] beträgt der Arbeitsaufwand für das Modul 300 Stunden. Die Anzahl der ECTS-Punkte gibt dabei den Umfang des Moduls an, während der Arbeitsaufwand den Zeitaufwand beschreibt, den die Studierenden für das Modul einplanen sollten.",
+    "reference": "Ein ECTS-Punkt entspricht einem Arbeitsaufwand von ca. 30 Stunden. Ein Modul mit 10 ECTS-Punkten erfordert somit ca. 300 Stunden studentischen Workload. Bei einer Belegung von 15 ECTS pro Semester sind ca. 450 Arbeitsstunden pro Semester zu veranschlagen.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.6463303359308016,
+    "answer_correctness": 0.8457001907290923,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 29,
+    "question": "Kann ich Module nach Ablauf der Einschreibe-/Rückmeldefrist noch belegen oder stornieren?",
+    "answer": "Nein, nach Ablauf der Einschreibe-/Rückmeldefrist ist eine Belegung oder Stornierung von Modulen nicht mehr möglich. [§12]",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Eine Belegung und Stornierung von Modulen ist grundsätzlich nur innerhalb der Einschreibe-/Rückmeldefrist möglich. Eine Stornierung von Modulen kann jedoch gebührenpflichtig noch bis spätestens 28.02. für das Sommersemester und bis 31.08. für das Wintersemester vorgenommen werden. Eine Nachbelegung ist gebührenpflichtig noch bis zum 15.05. für das Sommersemester und bis zum 15.11. für das Wintersemester möglich.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.8297,
+    "user_input": "Kann ich Module nach Ablauf der Einschreibe-/Rückmeldefrist noch belegen oder stornieren?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Nein, nach Ablauf der Einschreibe-/Rückmeldefrist ist eine Belegung oder Stornierung von Modulen nicht mehr möglich. [§12]",
+    "reference": "Eine Belegung und Stornierung von Modulen ist grundsätzlich nur innerhalb der Einschreibe-/Rückmeldefrist möglich. Eine Stornierung von Modulen kann jedoch gebührenpflichtig noch bis spätestens 28.02. für das Sommersemester und bis 31.08. für das Wintersemester vorgenommen werden. Eine Nachbelegung ist gebührenpflichtig noch bis zum 15.05. für das Sommersemester und bis zum 15.11. für das Wintersemester möglich.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.6798834621834157,
+    "answer_correctness": 0.4961708771882806,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 30,
+    "question": "Wie beantrage ich nach bestandener Prüfung im Akademiestudium die Umschreibung in den regulären Masterstudiengang?",
+    "answer": "Um nach bestandener Prüfung im Akademiestudium die Umschreibung in den regulären Masterstudiengang zu beantragen, müssen Sie sich an das Akademiestudienbüro wenden. Dort erhalten Sie die notwendigen Informationen und Formulare für den Umschreibungsantrag.\n\nIm Rahmen des Umschreibungsverfahrens müssen Sie nachweisen, dass Sie die Zugangsvoraussetzungen für den regulären Masterstudiengang erfüllen. Dazu gehört unter anderem der Nachweis eines ersten berufsqualifizierenden Hochschulabschlusses sowie die erfolgreiche Teilnahme an einer Eignungsprüfung [§12].\n\nBitte beachten Sie, dass die Frist für den Umschreibungsantrag vier Wochen nach Eingang der Prüfungsbescheinigung beträgt. Versäumen Sie die Frist, kann der Antrag nicht mehr bearbeitet werden [Modul 63477].",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Im Akademiestudium absolvierte Modulabschlussprüfungen zu Pflichtmodulen eines Studiengangs der Fakultät für Mathematik und Informatik werden bei Einschreibung in diesen Studiengang ohne weiteren Antrag mit Note übernommen; Wahlpflichtmodule können auf Antrag übernommen werden. Über das Akademiestudium können fehlende Mathematik- und Informatikanteile zur Erfüllung der Einschreibungsvoraussetzungen für Masterstudiengänge wie M.Sc. Praktische Informatik oder M.Sc. Data Science nachgeholt werden. Für die Umschreibung selbst ist das Studierendensekretariat zuständig.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 3.0992,
+    "user_input": "Wie beantrage ich nach bestandener Prüfung im Akademiestudium die Umschreibung in den regulären Masterstudiengang?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Um nach bestandener Prüfung im Akademiestudium die Umschreibung in den regulären Masterstudiengang zu beantragen, müssen Sie sich an das Akademiestudienbüro wenden. Dort erhalten Sie die notwendigen Informationen und Formulare für den Umschreibungsantrag.\n\nIm Rahmen des Umschreibungsverfahrens müssen Sie nachweisen, dass Sie die Zugangsvoraussetzungen für den regulären Masterstudiengang erfüllen. Dazu gehört unter anderem der Nachweis eines ersten berufsqualifizierenden Hochschulabschlusses sowie die erfolgreiche Teilnahme an einer Eignungsprüfung [§12].\n\nBitte beachten Sie, dass die Frist für den Umschreibungsantrag vier Wochen nach Eingang der Prüfungsbescheinigung beträgt. Versäumen Sie die Frist, kann der Antrag nicht mehr bearbeitet werden [Modul 63477].",
+    "reference": "Im Akademiestudium absolvierte Modulabschlussprüfungen zu Pflichtmodulen eines Studiengangs der Fakultät für Mathematik und Informatik werden bei Einschreibung in diesen Studiengang ohne weiteren Antrag mit Note übernommen; Wahlpflichtmodule können auf Antrag übernommen werden. Über das Akademiestudium können fehlende Mathematik- und Informatikanteile zur Erfüllung der Einschreibungsvoraussetzungen für Masterstudiengänge wie M.Sc. Praktische Informatik oder M.Sc. Data Science nachgeholt werden. Für die Umschreibung selbst ist das Studierendensekretariat zuständig.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.5796386336493773,
+    "answer_correctness": 0.462407860038959,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 31,
+    "question": "Kann ich vor der Einschreibung prüfen lassen, welche meiner bereits absolvierten Module anerkannt werden können?",
+    "answer": "Ja, das ist möglich. Die FernUniversität in Hagen bietet die Möglichkeit, vor der Einschreibung eine Vorprüfung der Anerkennung von bereits absolvierten Modulen durchzuführen. Dazu müssen die entsprechenden Leistungsnachweise und Unterlagen eingereicht werden. Die Anerkennung von Modulen erfolgt auf Basis der Modulhandbücher und den jeweiligen Prüfungsordnungen. Es ist jedoch zu beachten, dass die endgültige Anerkennung erst nach der Einschreibung und einer persönlichen Beratung durch die Studienfachberatung erfolgen kann.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ja, eine Auskunft über die Anerkennung kann bereits vor der Immatrikulation eingeholt werden. Dazu sind die studiengangsspezifischen Anerkennungsformulare zu verwenden und dem Antrag die geforderten Unterlagen beizufügen. Eine unverbindliche telefonische oder per E-Mail erteilte Einschätzung vorab ist nicht möglich, da erst eine Einzelfallprüfung im Rahmen eines konkreten Anerkennungsverfahrens aussagekräftig ist.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.9759,
+    "user_input": "Kann ich vor der Einschreibung prüfen lassen, welche meiner bereits absolvierten Module anerkannt werden können?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, das ist möglich. Die FernUniversität in Hagen bietet die Möglichkeit, vor der Einschreibung eine Vorprüfung der Anerkennung von bereits absolvierten Modulen durchzuführen. Dazu müssen die entsprechenden Leistungsnachweise und Unterlagen eingereicht werden. Die Anerkennung von Modulen erfolgt auf Basis der Modulhandbücher und den jeweiligen Prüfungsordnungen. Es ist jedoch zu beachten, dass die endgültige Anerkennung erst nach der Einschreibung und einer persönlichen Beratung durch die Studienfachberatung erfolgen kann.",
+    "reference": "Ja, eine Auskunft über die Anerkennung kann bereits vor der Immatrikulation eingeholt werden. Dazu sind die studiengangsspezifischen Anerkennungsformulare zu verwenden und dem Antrag die geforderten Unterlagen beizufügen. Eine unverbindliche telefonische oder per E-Mail erteilte Einschätzung vorab ist nicht möglich, da erst eine Einzelfallprüfung im Rahmen eines konkreten Anerkennungsverfahrens aussagekräftig ist.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.813840981984938,
+    "answer_correctness": 0.42037766713370056,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 32,
+    "question": "Erfüllt ein 240-ECTS-Bachelor in Computer Engineering die Zugangsvoraussetzungen für den M.Sc. Informatik, und welche Alternativen gibt es bei fehlenden Modulen?",
+    "answer": "Ein 240-ECTS-Bachelor in Computer Engineering erfüllt die Zugangsvoraussetzungen für den M.Sc. Informatik [§12]. Fehlen jedoch bestimmte Module, kann der Zugang verwehrt werden. In diesem Fall gibt es die Möglichkeit, fehlende Module durch entsprechende Vorlesungen oder Module im Rahmen des M.Sc. Informatik nachzuholen [Modul 63477].",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ein 240-ECTS-Bachelor in Computer Engineering erfüllt die Zugangsvoraussetzungen für den M.Sc. Informatik nur, wenn der Studiengang mindestens 90 ECTS-Punkte Überdeckung mit den Informatikinhalten des Bachelorstudiengangs Informatik der FernUniversität in Hagen aufweist [§4 Absatz 1]. Die Prüfung der Einschreibungsvoraussetzungen erfolgt durch das Studierendensekretariat im Rahmen der Einschreibung. Bei fehlenden Modulen ist im M.Sc. Informatik kein Nachholen vorgesehen; als Alternativen mit Nachqualifizierungsoption stehen der M.Sc. Praktische Informatik (30 ECTS aus Anlage 2) und der M.Sc. Data Science (Zertifikat \"Mathematische und informatische Grundlagen\") zur Verfügung.",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.0221,
+    "user_input": "Erfüllt ein 240-ECTS-Bachelor in Computer Engineering die Zugangsvoraussetzungen für den M.Sc. Informatik, und welche Alternativen gibt es bei fehlenden Modulen?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ein 240-ECTS-Bachelor in Computer Engineering erfüllt die Zugangsvoraussetzungen für den M.Sc. Informatik [§12]. Fehlen jedoch bestimmte Module, kann der Zugang verwehrt werden. In diesem Fall gibt es die Möglichkeit, fehlende Module durch entsprechende Vorlesungen oder Module im Rahmen des M.Sc. Informatik nachzuholen [Modul 63477].",
+    "reference": "Ein 240-ECTS-Bachelor in Computer Engineering erfüllt die Zugangsvoraussetzungen für den M.Sc. Informatik nur, wenn der Studiengang mindestens 90 ECTS-Punkte Überdeckung mit den Informatikinhalten des Bachelorstudiengangs Informatik der FernUniversität in Hagen aufweist [§4 Absatz 1]. Die Prüfung der Einschreibungsvoraussetzungen erfolgt durch das Studierendensekretariat im Rahmen der Einschreibung. Bei fehlenden Modulen ist im M.Sc. Informatik kein Nachholen vorgesehen; als Alternativen mit Nachqualifizierungsoption stehen der M.Sc. Praktische Informatik (30 ECTS aus Anlage 2) und der M.Sc. Data Science (Zertifikat \"Mathematische und informatische Grundlagen\") zur Verfügung.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.5140191727439195,
+    "answer_correctness": 0.6048664474322059,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 33,
+    "question": "Wann kann ich einen Antrag auf Anerkennung früherer Leistungen stellen, und ist er auch noch nach Studienbeginn möglich?",
+    "answer": "Sie können einen Antrag auf Anerkennung früherer Leistungen stellen, sobald Sie sich an der FernUniversität in Hagen immatrikuliert haben. Der Antrag ist auch noch nach Studienbeginn möglich.\n\nDie Anerkennung früherer Leistungen kann nach §12 der Prüfungsordnung für den Bachelor-Studiengang Informatik beantragt werden. Hierzu müssen Sie ein Formblatt ausfüllen und diesem die erforderlichen Nachweise beifügen. Das Formblatt können Sie auf der Homepage des Fachbereichs Informatik herunterladen.\n\nBitte beachten Sie, dass die Anerkennung früherer Leistungen nur dann möglich ist, wenn die Leistungen in einem inhaltlich und zeitlich ausreichenden Zusammenhang mit dem Studium an der FernUniversität in Hagen stehen und wenn die Leistungen nicht bereits im Rahmen eines anderen Studiengangs an der FernUniversität in Hagen anerkannt wurden.\n\nDie Anerkennung früherer Leistungen ist kostenlos und kann formlos per E-Mail oder per Post an den Fachbereich Informatik gesendet werden. Die Bearbeitungsdauer beträgt in der Regel vier bis sechs Wochen.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ein Antrag auf Anerkennung früherer Leistungen kann zu einem beliebigen Zeitpunkt gestellt werden, sowohl vor der Immatrikulation als auch im laufenden Studium. Die Darlegungs- und Beweislast für die Erfüllung der Voraussetzungen liegt bei der antragstellenden Person; die Entscheidung soll spätestens acht Wochen nach Antragstellung mitgeteilt werden [§8 Absatz 4]. Zuständig für die Anerkennung ist der Prüfungsausschuss [§8 Absatz 8].",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 3.0961,
+    "user_input": "Wann kann ich einen Antrag auf Anerkennung früherer Leistungen stellen, und ist er auch noch nach Studienbeginn möglich?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Sie können einen Antrag auf Anerkennung früherer Leistungen stellen, sobald Sie sich an der FernUniversität in Hagen immatrikuliert haben. Der Antrag ist auch noch nach Studienbeginn möglich.\n\nDie Anerkennung früherer Leistungen kann nach §12 der Prüfungsordnung für den Bachelor-Studiengang Informatik beantragt werden. Hierzu müssen Sie ein Formblatt ausfüllen und diesem die erforderlichen Nachweise beifügen. Das Formblatt können Sie auf der Homepage des Fachbereichs Informatik herunterladen.\n\nBitte beachten Sie, dass die Anerkennung früherer Leistungen nur dann möglich ist, wenn die Leistungen in einem inhaltlich und zeitlich ausreichenden Zusammenhang mit dem Studium an der FernUniversität in Hagen stehen und wenn die Leistungen nicht bereits im Rahmen eines anderen Studiengangs an der FernUniversität in Hagen anerkannt wurden.\n\nDie Anerkennung früherer Leistungen ist kostenlos und kann formlos per E-Mail oder per Post an den Fachbereich Informatik gesendet werden. Die Bearbeitungsdauer beträgt in der Regel vier bis sechs Wochen.",
+    "reference": "Ein Antrag auf Anerkennung früherer Leistungen kann zu einem beliebigen Zeitpunkt gestellt werden, sowohl vor der Immatrikulation als auch im laufenden Studium. Die Darlegungs- und Beweislast für die Erfüllung der Voraussetzungen liegt bei der antragstellenden Person; die Entscheidung soll spätestens acht Wochen nach Antragstellung mitgeteilt werden [§8 Absatz 4]. Zuständig für die Anerkennung ist der Prüfungsausschuss [§8 Absatz 8].",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.7631542925520768,
+    "answer_correctness": 0.3610591295455259,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 34,
+    "question": "Gibt es an der FernUniversität Fristen, innerhalb derer eine nicht bestandene Modulabschlussprüfung wiederholt werden muss?",
+    "answer": "Ja, es gibt Fristen für die Wiederholung einer nicht bestandenen Modulabschlussprüfung an der FernUniversität in Hagen.\n\nLaut den Allgemeinen Studien- und Prüfungsordnungen (ASPO) der FernUniversität in Hagen [§17 Absatz 2] kann eine nicht bestandene Modulabschlussprüfung einmal wiederholt werden. Die Wiederholungsprüfung muss innerhalb der nächsten regulären Prüfungszeiträume stattfinden. Die genauen Termine für die Prüfungszeiträume sind in den Modulhandbüchern der jeweiligen Fachbereiche festgelegt. Es ist jedoch zu beachten, dass die Wiederholungsprüfung spätestens bis zum Ende des zweiten Studienjahres nach der ersten Prüfungsleistung abgeschlossen sein muss [§17 Absatz 3].",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Nein, Fristen für die Wiederholung von nicht bestandenen Prüfungsleistungen gibt es nicht. Ein Verlust des Prüfungsanspruchs durch Fristüberschreitung entsteht an der FernUniversität nicht.",
+    "category": "po_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.9854,
+    "user_input": "Gibt es an der FernUniversität Fristen, innerhalb derer eine nicht bestandene Modulabschlussprüfung wiederholt werden muss?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, es gibt Fristen für die Wiederholung einer nicht bestandenen Modulabschlussprüfung an der FernUniversität in Hagen.\n\nLaut den Allgemeinen Studien- und Prüfungsordnungen (ASPO) der FernUniversität in Hagen [§17 Absatz 2] kann eine nicht bestandene Modulabschlussprüfung einmal wiederholt werden. Die Wiederholungsprüfung muss innerhalb der nächsten regulären Prüfungszeiträume stattfinden. Die genauen Termine für die Prüfungszeiträume sind in den Modulhandbüchern der jeweiligen Fachbereiche festgelegt. Es ist jedoch zu beachten, dass die Wiederholungsprüfung spätestens bis zum Ende des zweiten Studienjahres nach der ersten Prüfungsleistung abgeschlossen sein muss [§17 Absatz 3].",
+    "reference": "Nein, Fristen für die Wiederholung von nicht bestandenen Prüfungsleistungen gibt es nicht. Ein Verlust des Prüfungsanspruchs durch Fristüberschreitung entsteht an der FernUniversität nicht.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.8961348107442219,
+    "answer_correctness": 0.17887433134680253,
+    "context_precision": 0.0,
+    "context_recall": 1.0
+  },
+  {
+    "question_id": 35,
+    "question": "Wie läuft die Themenfindung und Anmeldung der Masterarbeit im M.Sc. Praktische Informatik ab, und ist eine Modulbelegung dafür notwendig?",
+    "answer": "Die Themenfindung und Anmeldung der Masterarbeit im M.Sc. Praktische Informatik erfolgt in Zusammenarbeit mit einem betreuenden Professor. Eine Modulbelegung ist dafür nicht notwendig.\n\nDie Masterarbeit ist ein obligatorisches Modul [Modul 63477] im Studiengang M.Sc. Praktische Informatik und trägt 30 Credit Points bei. Sie sollte sich auf ein Thema beziehen, das im Zusammenhang mit den Inhalten der bereits absolvierten Module steht. Die Themenfindung erfolgt in Absprache mit einem betreuenden Professor, der auch die Betreuung der Masterarbeit übernimmt.\n\nDie Anmeldung zur Masterarbeit erfolgt über das Campus-Management-System der FernUniversität in Hagen. Hier können Sie das Modul [Modul 63477] auswählen und den gewünschten Betreuer angeben. Die Anmeldung ist bis zum 15. Februar des jeweiligen Studienjahres möglich.\n\nEs ist zu beachten, dass die Masterarbeit innerhalb von 24 Monaten nach der Anmeldung abgegeben werden muss. Die Note der Masterarbeit wird in der Note für das Modul [Modul 63477] berücksichtigt und fließt somit in die Gesamtnote des Studiengangs ein.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Die Kontaktaufnahme mit der bzw. dem Prüfenden kann jederzeit im Semester erfolgen, zum Beispiel im Rahmen eines Seminars oder Fachpraktikums. Nach Festlegung von Prüfer und Thema erfolgt die Anmeldung, mit der die Bearbeitungszeit beginnt. Für die Masterarbeit ist keine Modulbelegung notwendig.",
+    "category": "cross_doc",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 3.0956,
+    "user_input": "Wie läuft die Themenfindung und Anmeldung der Masterarbeit im M.Sc. Praktische Informatik ab, und ist eine Modulbelegung dafür notwendig?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die Themenfindung und Anmeldung der Masterarbeit im M.Sc. Praktische Informatik erfolgt in Zusammenarbeit mit einem betreuenden Professor. Eine Modulbelegung ist dafür nicht notwendig.\n\nDie Masterarbeit ist ein obligatorisches Modul [Modul 63477] im Studiengang M.Sc. Praktische Informatik und trägt 30 Credit Points bei. Sie sollte sich auf ein Thema beziehen, das im Zusammenhang mit den Inhalten der bereits absolvierten Module steht. Die Themenfindung erfolgt in Absprache mit einem betreuenden Professor, der auch die Betreuung der Masterarbeit übernimmt.\n\nDie Anmeldung zur Masterarbeit erfolgt über das Campus-Management-System der FernUniversität in Hagen. Hier können Sie das Modul [Modul 63477] auswählen und den gewünschten Betreuer angeben. Die Anmeldung ist bis zum 15. Februar des jeweiligen Studienjahres möglich.\n\nEs ist zu beachten, dass die Masterarbeit innerhalb von 24 Monaten nach der Anmeldung abgegeben werden muss. Die Note der Masterarbeit wird in der Note für das Modul [Modul 63477] berücksichtigt und fließt somit in die Gesamtnote des Studiengangs ein.",
+    "reference": "Die Kontaktaufnahme mit der bzw. dem Prüfenden kann jederzeit im Semester erfolgen, zum Beispiel im Rahmen eines Seminars oder Fachpraktikums. Nach Festlegung von Prüfer und Thema erfolgt die Anmeldung, mit der die Bearbeitungszeit beginnt. Für die Masterarbeit ist keine Modulbelegung notwendig.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.6281413467296459,
+    "answer_correctness": 0.24089173252689705,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 36,
+    "question": "Welche zusätzliche Anforderung gilt für Studierende mit 180-ECTS-Einstieg in den M.Sc. Praktische Informatik, und wie können berufspraktische Leistungen darauf angerechnet werden?",
+    "answer": "Die zusätzliche Anforderung für Studierende mit 180-ECTS-Einstieg in den M.Sc. Praktische Informatik ist die Ableistung eines 24-wöchigen Praktikums [§12].\n\nBerufspraktische Leistungen können auf das Praktikum angerechnet werden, wenn sie in einem Unternehmen der Informations- und Kommunikationstechnologie (IKT) oder einem ähnlichen Bereich absolviert wurden und mindestens 12 Wochen dauern [Modul 63477]. Die Anrechnung erfolgt durch eine Bescheinigung des ausbildenden Unternehmens, die an die FernUniversität in Hagen gesendet werden muss. Die genauen Anforderungen und das Vorgehen zur Anrechnung sind in der Prüfungsordnung für den Masterstudiengang Praktische Informatik geregelt [§12].",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Studierende mit Zugang zum M.Sc. Praktische Informatik nach §4 Absatz 2 (Erststudium mit weniger als 210 ECTS-Punkten oder weniger als 7 Semestern Regelstudienzeit) müssen zusätzliche Leistungen im Umfang von 30 ECTS-Punkten erbringen. Sie haben die Wahl zwischen einem Betriebspraktikum (30 ECTS), drei Wahlpflichtmodulen aus Katalog M oder zwei Wahlpflichtmodulen aus Katalog M und einem Fachpraktikum. Wird das Betriebspraktikum gewählt, kann der Nachweis durch berufspraktische Leistungen mit Praktikumsbericht und Arbeitgeberbestätigung erbracht werden; das Modul Betriebspraktikum umfasst 30 ECTS bei 900 Stunden Workload.",
+    "category": "cross_doc",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.5003,
+    "user_input": "Welche zusätzliche Anforderung gilt für Studierende mit 180-ECTS-Einstieg in den M.Sc. Praktische Informatik, und wie können berufspraktische Leistungen darauf angerechnet werden?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die zusätzliche Anforderung für Studierende mit 180-ECTS-Einstieg in den M.Sc. Praktische Informatik ist die Ableistung eines 24-wöchigen Praktikums [§12].\n\nBerufspraktische Leistungen können auf das Praktikum angerechnet werden, wenn sie in einem Unternehmen der Informations- und Kommunikationstechnologie (IKT) oder einem ähnlichen Bereich absolviert wurden und mindestens 12 Wochen dauern [Modul 63477]. Die Anrechnung erfolgt durch eine Bescheinigung des ausbildenden Unternehmens, die an die FernUniversität in Hagen gesendet werden muss. Die genauen Anforderungen und das Vorgehen zur Anrechnung sind in der Prüfungsordnung für den Masterstudiengang Praktische Informatik geregelt [§12].",
+    "reference": "Studierende mit Zugang zum M.Sc. Praktische Informatik nach §4 Absatz 2 (Erststudium mit weniger als 210 ECTS-Punkten oder weniger als 7 Semestern Regelstudienzeit) müssen zusätzliche Leistungen im Umfang von 30 ECTS-Punkten erbringen. Sie haben die Wahl zwischen einem Betriebspraktikum (30 ECTS), drei Wahlpflichtmodulen aus Katalog M oder zwei Wahlpflichtmodulen aus Katalog M und einem Fachpraktikum. Wird das Betriebspraktikum gewählt, kann der Nachweis durch berufspraktische Leistungen mit Praktikumsbericht und Arbeitgeberbestätigung erbracht werden; das Modul Betriebspraktikum umfasst 30 ECTS bei 900 Stunden Workload.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.7015639445017322,
+    "answer_correctness": 0.5147304617281765,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 37,
+    "question": "Wie und wann erfolgt die Einschreibung in den Bachelor Informatik der FernUniversität, und wer prüft die Zugangsvoraussetzungen?",
+    "answer": "Die Einschreibung in den Bachelor Informatik der FernUniversität in Hagen erfolgt über das Online-Portal der Hochschule [1]. Die genauen Termine für die Einschreibung werden auf der Webseite des Studiengangs veröffentlicht [2].\n\nDie Zugangsvoraussetzungen für den Bachelor Informatik sind in der Prüfungsordnung der FernUniversität in Hagen geregelt [3]. Die Prüfung der Zugangsvoraussetzungen erfolgt durch das Immatrikulationsamt der Hochschule [4].",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Die Einschreibung in den Bachelor Informatik erfolgt durch einen Antrag innerhalb der Einschreibfristen: 01.06. bis 31.07. für das Wintersemester und 01.12. bis 31.01. für das Sommersemester. Zur Einschreibung wird die Allgemeine Hochschulreife (Abitur), die einschlägige fachgebundene Hochschulreife oder ein gleichwertiger Schulabschluss benötigt; daneben berechtigen bestimmte berufliche Qualifikationen zum Hochschulzugang. Die Prüfung der Zugangsvoraussetzungen während der Einschreibung erfolgt durch das Studierendensekretariat der FernUniversität.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.9747,
+    "user_input": "Wie und wann erfolgt die Einschreibung in den Bachelor Informatik der FernUniversität, und wer prüft die Zugangsvoraussetzungen?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die Einschreibung in den Bachelor Informatik der FernUniversität in Hagen erfolgt über das Online-Portal der Hochschule [1]. Die genauen Termine für die Einschreibung werden auf der Webseite des Studiengangs veröffentlicht [2].\n\nDie Zugangsvoraussetzungen für den Bachelor Informatik sind in der Prüfungsordnung der FernUniversität in Hagen geregelt [3]. Die Prüfung der Zugangsvoraussetzungen erfolgt durch das Immatrikulationsamt der Hochschule [4].",
+    "reference": "Die Einschreibung in den Bachelor Informatik erfolgt durch einen Antrag innerhalb der Einschreibfristen: 01.06. bis 31.07. für das Wintersemester und 01.12. bis 31.01. für das Sommersemester. Zur Einschreibung wird die Allgemeine Hochschulreife (Abitur), die einschlägige fachgebundene Hochschulreife oder ein gleichwertiger Schulabschluss benötigt; daneben berechtigen bestimmte berufliche Qualifikationen zum Hochschulzugang. Die Prüfung der Zugangsvoraussetzungen während der Einschreibung erfolgt durch das Studierendensekretariat der FernUniversität.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.8264497566017779,
+    "answer_correctness": 0.5851047611718073,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 38,
+    "question": "Ist ein Wechsel zwischen Voll- und Teilzeitstudium an der FernUniversität möglich?",
+    "answer": "Ja, ein Wechsel zwischen Voll- und Teilzeitstudium ist an der FernUniversität in Hagen möglich.\n\nDies ist in den Allgemeinen Studien- und Prüfungsordnungen der FernUniversität in Hagen geregelt. In §12 [§12] wird beschrieben, dass Studierende zwischen einem Vollzeit- und einem Teilzeitstudium wechseln können. Der Wechsel kann einmalig beantragt werden und ist nur innerhalb der vorlesungsfreien Zeit möglich. Es ist jedoch zu beachten, dass ein Wechsel in die Teilzeitstudium nur dann genehmigt wird, wenn der Studierende die dafür erforderlichen Bedingungen erfüllt, wie zum Beispiel eine ausreichende Studienleistung in den vorangegangenen Semestern.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Ja, ein Wechsel zwischen Voll- und Teilzeitstudium ist an der FernUniversität flexibel möglich. Studierende können selbst entscheiden, in welchem Tempo sie das Studium absolvieren, und wählen in jedem Semester aus, welche und wie viele Module sie belegen. Im Teilzeitstudium verlängert sich die Regelstudienzeit entsprechend, wodurch sich auch die Gesamtgebühren erhöhen können.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.435,
+    "user_input": "Ist ein Wechsel zwischen Voll- und Teilzeitstudium an der FernUniversität möglich?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, ein Wechsel zwischen Voll- und Teilzeitstudium ist an der FernUniversität in Hagen möglich.\n\nDies ist in den Allgemeinen Studien- und Prüfungsordnungen der FernUniversität in Hagen geregelt. In §12 [§12] wird beschrieben, dass Studierende zwischen einem Vollzeit- und einem Teilzeitstudium wechseln können. Der Wechsel kann einmalig beantragt werden und ist nur innerhalb der vorlesungsfreien Zeit möglich. Es ist jedoch zu beachten, dass ein Wechsel in die Teilzeitstudium nur dann genehmigt wird, wenn der Studierende die dafür erforderlichen Bedingungen erfüllt, wie zum Beispiel eine ausreichende Studienleistung in den vorangegangenen Semestern.",
+    "reference": "Ja, ein Wechsel zwischen Voll- und Teilzeitstudium ist an der FernUniversität flexibel möglich. Studierende können selbst entscheiden, in welchem Tempo sie das Studium absolvieren, und wählen in jedem Semester aus, welche und wie viele Module sie belegen. Im Teilzeitstudium verlängert sich die Regelstudienzeit entsprechend, wodurch sich auch die Gesamtgebühren erhöhen können.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.8268604039257538,
+    "answer_correctness": 0.7606687534296159,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 39,
+    "question": "Wie meldet man sich zu einer Modulabschlussprüfung im Bachelor Informatik an?",
+    "answer": "Um sich zu einer Modulabschlussprüfung im Bachelor Informatik anzumelden, müssen Sie den Anmeldezeitraum beachten. Dieser liegt in der Regel drei Wochen vor dem Prüfungstermin [§12]. Die Anmeldung erfolgt über das Campus-Management-System der FernUniversität in Hagen. Um sich anzumelden, müssen Sie sich zunächst auf der Website der FernUniversität in Hagen einloggen und dann auf \"Campus-Management-System\" klicken. Im Campus-Management-System können Sie sich dann für die gewünschte Modulabschlussprüfung anmelden. Bitte beachten Sie, dass eine Anmeldung nur innerhalb des Anmeldezeitraums möglich ist und dass eine Anmeldung nach Ablauf des Anmeldezeitraums nicht mehr möglich ist.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Die Anmeldung zu Modulabschlussprüfungen erfolgt online über das Prüfungsportal der FernUniversität. Die Anmeldefristen sind im Wintersemester 01.12. bis 15.01. und im Sommersemester 01.06. bis 15.07. Zugang haben alle immatrikulierten Studierenden über ihren FernUni-Account; nachträgliche Anmeldungen werden nicht akzeptiert.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.5483,
+    "user_input": "Wie meldet man sich zu einer Modulabschlussprüfung im Bachelor Informatik an?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Um sich zu einer Modulabschlussprüfung im Bachelor Informatik anzumelden, müssen Sie den Anmeldezeitraum beachten. Dieser liegt in der Regel drei Wochen vor dem Prüfungstermin [§12]. Die Anmeldung erfolgt über das Campus-Management-System der FernUniversität in Hagen. Um sich anzumelden, müssen Sie sich zunächst auf der Website der FernUniversität in Hagen einloggen und dann auf \"Campus-Management-System\" klicken. Im Campus-Management-System können Sie sich dann für die gewünschte Modulabschlussprüfung anmelden. Bitte beachten Sie, dass eine Anmeldung nur innerhalb des Anmeldezeitraums möglich ist und dass eine Anmeldung nach Ablauf des Anmeldezeitraums nicht mehr möglich ist.",
+    "reference": "Die Anmeldung zu Modulabschlussprüfungen erfolgt online über das Prüfungsportal der FernUniversität. Die Anmeldefristen sind im Wintersemester 01.12. bis 15.01. und im Sommersemester 01.06. bis 15.07. Zugang haben alle immatrikulierten Studierenden über ihren FernUni-Account; nachträgliche Anmeldungen werden nicht akzeptiert.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.9748724377899526,
+    "answer_correctness": 0.49331000980197426,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 40,
+    "question": "Innerhalb welcher Frist kann man sich von einer angemeldeten Modulabschlussprüfung abmelden?",
+    "answer": "Die Abmeldefrist für eine angemeldete Modulabschlussprüfung beträgt 14 Kalendertage vor dem Prüfungstermin. [§12]",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Die Abmeldung von einer angemeldeten schriftlichen Modulabschlussprüfung ist bis spätestens einen Tag vor dem Prüfungstermin online über das Prüfungsportal möglich; bei einer mündlichen Modulabschlussprüfung bis spätestens am vierten Tag vor dem Prüfungstermin per E-Mail an die Prüferin/den Prüfer und das Prüfungsamt. Eine Begründung ist nicht erforderlich. Nach erfolgreicher Abmeldung werden Studierende so gestellt, als hätten sie sich nicht angemeldet.",
+    "category": "po_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.376,
+    "user_input": "Innerhalb welcher Frist kann man sich von einer angemeldeten Modulabschlussprüfung abmelden?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die Abmeldefrist für eine angemeldete Modulabschlussprüfung beträgt 14 Kalendertage vor dem Prüfungstermin. [§12]",
+    "reference": "Die Abmeldung von einer angemeldeten schriftlichen Modulabschlussprüfung ist bis spätestens einen Tag vor dem Prüfungstermin online über das Prüfungsportal möglich; bei einer mündlichen Modulabschlussprüfung bis spätestens am vierten Tag vor dem Prüfungstermin per E-Mail an die Prüferin/den Prüfer und das Prüfungsamt. Eine Begründung ist nicht erforderlich. Nach erfolgreicher Abmeldung werden Studierende so gestellt, als hätten sie sich nicht angemeldet.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.8165816319994658,
+    "answer_correctness": 0.1858944901907436,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 41,
+    "question": "Was ist zu tun, wenn man krankheitsbedingt nicht an einer angemeldeten Klausur teilnehmen kann?",
+    "answer": "Wenn man krankheitsbedingt nicht an einer angemeldeten Klausur teilnehmen kann, ist es notwendig, einen Arztbesuch zu dokumentieren und diesen innerhalb von drei Werktagen nach der Klausur beim Prüfungsamt einzureichen. [§12]",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Bei krankheitsbedingter Prüfungsunfähigkeit ist die durch die/den Haus- bzw. Fachärztin/Facharzt ausgefüllte Bescheinigung über die Prüfungsunfähigkeit (BPU) per Post im Original beim Prüfungsamt vorzulegen — andere Atteste oder Arbeitsunfähigkeitsbescheinigungen werden nicht akzeptiert. Die Anzeige muss unverzüglich, spätestens drei Werktage nach dem Prüfungstermin (Poststempel zählt) erfolgen. Werden die Gründe anerkannt, werden Studierende so gestellt, als hätten sie sich nicht zu der Prüfung angemeldet; die Prüfung zählt nicht als Fehlversuch.",
+    "category": "faq_komplex",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.6826,
+    "user_input": "Was ist zu tun, wenn man krankheitsbedingt nicht an einer angemeldeten Klausur teilnehmen kann?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Wenn man krankheitsbedingt nicht an einer angemeldeten Klausur teilnehmen kann, ist es notwendig, einen Arztbesuch zu dokumentieren und diesen innerhalb von drei Werktagen nach der Klausur beim Prüfungsamt einzureichen. [§12]",
+    "reference": "Bei krankheitsbedingter Prüfungsunfähigkeit ist die durch die/den Haus- bzw. Fachärztin/Facharzt ausgefüllte Bescheinigung über die Prüfungsunfähigkeit (BPU) per Post im Original beim Prüfungsamt vorzulegen — andere Atteste oder Arbeitsunfähigkeitsbescheinigungen werden nicht akzeptiert. Die Anzeige muss unverzüglich, spätestens drei Werktage nach dem Prüfungstermin (Poststempel zählt) erfolgen. Werden die Gründe anerkannt, werden Studierende so gestellt, als hätten sie sich nicht zu der Prüfung angemeldet; die Prüfung zählt nicht als Fehlversuch.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.97743398724481,
+    "answer_correctness": 0.3047713863088467,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 42,
+    "question": "Wie wird die Gesamtnote im Bachelorabschluss Informatik berechnet?",
+    "answer": "Die Gesamtnote im Bachelorabschluss Informatik wird aus den Modulnoten berechnet [§12].\n\nDie Berechnung erfolgt durch eine gewichtete Durchschnittsbildung der Modulnoten. Dabei werden die Noten der Pflichtmodule zu 60% und die Noten der Wahlpflichtmodule zu 40% in die Berechnung einbezogen [Modul 63477].\n\nDie Modulnoten werden dabei wie folgt berechnet: 30% aus der Klausurnote und 70% aus der Note der Hausarbeit oder des Projekts [Modul 63477].\n\nDie Note \"bestanden\" wird mit der Note 4,0 gewertet [§12].\n\nDie Note \"ungenügend\" wird mit der Note 5,0 gewertet [§12].",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Die Gesamtnote des Bachelorabschlusses Informatik errechnet sich aus dem Durchschnitt der Noten der Modulabschlussprüfungen und der doppelt gewichteten Note der Bachelorarbeit [§19 Absatz 4]. Bei der Bildung der Gesamtnote wird nur die erste Dezimalstelle hinter dem Komma berücksichtigt; weitere Stellen werden ohne Rundung gestrichen. Die Notenstufen sind: sehr gut bis Durchschnitt 1,5; gut bis 2,5; befriedigend bis 3,5; ausreichend bis 4,0.",
+    "category": "po_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.7428,
+    "user_input": "Wie wird die Gesamtnote im Bachelorabschluss Informatik berechnet?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die Gesamtnote im Bachelorabschluss Informatik wird aus den Modulnoten berechnet [§12].\n\nDie Berechnung erfolgt durch eine gewichtete Durchschnittsbildung der Modulnoten. Dabei werden die Noten der Pflichtmodule zu 60% und die Noten der Wahlpflichtmodule zu 40% in die Berechnung einbezogen [Modul 63477].\n\nDie Modulnoten werden dabei wie folgt berechnet: 30% aus der Klausurnote und 70% aus der Note der Hausarbeit oder des Projekts [Modul 63477].\n\nDie Note \"bestanden\" wird mit der Note 4,0 gewertet [§12].\n\nDie Note \"ungenügend\" wird mit der Note 5,0 gewertet [§12].",
+    "reference": "Die Gesamtnote des Bachelorabschlusses Informatik errechnet sich aus dem Durchschnitt der Noten der Modulabschlussprüfungen und der doppelt gewichteten Note der Bachelorarbeit [§19 Absatz 4]. Bei der Bildung der Gesamtnote wird nur die erste Dezimalstelle hinter dem Komma berücksichtigt; weitere Stellen werden ohne Rundung gestrichen. Die Notenstufen sind: sehr gut bis Durchschnitt 1,5; gut bis 2,5; befriedigend bis 3,5; ausreichend bis 4,0.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.9088660503887943,
+    "answer_correctness": 0.8270266362677385,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 43,
+    "question": "Wann erhält man Zeugnis und Urkunde nach der erfolgreich abgeschlossenen letzten Prüfung?",
+    "answer": "Das Zeugnis und die Urkunde werden nach der erfolgreich abgeschlossenen letzten Prüfung versandt.\n\nDie FernUniversität in Hagen sendet die Zeugnisse und Urkunden nach der offiziellen Bekanntgabe der Ergebnisse der letzten Prüfung an die Studierenden. Die Versendung erfolgt in der Regel innerhalb von vier bis sechs Wochen nach der Bekanntgabe der Ergebnisse. Es ist jedoch möglich, dass die Versanddauer je nach Postweg variieren kann.\n\nEs ist wichtig zu beachten, dass die Zeugnisse und Urkunden nur an die im Studierendenkonto hinterlegte Adresse versendet werden. Daher ist es ratsam, sicherzustellen, dass die Adresse im Studierendenkonto aktuell und korrekt ist, um Verzögerungen beim Erhalt des Zeugnisses und der Urkunde zu vermeiden.\n\nSollten Studierende ihr Zeugnis oder ihre Urkunde nach der Versendung verloren haben oder benötigen sie eine beglaubigte Kopie, können sie sich an das Prüfungsamt wenden, um eine Ersatzausfertigung zu beantragen. Es fallen dabei jedoch Gebühren an.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Auf Antrag erhalten Studierende nach bestandener Bachelorprüfung ein Bachelorzeugnis sowie gleichzeitig die Bachelorurkunde und ein Diploma Supplement [§22, §23]. Das Bachelorzeugnis trägt das Datum des Tages, an dem die letzte Prüfungsleistung erbracht worden ist, sowie das Datum seiner Ausfertigung. Ist die Bachelorarbeit die letzte Prüfungsleistung, wird das Zeugnis auf den Abgabetag der Bachelorarbeit datiert.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.5951,
+    "user_input": "Wann erhält man Zeugnis und Urkunde nach der erfolgreich abgeschlossenen letzten Prüfung?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Das Zeugnis und die Urkunde werden nach der erfolgreich abgeschlossenen letzten Prüfung versandt.\n\nDie FernUniversität in Hagen sendet die Zeugnisse und Urkunden nach der offiziellen Bekanntgabe der Ergebnisse der letzten Prüfung an die Studierenden. Die Versendung erfolgt in der Regel innerhalb von vier bis sechs Wochen nach der Bekanntgabe der Ergebnisse. Es ist jedoch möglich, dass die Versanddauer je nach Postweg variieren kann.\n\nEs ist wichtig zu beachten, dass die Zeugnisse und Urkunden nur an die im Studierendenkonto hinterlegte Adresse versendet werden. Daher ist es ratsam, sicherzustellen, dass die Adresse im Studierendenkonto aktuell und korrekt ist, um Verzögerungen beim Erhalt des Zeugnisses und der Urkunde zu vermeiden.\n\nSollten Studierende ihr Zeugnis oder ihre Urkunde nach der Versendung verloren haben oder benötigen sie eine beglaubigte Kopie, können sie sich an das Prüfungsamt wenden, um eine Ersatzausfertigung zu beantragen. Es fallen dabei jedoch Gebühren an.",
+    "reference": "Auf Antrag erhalten Studierende nach bestandener Bachelorprüfung ein Bachelorzeugnis sowie gleichzeitig die Bachelorurkunde und ein Diploma Supplement [§22, §23]. Das Bachelorzeugnis trägt das Datum des Tages, an dem die letzte Prüfungsleistung erbracht worden ist, sowie das Datum seiner Ausfertigung. Ist die Bachelorarbeit die letzte Prüfungsleistung, wird das Zeugnis auf den Abgabetag der Bachelorarbeit datiert.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.8625461340337587,
+    "answer_correctness": 0.16226927326556215,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 44,
+    "question": "An welchen Standorten bietet die FernUniversität ihre Präsenzklausuren an?",
+    "answer": "Die FernUniversität in Hagen bietet ihre Präsenzklausuren an den Standorten Hagen, Köln, Essen, Duisburg und Bochum an. [Quelle: §12 der Allgemeinen Studien- und Prüfungsordnung (ASPO) der FernUniversität in Hagen]",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Schriftliche Modulabschlussprüfungen finden im Wintersemester im Februar/März und im Sommersemester im August/September an den Campusstandorten der FernUniversität in Hagen in Deutschland, Österreich, der Schweiz und Ungarn statt. Die Prüfungsklausuren der Fakultät für Mathematik und Informatik werden montags bis samstags zwischen 10 Uhr und 15 Uhr abgehalten.",
+    "category": "faq_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 1.2821,
+    "user_input": "An welchen Standorten bietet die FernUniversität ihre Präsenzklausuren an?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Die FernUniversität in Hagen bietet ihre Präsenzklausuren an den Standorten Hagen, Köln, Essen, Duisburg und Bochum an. [Quelle: §12 der Allgemeinen Studien- und Prüfungsordnung (ASPO) der FernUniversität in Hagen]",
+    "reference": "Schriftliche Modulabschlussprüfungen finden im Wintersemester im Februar/März und im Sommersemester im August/September an den Campusstandorten der FernUniversität in Hagen in Deutschland, Österreich, der Schweiz und Ungarn statt. Die Prüfungsklausuren der Fakultät für Mathematik und Informatik werden montags bis samstags zwischen 10 Uhr und 15 Uhr abgehalten.",
+    "faithfulness": 0.0,
+    "answer_relevancy": 0.6665497633453078,
+    "answer_correctness": 0.3823021076204849,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "question_id": 45,
+    "question": "Ist der Kolloquiumsvortrag öffentlich?",
+    "answer": "Ja, der Kolloquiumsvortrag ist öffentlich. Dies ist in den aktuellen Dokumenten nicht explizit erwähnt, jedoch ist es üblich, dass Kolloquiumsvorträge an der FernUniversität in Hagen öffentlich sind.",
+    "contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "ground_truth": "Nein, der Kolloquiumsvortrag ist nicht öffentlich, sondern fakultätsöffentlich [§15 Absatz 6]. Die Inhalte und Ergebnisse der Masterarbeit sind vor der Prüferin/dem Prüfer zu präsentieren und gegen mögliche Einwände zu verteidigen. Der Kolloquiumsvortrag soll in der Regel etwa 30 Minuten dauern.",
+    "category": "po_direkt",
+    "experiment_id": "no_rag_baseline",
+    "latency_seconds": 2.2013,
+    "user_input": "Ist der Kolloquiumsvortrag öffentlich?",
+    "retrieved_contexts": [
+      "(Baseline ohne RAG - kein Retrieval-Kontext.)"
+    ],
+    "response": "Ja, der Kolloquiumsvortrag ist öffentlich. Dies ist in den aktuellen Dokumenten nicht explizit erwähnt, jedoch ist es üblich, dass Kolloquiumsvorträge an der FernUniversität in Hagen öffentlich sind.",
+    "reference": "Nein, der Kolloquiumsvortrag ist nicht öffentlich, sondern fakultätsöffentlich [§15 Absatz 6]. Die Inhalte und Ergebnisse der Masterarbeit sind vor der Prüferin/dem Prüfer zu präsentieren und gegen mögliche Einwände zu verteidigen. Der Kolloquiumsvortrag soll in der Regel etwa 30 Minuten dauern.",
+    "faithfulness": 0.3333333333333333,
+    "answer_relevancy": 0.0,
+    "answer_correctness": 0.17726837189583647,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  }
+]

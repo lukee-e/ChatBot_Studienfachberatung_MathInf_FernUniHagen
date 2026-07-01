@@ -1,0 +1,407 @@
+[
+  {
+    "question_id": 1,
+    "question": "Was sind ECTS-Punkte und wofür stehen sie?",
+    "ground_truth": "ECTS steht für European Credit Transfer and Accumulation System. Ein ECTS-Punkt entspricht einem Arbeitsaufwand von 25 bis 30 Stunden. Die Punkte dienen der Vergleichbarkeit von Studienleistungen innerhalb Europas.",
+    "source_file": "faq",
+    "origin": "manual_pdf",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 2,
+    "question": "Wie viele ECTS-Punkte sind für den Bachelorabschluss in Informatik erforderlich?",
+    "ground_truth": "Für den Bachelorabschluss in Informatik sind 180 ECTS-Punkte erforderlich.",
+    "source_file": "pordnungbscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "po_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 3,
+    "question": "Was sind die Inhalte des Masterseminars Künstliche Intelligenz im M.Sc. Praktische Informatik?",
+    "ground_truth": "Das Masterseminar Künstliche Intelligenz [Modul 64413] umfasst 10 ECTS bei 300 Stunden Workload und besteht aus zwei Komponenten: der Lehrveranstaltung \"Einführung in das wissenschaftliche Arbeiten\" (150 Stunden, gemeinsam für alle Masterseminare) und dem themenspezifischen Seminar Künstliche Intelligenz (150 Stunden) mit Literaturrecherche, schriftlicher Ausarbeitung und Präsentation. Die Seminarreihe behandelt wechselnde Themen der Künstlichen Intelligenz mit Fokus auf Methoden der Wissensrepräsentation; unregelmäßig werden auch Seminare zu Maschinellem Lernen, automatischem Planen und allgemeinem Problemlösen angeboten. Voraussetzung sind gute Kenntnisse in mathematischer Logik und algorithmischen Grundlagen der Informatik.",
+    "source_file": "modulhandbuchPrIn.pdf",
+    "origin": "manual_pdf",
+    "category": "modul_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 4,
+    "question": "Kann ich als Akademiestudent bereits Prüfungen in Mastermodulen ablegen, um später Zeit zu sparen?",
+    "ground_truth": "Nein, im Akademiestudium können Modulabschlussprüfungen nur in ausgewählten Modulen der Informatik, Mathematik und Wirtschaftsinformatik abgelegt werden. Die Liste der dafür freigegebenen Module umfasst Bachelor-Module wie [Modul 63013] Computersysteme, [Modul 63611] Einführung in die objektorientierte Programmierung oder [Modul 63113] Datenstrukturen und Algorithmen — Mastermodule sind nicht enthalten. Bei späterer Einschreibung in einen Studiengang der Fakultät für Mathematik und Informatik werden im Akademiestudium absolvierte Pflichtmodul-Prüfungen ohne weiteren Antrag übernommen, Wahlpflichtmodule auf Antrag.",
+    "source_file": "pruef_info_heft1.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 5,
+    "question": "Ist ein Einstieg in den Master Data Science für Fachfremde mit Berufserfahrung möglich?",
+    "ground_truth": "Ein direkter Einstieg in den Masterstudiengang Data Science ist nur mit einem Bachelor- oder Diplomabschluss in Data Science, Wirtschaftsinformatik, Mathematisch-technischer Softwareentwicklung, Informatik, Mathematik mit Nebenfach Informatik oder Statistik möglich [§4 Absatz 1]. Andere Bachelorabschlüsse können zum Einstieg führen, wenn sie mindestens 50 Prozent der Inhalte des Bachelorstudiengangs Mathematisch-technische Softwareentwicklung der FernUniversität sowie Mathematikinhalte im Umfang von mindestens 10 ECTS-Punkten und Informatikinhalte im Umfang von mindestens 20 ECTS-Punkten enthalten [§4 Absatz 2]. Fehlende Inhalte können vor der Einschreibung durch das Zertifikat \"Mathematische und informatische Grundlagen\" an der FernUniversität nachgeholt werden [§4 Absatz 3]. Berufserfahrung wird nicht direkt auf die Einschreibungsvoraussetzungen angerechnet.",
+    "source_file": "pordnungmscds.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 6,
+    "question": "Welche Module werden für das erste Semester im Bachelor Informatik im Vollzeitstudium empfohlen?",
+    "ground_truth": "Im Studienverlaufsplan für das Vollzeitstudium des B.Sc. Informatik werden für das erste Semester vier Module empfohlen. Beispielhaft sind das [Modul 61111] Mathematische Grundlagen, [Modul 63811] Einführung in die imperative Programmierung, [Modul 63013] Computersysteme und [Modul 63915] Einführung in die wissenschaftliche Methodik der Informatik. Die Studienverlaufspläne sind als Beispiel gedacht und können an persönliche Bedürfnisse und Interessen angepasst werden; die empfohlenen Module variieren zudem je nach Studienbeginn im Winter- oder Sommersemester.",
+    "source_file": "web_general.json",
+    "origin": "web_scrape",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 7,
+    "question": "Wie funktionieren Prüfungen an der FernUni Hagen für Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland?",
+    "ground_truth": "Studierende mit ständigem Wohnsitz im nichtangrenzenden Ausland können schriftliche Modulabschlussprüfungen am Wohnort zeitgleich zur deutschen Prüfung unter Aufsicht ablegen. Die Klausurunterlagen werden über Moodle-Prüfungen bereitgestellt, müssen ausgedruckt, handschriftlich bearbeitet, gescannt und wieder hochgeladen werden; Online-Klausuren erfolgen unter regulären Bedingungen. Mündliche Prüfungen können als Videoprüfung@home oder als Videokonferenzprüfung an einer geeigneten Einrichtung im Ausland abgelegt werden, sofern die Beaufsichtigung in deutscher Sprache möglich ist. Voraussetzung für diese Sonderfallregelung ist der Nachweis eines dauerhaften Aufenthalts von mindestens 6 Monaten im nichtangrenzenden Ausland; ein separater Antrag ist nicht nötig.",
+    "source_file": "pruef_info_heft1.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 8,
+    "question": "Können Quereinsteiger (z. B. Ingenieure) fehlende Informatik-Module nachholen, um zum M.Sc. Informatik zugelassen zu werden?",
+    "ground_truth": "Nein, beim M.Sc. Informatik ist ein Nachholen einzelner Module zur Erfüllung der Einschreibungsvoraussetzungen nicht vorgesehen. Voraussetzung sind die Bachelorprüfung in Informatik oder Computer Science oder ein Studiengang mit mindestens 90 ECTS-Punkten Überdeckung mit den Informatikinhalten des Bachelorstudiengangs Informatik an der FernUniversität in Hagen [§4 Absatz 1]. Im M.Sc. Praktische Informatik ist hingegen ein Nachholen möglich: Absolventinnen und Absolventen mathematischer, natur- oder ingenieurwissenschaftlicher Studiengänge ohne ausreichende Informatik- und Mathematikkenntnisse können zugelassen werden, wenn sie vor Studienaufnahme 30 ECTS-Punkte aus ausgewählten Bachelormodulen gemäß Anlage 2 erfolgreich abschließen [§4 Absatz 3].",
+    "source_file": "pordnungmscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 9,
+    "question": "Können berufspraktische Leistungen als Fachpraktikum im M.Sc. Praktische Informatik anerkannt werden?",
+    "ground_truth": "Ja, für das Fachpraktikum im M.Sc. Praktische Informatik können auf Antrag berufspraktische Leistungen anerkannt werden [§8 Absatz 5]. Die Anerkennung erfolgt ohne Note. Voraussetzung ist, dass hinsichtlich der erworbenen Kompetenzen kein wesentlicher Unterschied zu den ersetzten Prüfungsleistungen besteht [§8 Absatz 1]. Zuständig für die Anerkennung ist der Prüfungsausschuss [§8 Absatz 8]. Davon zu unterscheiden ist das eigenständige Modul Betriebspraktikum (30 ECTS-Punkte), das nur Studierende mit Erststudium von weniger als 210 ECTS-Punkten als Zusatzleistung gemäß § 4 Absatz 2 wählen können.",
+    "source_file": "pordnungmscprinf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 10,
+    "question": "Ist eine Einschreibung möglich, wenn an einer anderen Uni eine Prüfung endgültig nicht bestanden wurde?",
+    "ground_truth": "Eine Einschreibung ist nicht möglich, wenn die Bachelor- bzw. Masterprüfung im gleichen oder einem vergleichbaren Studiengang an einer Hochschule im Geltungsbereich des Grundgesetzes endgültig nicht bestanden wurde [§4]. So ist beispielsweise eine Einschreibung in den M.Sc. Informatik ausgeschlossen, wenn zuvor die Masterprüfung in Informatik, Praktischer Informatik, Computer Science oder einem vergleichbaren Studiengang endgültig nicht bestanden wurde. In nicht vergleichbaren Studiengängen ist eine Einschreibung möglich; bereits erbrachte Prüfungsleistungen können auf Antrag anerkannt werden, sofern hinsichtlich der erworbenen Kompetenzen kein wesentlicher Unterschied zu den ersetzten Leistungen besteht. Zuständig für die Anerkennung ist der Prüfungsausschuss [§8].",
+    "source_file": "pordnungmscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 11,
+    "question": "Wie hoch sind die Studiengebühren im Masterstudiengang Praktische Informatik und wonach richten sich die Modulgebühren?",
+    "ground_truth": "Die Gebühren im Masterstudiengang Praktische Informatik betragen in Vollzeit ca. 800 Euro pro Semester (inklusive Studierendenschafts- und Semesterbeiträge); im Teilzeitstudium fallen sie entsprechend länger und damit insgesamt höher an. Bei Einschreibung mit weniger als 210 ECTS-Punkten im Erststudium sind zusätzliche Leistungen im Umfang von 30 ECTS-Punkten zu erbringen, weshalb sich Gebühren und Studienzeit entsprechend erhöhen können. Die Modulgebühren werden für das Studienmaterial erhoben und richten sich nach den angegebenen ECTS-Punkten der belegten Module.",
+    "source_file": "ueberblickPrInf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 12,
+    "question": "Gibt es Module im Master Praktische Informatik, die in englischer Sprache angeboten werden?",
+    "ground_truth": "Ja, es gibt Module im M.Sc. Praktische Informatik, die in englischer Sprache angeboten werden. Das Modul [Modul 63515] Information Hiding ist beispielsweise in englischer Sprache geschrieben, wobei die Betreuung auch in deutscher Sprache stattfindet. Auch einzelne Masterseminare verwenden Englisch als Hauptsprache, etwa wenn die einschlägige Fachliteratur überwiegend englischsprachig ist.",
+    "source_file": "modulhandbuchPrIn.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 13,
+    "question": "Muss ich Modulgebühren erneut zahlen, wenn ich eine Klausur im nächsten Semester wiederhole?",
+    "ground_truth": "Nein, Sie können Module nach der ersten kostenpflichtigen Belegung in der Regel 4 Semester lang kostenfrei als Wiederholer (Kennzeichen WHK) belegen. Dies ermöglicht weiterhin den Zugriff auf Moodle und aktuelle Unterlagen.",
+    "source_file": "studienfachberatung_mails",
+    "origin": "email_fragenkatalog",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 14,
+    "question": "Was sind die Voraussetzungen für die Anmeldung der Masterarbeit in Praktischer Informatik?",
+    "ground_truth": "Die Masterarbeit im M.Sc. Praktische Informatik kann nur angemeldet werden, wenn alle Prüfungsleistungen mit Ausnahme von höchstens einer Modulabschlussprüfung bestanden sind [§15 Absatz 2]. Die Anmeldung der Abschlussarbeit erfolgt über das Formular AA. Das Abschlussmodul besteht aus der Masterarbeit und einem Kolloquiumsvortrag [§13 Absatz 4]; die Bearbeitungszeit für die Masterarbeit beträgt sechs Monate.",
+    "source_file": "pordnungmscprinf.pdf",
+    "origin": "manual_pdf",
+    "category": "po_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 15,
+    "question": "Können Vorkurse in Mathematik bereits vor dem eigentlichen Studium absolviert werden?",
+    "ground_truth": "Ja, der Vorkurs Mathematik [Modul 09817] und der Brückenkurs Mathematik [Modul 09818]  können vor dem jeweiligen Studienbeginn belegt und bearbeitet werden, um sich auf das Studium vorzubereiten. Sie unterstützen den Übergang von Studienanfängerinnen und Studienanfängern von der Schulmathematik zur Hochschulmathematik. Der Vorkurs Mathematik wiederholt das mathematische Schulwissen der Sekundarstufen I und II und ist inhaltlich vor dem Brückenkurs anzusiedeln; er hat einen Workload von 5 ECTS-Punkten und ist ein außercurriculares Angebot.",
+    "source_file": "web_general.json",
+    "origin": "web_scrape",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 16,
+    "question": "Wie wird die eigene Leistung bewertet, wenn es in einem Gruppen-Fachpraktikum Probleme mit Trittbrettfahrern gibt?",
+    "ground_truth": "Bei einer Gruppenarbeit im Fachpraktikum muss jeder als Prüfungsleistung zu bewertende Einzelbeitrag aufgrund der Angabe von Abschnitten, Seitenzahlen oder anderen objektiven Kriterien, die eine eindeutige Abgrenzung ermöglichen, deutlich unterscheidbar und bewertbar sein [§14c Absatz 6]. Bei der Abgabe der schriftlichen Ausarbeitung muss die/der Studierende eine schriftliche Erklärung mit Bezugnahme auf ihren/seinen entsprechend gekennzeichneten Einzelanteil abgeben [§14c Absatz 7]. Damit wird eine individuelle Bewertung der Einzelleistung sichergestellt, unabhängig vom Beitrag anderer Gruppenmitglieder.",
+    "source_file": "pordnungmscprinf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 17,
+    "question": "Darf ich ein Master-Modul belegen, wenn ich ein inhaltlich ähnliches Modul bereits im Bachelor an einer anderen Uni bestanden habe?",
+    "ground_truth": "Ja, die Belegung des Master-Moduls ist möglich, sofern sich das Master-Modul inhaltlich vom bereits bestandenen Bachelor-Modul unterscheidet und ein zusätzlicher Kompetenzzuwachs stattfindet. Eine Anerkennung des Bachelor-Moduls auf das Master-Modul ist auf Antrag möglich, wenn hinsichtlich der erworbenen Kompetenzen kein wesentlicher Unterschied zu den ersetzten Leistungen besteht [§8 Absatz 1].",
+    "source_file": "pordnungmscprinf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 18,
+    "question": "Welche Kommunikationsmethoden werden zwischen den Studierenden und den Betreuenden zur Unterstützung bei Abschlussarbeiten genutzt?",
+    "ground_truth": "Die Kommunikationsmethoden zwischen den Studierenden und den Betreuenden umfassen direkte Gespräche, E-Mail, Telefon und computergestützte Videokonferenztechniken.",
+    "source_file": "modulhandbuchPrIn.pdf",
+    "origin": "manual_pdf",
+    "category": "modul_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 19,
+    "question": "Welche Themenbereiche werden in der Vorlesung über Betriebssysteme behandelt und welche Voraussetzungen müssen die Teilnehmer mitbringen?",
+    "ground_truth": "Im Modul [Modul 63212] Betriebssysteme werden folgende Themenbereiche behandelt: Aufgaben und Architektur von Betriebssystemen, Geräteverwaltung und Dateisysteme, Arbeitsspeicherverwaltung, Prozessverwaltung und parallele Prozesse sowie Prozesskommunikation, Sicherheit und Kommandointerpreter. Voraussetzung sind die algorithmische Denkweise, Kenntnisse einer höheren Programmiersprache (wie Java, Ada, Modula-2 oder Pascal), oberflächliche Kenntnisse eines Betriebssystems (z. B. MS-DOS oder UNIX-Variante) sowie Kenntnis gängiger Datenstrukturen wie Listen oder Bäume.",
+    "source_file": "modulhandbuchPrIn.pdf",
+    "origin": "manual_pdf",
+    "category": "modul_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 20,
+    "question": "Wann und wie kann ein Betriebspraktikum im M.Sc. Praktische Informatik anerkannt werden?",
+    "ground_truth": "Ein Betriebspraktikum ist nur möglich bei Einschreibung mit weniger als 210 ECTS-Punkten im Erststudiengang und umfasst 30 ECTS bei 900 Stunden Workload. Studierende können konkrete Aufgaben und Tätigkeiten aus der Praktischen Informatik, die in einem Unternehmen oder einer Organisation durchgeführt wurden, durch Vorlage eines Praktikumsberichts mit Bestätigung des Arbeitgebers anerkennen lassen. Der Modulverantwortliche prüft die Unterlagen und stellt bei Erfüllung der Anforderungen den unbenoteten Nachweis aus.",
+    "source_file": "modulhandbuchPrIn.pdf",
+    "origin": "manual_pdf",
+    "category": "modul_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 21,
+    "question": "Welche Regeln gelten im M.Sc. Informatik bei der Wahl der Wahlpflichtmodule aus den Katalogen M und B?",
+    "ground_truth": "Im Masterstudiengang Informatik müssen acht Wahlpflichtmodule erfolgreich absolviert werden, Grundlage sind die Kataloge M und B. Aus Katalog M muss aus jedem der drei Bereiche – Theoretische Informatik, Technische Informatik und Praktische Informatik – mindestens ein Modul absolviert werden, aus Katalog B dürfen maximal zwei Wahlpflichtmodule gewählt werden. Es dürfen insgesamt maximal zehn Wahlpflichtmodule gewählt werden; eines der erforderlichen acht Wahlpflichtmodule kann durch ein Fachpraktikum ersetzt werden.",
+    "source_file": "pordnungmscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "po_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 22,
+    "question": "Welche Pflichtmodule ersetzen im Bachelor Informatik ab dem Wintersemester 2026/27 die auslaufenden Module 63013 Computersysteme, 63012 Softwaresysteme und 63512 Sicherheit im Internet?",
+    "ground_truth": "Ab dem Wintersemester 2026/27 werden die neuen Pflichtmodule 65050 Rechnerarchitektur sowie 63017 Datenbanken und Sicherheit im Internet angeboten. Sie ersetzen die drei Pflichtmodule 63013 Computersysteme, 63012 Softwaresysteme und 63512 Sicherheit im Internet. In den Studienabschluss können entweder die drei alten Pflichtmodule in Gänze oder die zwei neuen Pflichtmodule zusammen mit einem weiteren Wahlpflichtmodul eingebracht werden. Eine Verlängerung der Übergangsbestimmungen ist ausgeschlossen.",
+    "source_file": "pordnungbscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "po_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 23,
+    "question": "Welche formalen Voraussetzungen gelten laut Prüfungsordnung für die Anmeldung zum Fachpraktikum im Bachelor Informatik?",
+    "ground_truth": "Das Fachpraktikum ist in §14d der Prüfungsordnung geregelt. Formale Voraussetzung für die Anmeldung ist der erfolgreiche Abschluss der Studieneingangsphase sowie das Bestehen der Module 63012 Softwaresysteme, 63081 Grundpraktikum Programmierung und 63912 Grundlagen der Theoretischen Informatik. Die Veranstaltungsleitung kann darüber hinaus den erfolgreichen Abschluss weiterer Module verlangen.",
+    "source_file": "pordnungbscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "po_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 24,
+    "question": "Können auf andere Weise als durch ein Studium erworbene Kenntnisse und Qualifikationen für den M.Sc. Praktische Informatik anerkannt werden?",
+    "ground_truth": "Ja, auf Antrag können auch auf andere Weise als durch ein Studium erworbene Kenntnisse und Qualifikationen anerkannt werden, sofern sie den Prüfungsleistungen, die sie ersetzen sollen, nach Inhalt und Niveau gleichwertig sind [§8 Absatz 3]. Gleichwertige außerhochschulische Kenntnisse können maximal in einem Umfang von bis zur Hälfte der zu erbringenden Prüfungsleistungen anerkannt werden. Die Darlegungs- und Beweislast liegt bei der antragstellenden Person; die Entscheidung soll spätestens acht Wochen nach Antragstellung mitgeteilt werden [§8 Absatz 4].",
+    "source_file": "pordnungmscprinf.pdf",
+    "origin": "manual_pdf",
+    "category": "po_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 25,
+    "question": "Welche Module des Master Data Science können im Akademiestudium (Gasthörerstudium) der FernUni belegt werden?",
+    "ground_truth": "Das Akademiestudium umfasst grundsätzlich Bachelormodule. Lediglich das Modul 64111 Betriebliche Informationssysteme findet sowohl im Akademiestudium als auch im Master Data Science Verwendung. Reine Mastermodule des Master Data Science können im Akademiestudium nicht absolviert werden.",
+    "source_file": "studienfachberatung_mails",
+    "origin": "email_fragenkatalog",
+    "category": "modul_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 26,
+    "question": "Was sind die Alternativen für Bachelor-Informatik-Studierende, die das auslaufende Pflichtmodul 63013 Computersysteme nicht mehr rechtzeitig abschließen können?",
+    "ground_truth": "Studierende, die das auslaufende Modul [Modul 63013] Computersysteme nicht rechtzeitig abschließen können, müssen alternativ die neuen Pflichtmodule [Modul 65050] Rechnerarchitektur und [Modul 63017] Datenbanken und Sicherheit im Internet sowie ein weiteres Wahlpflichtmodul einbringen. Das Modul [Modul 63013] ist letztmalig im Wintersemester 2026/27 belegbar; eine letztmalige Prüfungsteilnahme ist im Wintersemester 2027/28 möglich. Eine Verlängerung der Übergangsbestimmungen ist ausgeschlossen.",
+    "source_file": "pordnungbscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "modul_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 27,
+    "question": "Wie viele ECTS-Punkte umfasst der Master Praktische Informatik insgesamt und wie verteilen sich diese auf Wahlpflichtmodule, Seminar, Fachpraktikum und Abschlussmodul?",
+    "ground_truth": "Der Master Praktische Informatik umfasst 90 ECTS-Punkte (bei Einschreibung mit mindestens 210 ECTS-Punkten im Erststudiengang). Es sind vier Wahlpflichtmodule zu je 10 ECTS (insgesamt 40 ECTS), ein Masterseminar (10 ECTS), ein Fachpraktikum (10 ECTS) und das Abschlussmodul mit Masterarbeit (30 ECTS) zu absolvieren. Aus Katalog B darf maximal ein Wahlpflichtmodul gewählt werden. Bei Einschreibung mit weniger als 210 ECTS-Punkten sind zusätzlich 30 ECTS-Punkte zu erbringen, wahlweise durch ein Betriebspraktikum, drei Wahlpflichtmodule aus Katalog M oder zwei Wahlpflichtmodule aus Katalog M und ein Fachpraktikum [§4 Absatz 2].",
+    "source_file": "ueberblickPrInf.pdf",
+    "origin": "manual_pdf",
+    "category": "cross_doc",
+    "verified": true
+  },
+  {
+    "question_id": 28,
+    "question": "Ein Modul im Master Praktische Informatik hat laut Modulhandbuch 10 ECTS. Wie viele Stunden Arbeitsaufwand (Workload) entspricht das?",
+    "ground_truth": "Ein ECTS-Punkt entspricht einem Arbeitsaufwand von ca. 30 Stunden. Ein Modul mit 10 ECTS-Punkten erfordert somit ca. 300 Stunden studentischen Workload. Bei einer Belegung von 15 ECTS pro Semester sind ca. 450 Arbeitsstunden pro Semester zu veranschlagen.",
+    "source_file": "ueberblickPrInf.pdf",
+    "origin": "manual_pdf",
+    "category": "cross_doc",
+    "verified": true
+  },
+  {
+    "question_id": 29,
+    "question": "Kann ich Module nach Ablauf der Einschreibe-/Rückmeldefrist noch belegen oder stornieren?",
+    "ground_truth": "Eine Belegung und Stornierung von Modulen ist grundsätzlich nur innerhalb der Einschreibe-/Rückmeldefrist möglich. Eine Stornierung von Modulen kann jedoch gebührenpflichtig noch bis spätestens 28.02. für das Sommersemester und bis 31.08. für das Wintersemester vorgenommen werden. Eine Nachbelegung ist gebührenpflichtig noch bis zum 15.05. für das Sommersemester und bis zum 15.11. für das Wintersemester möglich.",
+    "source_file": "faq_web.json",
+    "origin": "web_scrape",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 30,
+    "question": "Wie beantrage ich nach bestandener Prüfung im Akademiestudium die Umschreibung in den regulären Masterstudiengang?",
+    "ground_truth": "Im Akademiestudium absolvierte Modulabschlussprüfungen zu Pflichtmodulen eines Studiengangs der Fakultät für Mathematik und Informatik werden bei Einschreibung in diesen Studiengang ohne weiteren Antrag mit Note übernommen; Wahlpflichtmodule können auf Antrag übernommen werden. Über das Akademiestudium können fehlende Mathematik- und Informatikanteile zur Erfüllung der Einschreibungsvoraussetzungen für Masterstudiengänge wie M.Sc. Praktische Informatik oder M.Sc. Data Science nachgeholt werden. Für die Umschreibung selbst ist das Studierendensekretariat zuständig.",
+    "source_file": "pruef_info_heft1.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 31,
+    "question": "Kann ich vor der Einschreibung prüfen lassen, welche meiner bereits absolvierten Module anerkannt werden können?",
+    "ground_truth": "Ja, eine Auskunft über die Anerkennung kann bereits vor der Immatrikulation eingeholt werden. Dazu sind die studiengangsspezifischen Anerkennungsformulare zu verwenden und dem Antrag die geforderten Unterlagen beizufügen. Eine unverbindliche telefonische oder per E-Mail erteilte Einschätzung vorab ist nicht möglich, da erst eine Einzelfallprüfung im Rahmen eines konkreten Anerkennungsverfahrens aussagekräftig ist.",
+    "source_file": "faq_web.json",
+    "origin": "web_scrape",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 32,
+    "question": "Erfüllt ein 240-ECTS-Bachelor in Computer Engineering die Zugangsvoraussetzungen für den M.Sc. Informatik, und welche Alternativen gibt es bei fehlenden Modulen?",
+    "ground_truth": "Ein 240-ECTS-Bachelor in Computer Engineering erfüllt die Zugangsvoraussetzungen für den M.Sc. Informatik nur, wenn der Studiengang mindestens 90 ECTS-Punkte Überdeckung mit den Informatikinhalten des Bachelorstudiengangs Informatik der FernUniversität in Hagen aufweist [§4 Absatz 1]. Die Prüfung der Einschreibungsvoraussetzungen erfolgt durch das Studierendensekretariat im Rahmen der Einschreibung. Bei fehlenden Modulen ist im M.Sc. Informatik kein Nachholen vorgesehen; als Alternativen mit Nachqualifizierungsoption stehen der M.Sc. Praktische Informatik (30 ECTS aus Anlage 2) und der M.Sc. Data Science (Zertifikat \"Mathematische und informatische Grundlagen\") zur Verfügung.",
+    "source_file": "pordnungmscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 33,
+    "question": "Wann kann ich einen Antrag auf Anerkennung früherer Leistungen stellen, und ist er auch noch nach Studienbeginn möglich?",
+    "ground_truth": "Ein Antrag auf Anerkennung früherer Leistungen kann zu einem beliebigen Zeitpunkt gestellt werden, sowohl vor der Immatrikulation als auch im laufenden Studium. Die Darlegungs- und Beweislast für die Erfüllung der Voraussetzungen liegt bei der antragstellenden Person; die Entscheidung soll spätestens acht Wochen nach Antragstellung mitgeteilt werden [§8 Absatz 4]. Zuständig für die Anerkennung ist der Prüfungsausschuss [§8 Absatz 8].",
+    "source_file": "pordnungmscprinf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 34,
+    "question": "Gibt es an der FernUniversität Fristen, innerhalb derer eine nicht bestandene Modulabschlussprüfung wiederholt werden muss?",
+    "ground_truth": "Nein, Fristen für die Wiederholung von nicht bestandenen Prüfungsleistungen gibt es nicht. Ein Verlust des Prüfungsanspruchs durch Fristüberschreitung entsteht an der FernUniversität nicht.",
+    "source_file": "pruef_info_heft1.pdf",
+    "origin": "manual_pdf",
+    "category": "po_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 35,
+    "question": "Wie läuft die Themenfindung und Anmeldung der Masterarbeit im M.Sc. Praktische Informatik ab, und ist eine Modulbelegung dafür notwendig?",
+    "ground_truth": "Die Kontaktaufnahme mit der bzw. dem Prüfenden kann jederzeit im Semester erfolgen, zum Beispiel im Rahmen eines Seminars oder Fachpraktikums. Nach Festlegung von Prüfer und Thema erfolgt die Anmeldung, mit der die Bearbeitungszeit beginnt. Für die Masterarbeit ist keine Modulbelegung notwendig.",
+    "source_file": "ueberblickPrInf.pdf",
+    "origin": "manual_pdf",
+    "category": "cross_doc",
+    "verified": true
+  },
+  {
+    "question_id": 36,
+    "question": "Welche zusätzliche Anforderung gilt für Studierende mit 180-ECTS-Einstieg in den M.Sc. Praktische Informatik, und wie können berufspraktische Leistungen darauf angerechnet werden?",
+    "ground_truth": "Studierende mit Zugang zum M.Sc. Praktische Informatik nach §4 Absatz 2 (Erststudium mit weniger als 210 ECTS-Punkten oder weniger als 7 Semestern Regelstudienzeit) müssen zusätzliche Leistungen im Umfang von 30 ECTS-Punkten erbringen. Sie haben die Wahl zwischen einem Betriebspraktikum (30 ECTS), drei Wahlpflichtmodulen aus Katalog M oder zwei Wahlpflichtmodulen aus Katalog M und einem Fachpraktikum. Wird das Betriebspraktikum gewählt, kann der Nachweis durch berufspraktische Leistungen mit Praktikumsbericht und Arbeitgeberbestätigung erbracht werden; das Modul Betriebspraktikum umfasst 30 ECTS bei 900 Stunden Workload.",
+    "source_file": "pordnungmscprinf.pdf",
+    "origin": "manual_pdf",
+    "category": "cross_doc",
+    "verified": true
+  },
+  {
+    "question_id": 37,
+    "question": "Wie und wann erfolgt die Einschreibung in den Bachelor Informatik der FernUniversität, und wer prüft die Zugangsvoraussetzungen?",
+    "ground_truth": "Die Einschreibung in den Bachelor Informatik erfolgt durch einen Antrag innerhalb der Einschreibfristen: 01.06. bis 31.07. für das Wintersemester und 01.12. bis 31.01. für das Sommersemester. Zur Einschreibung wird die Allgemeine Hochschulreife (Abitur), die einschlägige fachgebundene Hochschulreife oder ein gleichwertiger Schulabschluss benötigt; daneben berechtigen bestimmte berufliche Qualifikationen zum Hochschulzugang. Die Prüfung der Zugangsvoraussetzungen während der Einschreibung erfolgt durch das Studierendensekretariat der FernUniversität.",
+    "source_file": "web_general.json",
+    "origin": "web_scrape",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 38,
+    "question": "Ist ein Wechsel zwischen Voll- und Teilzeitstudium an der FernUniversität möglich?",
+    "ground_truth": "Ja, ein Wechsel zwischen Voll- und Teilzeitstudium ist an der FernUniversität flexibel möglich. Studierende können selbst entscheiden, in welchem Tempo sie das Studium absolvieren, und wählen in jedem Semester aus, welche und wie viele Module sie belegen. Im Teilzeitstudium verlängert sich die Regelstudienzeit entsprechend, wodurch sich auch die Gesamtgebühren erhöhen können.",
+    "source_file": "ueberblickPrInf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 39,
+    "question": "Wie meldet man sich zu einer Modulabschlussprüfung im Bachelor Informatik an?",
+    "ground_truth": "Die Anmeldung zu Modulabschlussprüfungen erfolgt online über das Prüfungsportal der FernUniversität. Die Anmeldefristen sind im Wintersemester 01.12. bis 15.01. und im Sommersemester 01.06. bis 15.07. Zugang haben alle immatrikulierten Studierenden über ihren FernUni-Account; nachträgliche Anmeldungen werden nicht akzeptiert.",
+    "source_file": "pruef_info_heft1.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 40,
+    "question": "Innerhalb welcher Frist kann man sich von einer angemeldeten Modulabschlussprüfung abmelden?",
+    "ground_truth": "Die Abmeldung von einer angemeldeten schriftlichen Modulabschlussprüfung ist bis spätestens einen Tag vor dem Prüfungstermin online über das Prüfungsportal möglich; bei einer mündlichen Modulabschlussprüfung bis spätestens am vierten Tag vor dem Prüfungstermin per E-Mail an die Prüferin/den Prüfer und das Prüfungsamt. Eine Begründung ist nicht erforderlich. Nach erfolgreicher Abmeldung werden Studierende so gestellt, als hätten sie sich nicht angemeldet.",
+    "source_file": "pruef_info_heft1.pdf",
+    "origin": "manual_pdf",
+    "category": "po_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 41,
+    "question": "Was ist zu tun, wenn man krankheitsbedingt nicht an einer angemeldeten Klausur teilnehmen kann?",
+    "ground_truth": "Bei krankheitsbedingter Prüfungsunfähigkeit ist die durch die/den Haus- bzw. Fachärztin/Facharzt ausgefüllte Bescheinigung über die Prüfungsunfähigkeit (BPU) per Post im Original beim Prüfungsamt vorzulegen — andere Atteste oder Arbeitsunfähigkeitsbescheinigungen werden nicht akzeptiert. Die Anzeige muss unverzüglich, spätestens drei Werktage nach dem Prüfungstermin (Poststempel zählt) erfolgen. Werden die Gründe anerkannt, werden Studierende so gestellt, als hätten sie sich nicht zu der Prüfung angemeldet; die Prüfung zählt nicht als Fehlversuch.",
+    "source_file": "pruef_info_heft1.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_komplex",
+    "verified": true
+  },
+  {
+    "question_id": 42,
+    "question": "Wie wird die Gesamtnote im Bachelorabschluss Informatik berechnet?",
+    "ground_truth": "Die Gesamtnote des Bachelorabschlusses Informatik errechnet sich aus dem Durchschnitt der Noten der Modulabschlussprüfungen und der doppelt gewichteten Note der Bachelorarbeit [§19 Absatz 4]. Bei der Bildung der Gesamtnote wird nur die erste Dezimalstelle hinter dem Komma berücksichtigt; weitere Stellen werden ohne Rundung gestrichen. Die Notenstufen sind: sehr gut bis Durchschnitt 1,5; gut bis 2,5; befriedigend bis 3,5; ausreichend bis 4,0.",
+    "source_file": "pordnungbscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "po_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 43,
+    "question": "Wann erhält man Zeugnis und Urkunde nach der erfolgreich abgeschlossenen letzten Prüfung?",
+    "ground_truth": "Auf Antrag erhalten Studierende nach bestandener Bachelorprüfung ein Bachelorzeugnis sowie gleichzeitig die Bachelorurkunde und ein Diploma Supplement [§22, §23]. Das Bachelorzeugnis trägt das Datum des Tages, an dem die letzte Prüfungsleistung erbracht worden ist, sowie das Datum seiner Ausfertigung. Ist die Bachelorarbeit die letzte Prüfungsleistung, wird das Zeugnis auf den Abgabetag der Bachelorarbeit datiert.",
+    "source_file": "pordnungbscinf.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 44,
+    "question": "An welchen Standorten bietet die FernUniversität ihre Präsenzklausuren an?",
+    "ground_truth": "Schriftliche Modulabschlussprüfungen finden im Wintersemester im Februar/März und im Sommersemester im August/September an den Campusstandorten der FernUniversität in Hagen in Deutschland, Österreich, der Schweiz und Ungarn statt. Die Prüfungsklausuren der Fakultät für Mathematik und Informatik werden montags bis samstags zwischen 10 Uhr und 15 Uhr abgehalten.",
+    "source_file": "pruef_info_heft1.pdf",
+    "origin": "manual_pdf",
+    "category": "faq_direkt",
+    "verified": true
+  },
+  {
+    "question_id": 45,
+    "question": "Ist der Kolloquiumsvortrag öffentlich?",
+    "ground_truth": "Nein, der Kolloquiumsvortrag ist nicht öffentlich, sondern fakultätsöffentlich [§15 Absatz 6]. Die Inhalte und Ergebnisse der Masterarbeit sind vor der Prüferin/dem Prüfer zu präsentieren und gegen mögliche Einwände zu verteidigen. Der Kolloquiumsvortrag soll in der Regel etwa 30 Minuten dauern.",
+    "source_file": "pordnungmscprinf.pdf",
+    "origin": "manual_pdf",
+    "category": "po_direkt",
+    "verified": true
+  }
+]

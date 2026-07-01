@@ -1,0 +1,78 @@
+{
+  "run_id": "run_20260515_184658",
+  "timestamp": "20260515_184658",
+  "llm_model": "open-mistral-nemo",
+  "grader_model": "gpt-4o-mini",
+  "embedding_model": "BAAI/bge-m3",
+  "reranker_model": "BAAI/bge-reranker-v2-m3",
+  "retrieval_k": 5,
+  "retrieval_k_candidates": 20,
+  "bm25_weight": 0.4,
+  "correction_threshold": 0.7,
+  "chunk_size": 2000,
+  "chunk_overlap": 400,
+  "questions_file": "data\\eval\\gold_questions_final.json",
+  "experiments": [
+    {
+      "id": "no_rag_baseline",
+      "no_retrieval": true,
+      "use_reranker": false,
+      "use_hybrid": false,
+      "use_self_correction": false
+    },
+    {
+      "id": "naive_baseline",
+      "chunk_size": 2000,
+      "chunk_overlap": 400,
+      "force_naive": true,
+      "use_reranker": false,
+      "use_hybrid": false,
+      "use_self_correction": false
+    },
+    {
+      "id": "structured_baseline",
+      "chunk_size": 2000,
+      "chunk_overlap": 400,
+      "force_naive": false,
+      "use_reranker": false,
+      "use_hybrid": false,
+      "use_self_correction": false
+    },
+    {
+      "id": "hybrid_only",
+      "chunk_size": 2000,
+      "chunk_overlap": 400,
+      "force_naive": false,
+      "use_reranker": false,
+      "use_hybrid": true,
+      "use_self_correction": false
+    },
+    {
+      "id": "rerank_only",
+      "chunk_size": 2000,
+      "chunk_overlap": 400,
+      "force_naive": false,
+      "use_reranker": true,
+      "use_hybrid": false,
+      "use_self_correction": false
+    },
+    {
+      "id": "hybrid_rerank_final",
+      "chunk_size": 2000,
+      "chunk_overlap": 400,
+      "force_naive": false,
+      "use_reranker": true,
+      "use_hybrid": true,
+      "use_self_correction": false
+    },
+    {
+      "id": "self_correct_final",
+      "chunk_size": 2000,
+      "chunk_overlap": 400,
+      "force_naive": false,
+      "use_reranker": true,
+      "use_hybrid": true,
+      "use_self_correction": true
+    }
+  ]
+}

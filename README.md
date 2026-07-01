@@ -16,7 +16,7 @@ Prüfungsordnungen und allgemeinen Studiumsinfos. Der gesamte Betrieb läuft lok
 
 ## Schnellstart (lokal)
 
-**Voraussetzungen:** Python 3.12, [Ollama](https://ollama.com), ca. 5 GB freier
+**Voraussetzungen:** Python 3.11, [Ollama](https://ollama.com), ca. 5 GB freier
 Speicher fürs Sprachmodell.
 
 ### 1. Virtuelle Umgebung anlegen
@@ -24,7 +24,7 @@ Speicher fürs Sprachmodell.
 **Windows (PowerShell):**
 
 ```powershell
-py -3.12 -m venv .venv
+py -3.11 -m venv .venv
 .venv\Scripts\activate
 pip install --no-cache-dir -r requirements.txt
 ```
@@ -118,8 +118,6 @@ beim `ollama`-Service aktiviert werden (Nvidia Container Toolkit nötig).
 - **Hybride Suche:** BM25 (Keyword) und FAISS (Semantik) mit einstellbarer
   RRF-Gewichtung.
 - **Reranking:** Cross-Encoder (BGE) zur Relevanzbewertung der Kandidaten.
-- **Self-Correction:** LLM-as-a-Judge mit automatischer Reformulierung und
-  Re-Retrieval (optional, über `USE_SELF_CORRECTION`).
 
 Feineinstellungen (Modell, Retrieval-Parameter, Pfade) stehen in
 [`src/core/config.py`](src/core/config.py).
@@ -134,7 +132,7 @@ src/
   services/ingestion.py – Dokumentverarbeitung und Prozessoren
   services/pdf_layout.py – Layout-basierte Markdown-Extraktion für Modulhandbücher
   services/retrieval.py – Hybride Suche und Reranking
-  services/llm.py       – Antwortgenerierung und Self-Correction
+  services/llm.py       – Antwortgenerierung
   api/main.py           – FastAPI Backend
   ui/streamlit_app.py   – Streamlit Frontend
 scripts/
